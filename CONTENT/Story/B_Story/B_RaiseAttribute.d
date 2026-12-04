@@ -39,15 +39,16 @@ func void B_RaiseAttribute (var C_NPC oth, var int attrib, var int points)
 	{	
 		oth.attribute[ATR_DEXTERITY] = oth.attribute[ATR_DEXTERITY] + points;
 
-			/* if (oth.attribute[ATR_DEXTERITY] >= 90)
-			&& (Npc_GetTalentSkill (oth, NPC_TALENT_ACROBAT) == 0)
-			{
-				Npc_SetTalentSkill 	(oth, NPC_TALENT_ACROBAT, 1);
-				PrintScreen	(PRINT_Addon_AcrobatBonus, -1, 55, FONT_Screen, 2);
-			}; */
+		/* if (Npc_IsPlayer(oth)
+		&& (oth.attribute[ATR_DEXTERITY] >= 90)
+		&& (B_GetAcrobaticsLevel(oth) < 2))
+		{
+			B_SetAcrobaticsLevel(oth, 2);
+			PrintScreen(PRINT_Addon_AcrobatBonus, -1, 55, FONT_Screen, 2);
+		}; */
 
 		concatText = ConcatStrings(PRINT_LearnDEX, IntToString(points));
-		PrintScreen	(concatText, -1, -1, FONT_SCREEN, 2);
+		PrintScreen(concatText, -1, -1, FONT_SCREEN, 2);
 	};
 	
 	// ------ MANA_MAX steigern ------

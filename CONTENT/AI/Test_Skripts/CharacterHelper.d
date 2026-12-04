@@ -2688,6 +2688,24 @@ instance DIA_CH_Dieb_Alle (C_INFO)
 
 func int CH_MissingThiefSkillCost (var int talent)
 {
+	if (talent == NPC_TALENT_ACROBAT)
+	{
+		var int cost; cost = 0;
+		var int level; level = B_GetNextAcrobaticsLevel(other);
+
+		if (level == 1)
+		{
+			cost = B_GetLearnCostTalent(other, talent, 1);
+		};
+
+		if (level > 0)
+		{
+			cost = cost + B_GetLearnCostTalent(other, talent, 2);
+		};
+
+		return cost;
+	};
+
 	if (Npc_GetTalentSkill (other, talent) == 0)
 	{
 		return B_GetLearnCostTalent (other, talent, 1);
@@ -2725,10 +2743,12 @@ func void DIA_CH_Dieb_Alle_Info()
 		cost = B_GetLearnCostTalent (other, NPC_TALENT_SNEAK, 1);
 		Info_AddChoice (DIA_CH_Dieb_Alle, B_BuildLearnString ("Sneaking", cost), CH_Training_Thief_Sneak);
 	};
-	if (Npc_GetTalentSkill (other, NPC_TALENT_ACROBAT) == 0)
+
+	var int level; level = B_GetNextAcrobaticsLevel(other);
+	if (level > 0)
 	{
-		cost = B_GetLearnCostTalent (other, NPC_TALENT_ACROBAT, 1);
-		Info_AddChoice (DIA_CH_Dieb_Alle, B_BuildLearnString ("Acrobatics", cost), CH_Training_Acrobatics);
+		cost = B_GetLearnCostTalent(other, NPC_TALENT_ACROBAT, level);
+		Info_AddChoice(DIA_CH_Dieb_Alle, B_BuildLearnString(B_GetAcrobaticsLearnText(level), cost), CH_Training_Acrobatics);
 	};
 	if (totalCost > 0)
 	{
@@ -2785,7 +2805,11 @@ func void CH_Training_Thief_Alle()
 	{
 		B_TeachThiefTalent (self, other, NPC_TALENT_SNEAK);
 	};
-	if (Npc_GetTalentSkill (other, NPC_TALENT_ACROBAT) == 0)
+	if (B_GetNextAcrobaticsLevel(other) == 1)
+	{
+		B_TeachThiefTalent(self, other, NPC_TALENT_ACROBAT);
+	};
+	if (B_GetNextAcrobaticsLevel(other) == 2)
 	{
 		B_TeachThiefTalent (self, other, NPC_TALENT_ACROBAT);
 	};

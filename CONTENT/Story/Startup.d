@@ -22,6 +22,7 @@ func void INIT_GLOBAL()
 	Game_InitGerman();
 	AreaMusic_Init();
 	REV_RestoreCraftStatus();
+	B_UpdateAcrobaticsOverlay(hero);
 };
 
 

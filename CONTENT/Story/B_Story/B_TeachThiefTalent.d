@@ -8,7 +8,18 @@ func int B_TeachThiefTalent (var C_NPC slf, var C_NPC oth, var int talent)
 {
 	// ------ Kosten festlegen ------
 	var int kosten;
-	kosten = B_GetLearnCostTalent(oth, talent, 1);
+	var int level; level = 1;
+
+	if (talent == NPC_TALENT_ACROBAT)
+	{
+		level = B_GetNextAcrobaticsLevel(oth);
+		if (level == 0)
+		{
+			return FALSE;
+		};
+	};
+
+	kosten = B_GetLearnCostTalent(oth, talent, level);
 	
 	
 	//EXIT IF...
@@ -55,8 +66,8 @@ func int B_TeachThiefTalent (var C_NPC slf, var C_NPC oth, var int talent)
 	
 	if (talent == NPC_TALENT_ACROBAT)
 	{
-		Npc_SetTalentSkill 	(oth, NPC_TALENT_ACROBAT, 1);
-		PrintScreen	(PRINT_LearnAcrobat, -1, -1, FONT_Screen, 2);
+		B_SetAcrobaticsLevel(oth, level);
+		PrintScreen(B_GetAcrobaticsLearnText(level), -1, -1, FONT_Screen, 2);
 		return TRUE;
 	};
 	

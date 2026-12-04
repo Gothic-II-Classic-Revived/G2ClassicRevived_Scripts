@@ -32,6 +32,7 @@ STORY\B_Story\B_RaiseFightTalent.d
 
 STORY\Npc_Scripts\B_SetFightSkills.d
 
+STORY\B_Story\B_Acrobatics.d
 STORY\B_Story\B_RaiseAttribute.d
 STORY\B_Story\B_LogEntry.d
 STORY\B_Story\B_GetDayPlus.d

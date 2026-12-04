@@ -595,7 +595,7 @@ INSTANCE DIA_Buster_Acrobatics (C_INFO)
 
 FUNC INT DIA_Buster_Acrobatics_Condition()
 {	
-	if((Npc_GetTalentSkill (other, NPC_TALENT_ACROBAT) == 0)
+	if((B_GetNextAcrobaticsLevel(other) > 0)
 	&& (Npc_KnowsInfo(other, DIA_Buster_LeeLeader)))
 	{
 		return TRUE;
@@ -620,12 +620,25 @@ FUNC VOID DIA_Buster_Acrobatics_Info()
 	};
 	Info_ClearChoices 	(DIA_Buster_Acrobatics);
 	Info_AddChoice 		(DIA_Buster_Acrobatics,	DIALOG_BACK, DIA_Buster_Acrobatics_Back);
-	Info_AddChoice		(DIA_Buster_Acrobatics, B_BuildLearnString(PRINT_LearnAcrobat, B_GetLearnCostTalent(other, NPC_TALENT_ACROBAT, 1)), DIA_Buster_Acrobatics_Teach);
+
+	var int level; level = B_GetNextAcrobaticsLevel(other);
+
+	if (level > 0)
+	{
+		Info_AddChoice(DIA_Buster_Acrobatics, B_BuildLearnString(B_GetAcrobaticsLearnText(level), B_GetLearnCostTalent(other, NPC_TALENT_ACROBAT, level)), DIA_Buster_Acrobatics_Teach);
+	};
 };
 
 FUNC VOID DIA_Buster_Acrobatics_Teach ()
 {
-	if B_TeachThiefTalent (self, other, NPC_TALENT_ACROBAT)
+	if (!B_TeachThiefTalent(self, other, NPC_TALENT_ACROBAT))
+	{
+		return;
+	};
+
+	Info_ClearChoices(DIA_Buster_Acrobatics);
+
+	if (B_GetAcrobaticsLevel(other) == 2)
 	{
 		AI_Output (self, other,"DIA_Buster_Acrobatics_13_02"); //As soon as you've gained control of your body, you'll be able to jump much further.
 		AI_Output (self, other,"DIA_Buster_Acrobatics_13_03"); //You'll learn how to roll off and what's the best way to land when falling. But don't forget, you're not immortal!

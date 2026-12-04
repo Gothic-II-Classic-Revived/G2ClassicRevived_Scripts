@@ -430,7 +430,7 @@ func void use_REVIVED_LEARN_TALENTS_ALL()
 	Npc_SetTalentSkill	(self, NPC_TALENT_MAGE, 			6);
 	Npc_SetTalentSkill	(self, NPC_TALENT_PICKLOCK, 		1);
 	Npc_SetTalentSkill	(self, NPC_TALENT_SNEAK, 			1);
-	Npc_SetTalentSkill	(self, NPC_TALENT_ACROBAT, 			1);
+	B_SetAcrobaticsLevel(self, 2);
 	
 	Npc_SetTalentSkill	(self, NPC_TALENT_PICKPOCKET, 		1);
 
