@@ -1,27 +1,14 @@
-// The engine's acrobatics talent flag represents rank II, including in older saves.
-var int Hero_AcrobaticsLevel;
-
-func int B_GetAcrobaticsLevel (var C_NPC slf)
+func int B_GetAcrobaticsLevel(var C_NPC slf)
 {
-	if (Npc_GetTalentSkill(slf, NPC_TALENT_ACROBAT) == 1)
-	{
-		return 2;
-	};
-
-	if (Npc_IsPlayer(slf))
-	{
-		return Hero_AcrobaticsLevel;
-	};
-
-	return 0;
+	return slf.aivar[AIV_AcrobaticsLevel];
 };
 
-func int B_GetNextAcrobaticsLevel (var C_NPC slf)
+func int B_GetNextAcrobaticsLevel(var C_NPC slf)
 {
 	var int level;
 	level = B_GetAcrobaticsLevel(slf);
 
-	if (Npc_IsPlayer(slf) && (level < 2))
+	if (level < 2)
 	{
 		return level + 1;
 	};
@@ -29,7 +16,7 @@ func int B_GetNextAcrobaticsLevel (var C_NPC slf)
 	return 0;
 };
 
-func string B_GetAcrobaticsLearnText (var int level)
+func string B_GetAcrobaticsLearnText(var int level)
 {
 	if (level == 1)
 	{
@@ -39,7 +26,7 @@ func string B_GetAcrobaticsLearnText (var int level)
 	return ConcatStrings(PRINT_LearnAcrobat, " II");
 };
 
-func void B_UpdateAcrobaticsOverlay (var C_NPC slf)
+func void B_UpdateAcrobaticsOverlay(var C_NPC slf)
 {
 	var int level;
 	level = B_GetAcrobaticsLevel(slf);
@@ -63,22 +50,18 @@ func void B_UpdateAcrobaticsOverlay (var C_NPC slf)
 	};
 };
 
-func void B_SetAcrobaticsLevel (var C_NPC slf, var int level)
+func void B_SetAcrobaticsLevel(var C_NPC slf, var int level)
 {
-	if (!Npc_IsPlayer(slf) || (level < 0) || (level > 2))
+	if (level < 0 || level > 2)
 	{
 		return;
 	};
 
 	var int nativeLevel;
 	nativeLevel = 0;
-	Hero_AcrobaticsLevel = 0;
+	slf.aivar[AIV_AcrobaticsLevel] = level;
 
-	if (level == 1)
-	{
-		Hero_AcrobaticsLevel = 1;
-	}
-	else if (level == 2)
+	if (level == 2)
 	{
 		nativeLevel = 1;
 	};

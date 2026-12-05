@@ -94,9 +94,6 @@ INSTANCE CH (NPC_DEFAULT)
 	// ------ Attribute ------
 	B_SetAttributesToChapter (self, 1);																	
 	
-	// ------ NSC-relevante Talente vergeben ------
-	B_GiveNpcTalents (self);
-	
 	// ------ Kampf-Talente ------																		
 	//B_SetFightSkills (self, 70); 
 		
@@ -114,6 +111,9 @@ INSTANCE CH (NPC_DEFAULT)
 	B_SetNpcFullVisual (self, MALE, "Hum_Head_Pony", Face_Special_Hero, Body_Special_Hero2, Body_Player, Teeth_Normal, NO_ARMOR);	
 	Mdl_SetModelFatness	(self, 0);
 	Mdl_ApplyOverlayMds	(self, "Humans_Relaxed.mds"); 
+
+	// ------ NSC-relevante Talente vergeben ------
+	B_GiveNpcTalents (self);
 
 	// ------ TA anmelden ------
 	daily_routine 		= Rtn_Start_0;

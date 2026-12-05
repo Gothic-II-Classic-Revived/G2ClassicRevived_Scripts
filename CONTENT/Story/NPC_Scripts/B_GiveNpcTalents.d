@@ -9,7 +9,7 @@ func void B_GiveNpcTalents (var C_NPC slf)
 	// ------ Sonstige Talente ------
 	Npc_SetTalentSkill	(slf, NPC_TALENT_PICKLOCK, 		1); //hängt ab von DEX (auf Programmebene)
 	Npc_SetTalentSkill	(slf, NPC_TALENT_SNEAK, 			1);
-	Npc_SetTalentSkill	(slf, NPC_TALENT_ACROBAT, 			0);
+	B_SetAcrobaticsLevel(slf, 0);
 	
 	Npc_SetTalentSkill	(slf, NPC_TALENT_PICKPOCKET, 		0);	//hängt ab von DEX (auf Scriptebene)
 	Npc_SetTalentSkill	(slf, NPC_TALENT_SMITH, 			1);
