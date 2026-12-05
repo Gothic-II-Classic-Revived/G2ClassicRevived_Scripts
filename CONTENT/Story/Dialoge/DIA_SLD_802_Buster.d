@@ -607,6 +607,20 @@ FUNC VOID DIA_Buster_Acrobatics_Back ()
 	Info_ClearChoices (DIA_Buster_Acrobatics);
 };
 
+FUNC VOID DIA_Buster_Acrobatics_UpdateChoices()
+{
+	Info_ClearChoices(DIA_Buster_Acrobatics);
+
+	var int level;
+	level = B_GetNextAcrobaticsLevel(other);
+
+	if (level > 0)
+	{
+		Info_AddChoice(DIA_Buster_Acrobatics, DIALOG_BACK, DIA_Buster_Acrobatics_Back);
+		Info_AddChoice(DIA_Buster_Acrobatics, B_BuildLearnString(B_GetAcrobaticsLearnText(level), B_GetLearnCostTalent(other, NPC_TALENT_ACROBAT, level)), DIA_Buster_Acrobatics_Teach);
+	};
+};
+
 FUNC VOID DIA_Buster_Acrobatics_Info()
 {	
 	AI_Output (other, self,"DIA_Dragomir_Learn_15_00"); //Can you teach me something?
@@ -618,29 +632,23 @@ FUNC VOID DIA_Buster_Acrobatics_Info()
 		B_LogEntry (Topic_SoldierTeacher,"Buster can teach me acrobatics.");
 		BusterLOGAcrobat = TRUE;
 	};
-	Info_ClearChoices 	(DIA_Buster_Acrobatics);
-	Info_AddChoice 		(DIA_Buster_Acrobatics,	DIALOG_BACK, DIA_Buster_Acrobatics_Back);
 
-	var int level; level = B_GetNextAcrobaticsLevel(other);
-
-	if (level > 0)
-	{
-		Info_AddChoice(DIA_Buster_Acrobatics, B_BuildLearnString(B_GetAcrobaticsLearnText(level), B_GetLearnCostTalent(other, NPC_TALENT_ACROBAT, level)), DIA_Buster_Acrobatics_Teach);
-	};
+	DIA_Buster_Acrobatics_UpdateChoices();
 };
 
 FUNC VOID DIA_Buster_Acrobatics_Teach ()
 {
-	if (!B_TeachThiefTalent(self, other, NPC_TALENT_ACROBAT))
-	{
-		return;
-	};
+	var int learned;
+	learned = B_TeachThiefTalent(self, other, NPC_TALENT_ACROBAT);
 
-	Info_ClearChoices(DIA_Buster_Acrobatics);
+	DIA_Buster_Acrobatics_UpdateChoices();
 
-	if (B_GetAcrobaticsLevel(other) == 2)
+	if (learned && (B_GetAcrobaticsLevel(other) == 1))
 	{
 		AI_Output (self, other,"DIA_Buster_Acrobatics_13_02"); //As soon as you've gained control of your body, you'll be able to jump much further.
+	}
+	else if (learned && (B_GetAcrobaticsLevel(other) == 2))
+	{
 		AI_Output (self, other,"DIA_Buster_Acrobatics_13_03"); //You'll learn how to roll off and what's the best way to land when falling. But don't forget, you're not immortal!
 		AI_Output (self, other,"DIA_Buster_Acrobatics_13_04"); //Acrobatics can also be very useful during a battle. You'll be able to change the distance between you and your foe very quickly. Good luck!
 	};
