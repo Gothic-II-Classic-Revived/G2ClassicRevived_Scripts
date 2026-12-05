@@ -1184,7 +1184,6 @@ const int AIV_DragonFightStage		= 91;
 const int AIV_DragonSpecialCooldown	= 92;
 const int AIV_DragonSpecialLastSecond	= 93;
 const int AIV_DragonSpecialPhase		= 94;
-const int AIV_AcrobaticsLevel		= 98;
 
 const int DRAGON_STAGE_DORMANT		= 0;
 const int DRAGON_STAGE_ONE			= 1;

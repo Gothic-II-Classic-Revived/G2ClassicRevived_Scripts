@@ -1,6 +1,18 @@
+var int Hero_AcrobaticsLevel; // Rank I is script-only. The native talent flag represents rank II
+
 func int B_GetAcrobaticsLevel(var C_NPC slf)
 {
-	return slf.aivar[AIV_AcrobaticsLevel];
+	if (Npc_GetTalentSkill(slf, NPC_TALENT_ACROBAT) == 1)
+	{
+		return 2;
+	};
+
+	if (Npc_IsPlayer(slf))
+	{
+		return Hero_AcrobaticsLevel;
+	};
+
+	return 0;
 };
 
 func int B_GetNextAcrobaticsLevel(var C_NPC slf)
@@ -8,7 +20,7 @@ func int B_GetNextAcrobaticsLevel(var C_NPC slf)
 	var int level;
 	level = B_GetAcrobaticsLevel(slf);
 
-	if (level < 2)
+	if (Npc_IsPlayer(slf) && (level < 2))
 	{
 		return level + 1;
 	};
@@ -52,17 +64,22 @@ func void B_UpdateAcrobaticsOverlay(var C_NPC slf)
 
 func void B_SetAcrobaticsLevel(var C_NPC slf, var int level)
 {
-	if (level < 0 || level > 2)
+	if (!Npc_IsPlayer(slf) || (level < 0) || (level > 2))
 	{
 		return;
 	};
 
 	var int nativeLevel;
 	nativeLevel = 0;
-	slf.aivar[AIV_AcrobaticsLevel] = level;
+	Hero_AcrobaticsLevel = 0;
 
-	if (level == 2)
+	if (level == 1)
 	{
+		Hero_AcrobaticsLevel = 1;
+	}
+	else if (level == 2)
+	{
+		Hero_AcrobaticsLevel = 2;
 		nativeLevel = 1;
 	};
 

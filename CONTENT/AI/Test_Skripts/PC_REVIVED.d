@@ -20,7 +20,7 @@ INSTANCE PC_REVIVED(NPC_DEFAULT)
 	Npc_SetTalentSkill	(self, NPC_TALENT_MAGE, 			6);
 	Npc_SetTalentSkill	(self, NPC_TALENT_PICKLOCK, 		1);
 	Npc_SetTalentSkill	(self, NPC_TALENT_SNEAK, 			1);
-	B_SetAcrobaticsLevel(self, 2);
+	Npc_SetTalentSkill	(self, NPC_TALENT_ACROBAT, 			1);
 	
 	Npc_SetTalentSkill	(self, NPC_TALENT_PICKPOCKET, 		1);
 	Npc_SetTalentSkill	(self, NPC_TALENT_SMITH, 			1);
