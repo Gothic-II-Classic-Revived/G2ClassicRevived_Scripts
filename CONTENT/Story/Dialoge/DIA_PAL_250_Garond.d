@@ -474,7 +474,7 @@ FUNC INT DIA_Garond_zahlen_Condition()
 FUNC VOID DIA_Garond_zahlen_Info()
 {		
 	AI_Output (other,self ,"DIA_Garond_zahlen_15_00"); //How much will you pay me for the job?
-	AI_Output (self ,other,"DIA_Garond_zahlen_10_01"); //(irritated) I am not used to haggling with mercenaries.
+	AI_Output (self ,other,"DIA_Garond_zahlen_10_01"); //I am not used to haggling with mercenaries.
 	AI_Output (self ,other,"DIA_Garond_zahlen_10_02"); //Oh well, I guess I have no choice. I'll pay you 500 gold pieces if you take care of this mission for me.
 };
 // ************************************************************
@@ -1167,7 +1167,7 @@ func int DIA_Garond_AllDragonDead_Condition ()
 func void DIA_Garond_AllDragonDead_Info ()
 {
 	AI_Output (other, self, "DIA_Garond_AllDragonDead_15_00"); //All the dragons are dead.
-	AI_Output (self, other, "DIA_Garond_AllDragonDead_10_01"); //(in disbelief) All of them? So evil has been vanquished forever?
+	AI_Output (self, other, "DIA_Garond_AllDragonDead_10_01"); //All of them? So evil has been vanquished forever?
 	AI_Output (other, self, "DIA_Garond_AllDragonDead_15_02"); //No, alas not. Their leader still remains.
 	AI_Output (self, other, "DIA_Garond_AllDragonDead_10_03"); //Weren't the dragons the leaders of the orcs?
 	AI_Output (other, self, "DIA_Garond_AllDragonDead_15_04"); //Yes, true, but they also have their own master. We must get rid of him as well.

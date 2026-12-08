@@ -85,7 +85,7 @@ func int DIA_Biff_DI_perm_Condition ()
 func void DIA_Biff_DI_perm_Info ()
 {
 	AI_Output			(other, self, "DIA_Biff_DI_perm_15_00"); //All ship-shape aboard?
-	AI_Output			(self, other, "DIA_Biff_DI_perm_07_01"); //(irritated) Yeah, yeah. All is quiet.
+	AI_Output			(self, other, "DIA_Biff_DI_perm_07_01"); //Yeah, yeah. All is quiet.
 	AI_StopProcessInfos (self);
 };
 

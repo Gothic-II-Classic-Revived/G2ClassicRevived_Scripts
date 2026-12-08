@@ -42,8 +42,8 @@ func int DIA_Wulfgar_Hallo_Condition ()
 func void DIA_Wulfgar_Hallo_Info ()
 {
 	AI_Output (other, self, "DIA_Wulfgar_Hallo_15_00"); //How's your duty?
-	AI_Output (self, other, "DIA_Wulfgar_Hallo_04_01"); //(scornful) These boys swing their swords like farmers.
-	AI_Output (self, other, "DIA_Wulfgar_Hallo_04_02"); //(convinced) But when I'm done with them, every single one of them will be a tough, hard bastard.
+	AI_Output (self, other, "DIA_Wulfgar_Hallo_04_01"); //These boys swing their swords like farmers.
+	AI_Output (self, other, "DIA_Wulfgar_Hallo_04_02"); //But when I'm done with them, every single one of them will be a tough, hard bastard.
 };
 
 // *************************************************
@@ -111,7 +111,7 @@ func void DIA_Wulfgar_AboutMiliz_Info ()
 {
 	AI_Output (other, self, "DIA_Wulfgar_AboutMiliz_15_00"); //What's it like with the militia?
 	AI_Output (self, other, "DIA_Wulfgar_AboutMiliz_04_01"); //Lord Andre is our commander now.
-	AI_Output (self, other, "DIA_Wulfgar_AboutMiliz_04_02"); //The militia used to report to the governor. (laughs) He had no idea what we do here.
+	AI_Output (self, other, "DIA_Wulfgar_AboutMiliz_04_02"); //The militia used to report to the governor. He had no idea what we do here.
 	AI_Output (self, other, "DIA_Wulfgar_AboutMiliz_04_03"); //But Lord Andre knows what he's doing. He takes good care of the men.
 	AI_Output (self, other, "DIA_Wulfgar_AboutMiliz_04_04"); //Everyone who starts here gets some decent armor and a good weapon.
 	AI_Output (self, other, "DIA_Wulfgar_AboutMiliz_04_05"); //And there are bonuses if you've done a good job. He pays a bounty for every criminal captured.
@@ -153,7 +153,7 @@ func void DIA_Wulfgar_CanYouTrain_Info ()
 		AI_Output (self, other, "DIA_Wulfgar_CanYouTrain_04_03"); //But that's only true for combat training. All other kinds of training are reserved for the militia.
 		AI_Output (self, other, "DIA_Wulfgar_CanYouTrain_04_04"); //Can you at least halfway handle a weapon?
 		AI_Output (other, self, "DIA_Wulfgar_CanYouTrain_15_05"); //I think so...
-		AI_Output (self, other, "DIA_Wulfgar_CanYouTrain_04_06"); //(sighs) All right - you can start when you're ready.
+		AI_Output (self, other, "DIA_Wulfgar_CanYouTrain_04_06"); //All right - you can start when you're ready.
 		Log_CreateTopic (Topic_CityTeacher, LOG_NOTE);
 		B_LogEntry (Topic_CityTeacher, "Wulfgar, the city guardsman, can teach me one-handed and two-handed fighting.");
 		Wulfgar_Teach1H = TRUE;	

@@ -135,7 +135,7 @@ func void DIA_Coragon_WhatsUp_Info ()
 	AI_Output (self ,other, "DIA_ADDON_NEW_Coragon_Add_09_01"); //Ah, don't remind me. Lord Andre is serving free beer at the gallows square.
 	AI_Output (self ,other, "DIA_ADDON_NEW_Coragon_Add_09_02"); //Hardly anybody comes here now except for the rich people from the upper quarter.
 	AI_Output (other, self, "DIA_Coragon_Add_15_03"); //What's wrong with them?
-	AI_Output (self ,other, "DIA_ADDON_NEW_Coragon_Add_09_04"); //(laughs) Some of those swells can really get on your nerves.
+	AI_Output (self ,other, "DIA_ADDON_NEW_Coragon_Add_09_04"); //Some of those swells can really get on your nerves.
 	AI_Output (self ,other, "DIA_ADDON_NEW_Coragon_Add_09_05"); //Take that Valentino, for instance - I can't stand the sight of him.
 	AI_Output (self ,other, "DIA_ADDON_NEW_Coragon_Add_09_06"); //But I can't pick my customers. I need every coin I can make.
 	AI_Output (self ,other, "DIA_ADDON_NEW_Coragon_Add_09_07"); //What little I had managed to save has been stolen, along with all my silver.
@@ -256,7 +256,7 @@ func int DIA_Coragon_Schuldenbuch_Condition ()
 func void DIA_Coragon_Schuldenbuch_Info ()
 {
 	AI_Output (other, self,"DIA_Coragon_Add_15_15"); //Look what I have here...
-	AI_Output (self ,other,"DIA_ADDON_NEW_Coragon_Add_09_16"); //Mmm? (surprised) But this is Lehmar's ledger!
+	AI_Output (self ,other,"DIA_ADDON_NEW_Coragon_Add_09_16"); //Mmm? But this is Lehmar's ledger!
 	AI_Output (self ,other,"DIA_ADDON_NEW_Coragon_Add_09_17"); //What are you planning to do with that?
 };
 

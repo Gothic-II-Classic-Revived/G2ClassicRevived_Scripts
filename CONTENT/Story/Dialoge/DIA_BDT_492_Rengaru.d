@@ -268,8 +268,8 @@ func void DIA_Rengaru_INKNAST_HauAb ()
 func void DIA_Rengaru_INKNAST_Knast ()
 {
 	AI_Output (other, self, "DIA_Rengaru_INKNAST_Knast_15_00"); //I'll see to it that you are put behind bars.
-	AI_Output (self, other, "DIA_Rengaru_INKNAST_Knast_07_01"); //(tired) I don't want any more trouble. If you think that's what you should do, then be my guest.
-	AI_Output (self, other, "DIA_Rengaru_INKNAST_Knast_07_02"); //(warning) Be careful, though - my friends are not going to like what you're pulling here...
+	AI_Output (self, other, "DIA_Rengaru_INKNAST_Knast_07_01"); //I don't want any more trouble. If you think that's what you should do, then be my guest.
+	AI_Output (self, other, "DIA_Rengaru_INKNAST_Knast_07_02"); //Be careful, though - my friends are not going to like what you're pulling here...
 
 	
 	Rengaru_InKnast		= TRUE; 	

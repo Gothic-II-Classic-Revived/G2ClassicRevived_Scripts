@@ -125,7 +125,7 @@ func void DIA_Kardif_Hallo_Info ()
 FUNC VOID DIA_Kardif_Hallo_Zehn()
 {
 	AI_Output (other, self, "DIA_Kardif_Hallo_Zehn_15_00"); //All right, agreed.
-	AI_Output (self, other, "DIA_Kardif_Hallo_Zehn_14_01"); //You struck a good bargain (grins). I'm always at your service.
+	AI_Output (self, other, "DIA_Kardif_Hallo_Zehn_14_01"); //You struck a good bargain. I'm always at your service.
 	
 	Kardif_Deal = 10;
 	Info_ClearChoices (DIA_Kardif_Hallo);
@@ -133,7 +133,7 @@ FUNC VOID DIA_Kardif_Hallo_Zehn()
 FUNC VOID DIA_Kardif_Hallo_Angebot()
 {
 	AI_Output (other, self, "DIA_Kardif_Hallo_Angebot_15_00"); //I'll give you no more than 5 for your information.
-	AI_Output (self, other, "DIA_Kardif_Hallo_Angebot_14_01"); //What, 5 gold pieces? Are you trying to ruin me? (thinks briefly) - Let's make it 7.
+	AI_Output (self, other, "DIA_Kardif_Hallo_Angebot_14_01"); //What, 5 gold pieces? Are you trying to ruin me? - Let's make it 7.
 	
 	Info_ClearChoices (DIA_Kardif_Hallo);
 	Info_AddChoice 	  (DIA_Kardif_Hallo,"No, it doesn't work that way. Let's say 6!",DIA_Kardif_Hallo_KeinDeal);
@@ -151,7 +151,7 @@ FUNC VOID DIA_Kardif_Hallo_Hart()
 FUNC VOID DIA_Kardif_Hallo_Sieben()
 {
 	AI_Output (other, self, "DIA_Kardif_Hallo_Sieben_15_00"); //OK, 7 gold pieces sounds fair.
-	AI_Output (self, other, "DIA_Kardif_Hallo_Sieben_14_01"); //(grins) A wise decision. Well, so if there's anything you want to know, ask me.
+	AI_Output (self, other, "DIA_Kardif_Hallo_Sieben_14_01"); //A wise decision. Well, so if there's anything you want to know, ask me.
 	
 	Kardif_Deal = 7;
 	Info_ClearChoices (DIA_Kardif_Hallo);
@@ -159,7 +159,7 @@ FUNC VOID DIA_Kardif_Hallo_Sieben()
 FUNC VOID DIA_Kardif_Hallo_Ablehnen()
 {
 	AI_Output (other, self, "DIA_Kardif_Hallo_Ablehnen_15_00"); //No, I don't need your information that bad.
-	AI_Output (self, other, "DIA_Kardif_Hallo_Ablehnen_14_01"); //Hey, wait... (sigh) - all right, 5 gold pieces. But that's my final offer!
+	AI_Output (self, other, "DIA_Kardif_Hallo_Ablehnen_14_01"); //Hey, wait... - all right, 5 gold pieces. But that's my final offer!
 	
 	Info_ClearChoices (DIA_Kardif_Hallo);
 	Info_AddChoice 	  (DIA_Kardif_Hallo,"Why couldn't you say that right away?",DIA_Kardif_Hallo_Fuenf);
@@ -310,7 +310,7 @@ func void DIA_Kardif_Lehmar_Info ()
 	if B_GiveInvItems (other,self,ItMi_Gold, Kardif_Deal)
 	{
 		AI_Output (other, self, "DIA_Kardif_Add_15_00"); //Who's in debt to Lehmar?
-		AI_Output (self, other, "DIA_Kardif_Add_14_01"); //(laughs) If you want to know that, you should take a look in his ledger.
+		AI_Output (self, other, "DIA_Kardif_Add_14_01"); //If you want to know that, you should take a look in his ledger.
 		AI_Output (self, other, "DIA_Kardif_Add_14_02"); //Only it might be pretty difficult to do that without him noticing.
 		AI_Output (self, other, "DIA_Kardif_Add_14_03"); //As far as I know, he always carries it with him...
 		
@@ -398,9 +398,9 @@ func void DIA_Kardif_Lernen_Info ()
 		AI_Output (self, other, "DIA_Kardif_Lernen_14_03"); //Alrik knows a lot about fighting. And Lares is a cunning rogue. He's down here at the harbor sometimes as well.
 		AI_Output (self, other, "DIA_Kardif_Lernen_14_04"); //And if you're crazy enough to go see old Ignaz - he knows all about aleche... almich... potions.
 		AI_Output (other, self, "DIA_Kardif_Lernen_15_05"); //Where can I find all these people?
-		AI_Output (self, other, "DIA_Kardif_Lernen_14_06"); //(groans) Boy, the King will have won his war against the orcs before I'm done explaining that to you.
+		AI_Output (self, other, "DIA_Kardif_Lernen_14_06"); //Boy, the King will have won his war against the orcs before I'm done explaining that to you.
 		AI_Output (self, other, "DIA_Kardif_Lernen_14_07"); //Just look around the harbor district, and you're bound to find them. And if you don't know your way about, go to Brahim and buy yourself a map.
-		AI_Output (self, other, "DIA_Kardif_Lernen_14_08"); //HE is easy to find. His hut is right next to my pub. (murmurs) I should have charged double for that one.
+		AI_Output (self, other, "DIA_Kardif_Lernen_14_08"); //HE is easy to find. His hut is right next to my pub. I should have charged double for that one.
 		
 		Log_CreateTopic (Topic_CityTeacher,LOG_NOTE);
 		
@@ -649,7 +649,7 @@ func void DIA_Kardif_SENDATTILA_Info ()
 	AI_Output (self, other, "DIA_Kardif_SENDATTILA_14_03"); //He wants to meet you. Behind Halvor's fish shop.
 	AI_Output (self, other, "DIA_Kardif_SENDATTILA_14_04"); //This piece of information is free - but that's an exception, kid! Anything beyond that will cost you.
 	AI_Output (other, self, "DIA_Kardif_SENDATTILA_15_05"); //What did the guy look like?
-	AI_Output (self, other, "DIA_Kardif_SENDATTILA_14_06"); //I could tell you that - but you need to pay for it, my friend. (grins)
+	AI_Output (self, other, "DIA_Kardif_SENDATTILA_14_06"); //I could tell you that - but you need to pay for it, my friend.
 	
 	if (Kardif_Deal == 0)
 	{
@@ -758,7 +758,7 @@ FUNC VOID DIA_Kardif_Zeichen_Info()
 {
 	AI_PlayAni (other, "T_YES");
 	AI_Output (self, other, "DIA_Kardif_Zeichen_14_00");//Ah, you're involved with the gang. All right. In that case, I've got something for you.
-	AI_Output (self, other, "DIA_Kardif_Zeichen_14_01");//(quietly) If you ever need some lock picks, come to me. I still have a few around. Just ask me for something to drink.
+	AI_Output (self, other, "DIA_Kardif_Zeichen_14_01");//If you ever need some lock picks, come to me. I still have a few around. Just ask me for something to drink.
 	
 	CreateInvItems (self, ItKe_Lockpick, 20);
 };

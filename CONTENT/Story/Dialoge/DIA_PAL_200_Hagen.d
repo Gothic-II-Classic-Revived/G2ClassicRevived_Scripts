@@ -343,7 +343,7 @@ func void DIA_Lord_Hagen_Frieden_Info ()
 {
 	AI_Output (other, self, "DIA_Lord_Hagen_Frieden_15_00"); //I bring an offer of peace from the mercenaries!
 	B_GiveInvItems (other, self, itwr_Passage_MIS, 1);
-	AI_Output (self, other, "DIA_Lord_Hagen_Frieden_04_01"); //(grumpily) Hm - show me!
+	AI_Output (self, other, "DIA_Lord_Hagen_Frieden_04_01"); //Hm - show me!
 	B_UseFakeScroll ();
 	AI_Output (self, other, "DIA_Lord_Hagen_Frieden_04_02"); //I know General Lee. I also know the circumstances under which he was condemned to forced labor in the colony.
 	AI_Output (self, other, "DIA_Lord_Hagen_Frieden_04_03"); //I consider him to be an honorable man. I am prepared to grant him absolution - only him!
@@ -387,7 +387,7 @@ func void DIA_Lord_Hagen_Armee_Info ()
 		AI_Output (self, other, "DIA_Lord_Hagen_Armee_04_03"); //Is this merely a trick to make me believe that it is necessary to form an alliance with the mercenaries?
 		AI_Output (other, self, "DIA_Lord_Hagen_Armee_15_04"); //No.
 	};
-	AI_Output (self, other, "DIA_Lord_Hagen_Armee_04_05"); //(skeptical) What army is that supposed to be?
+	AI_Output (self, other, "DIA_Lord_Hagen_Armee_04_05"); //What army is that supposed to be?
 	AI_Output (other, self, "DIA_Lord_Hagen_Armee_15_06"); //An army of dragons who have gathered hosts of their minions around them.
 	AI_Output (self, other, "DIA_Lord_Hagen_Armee_04_07"); //Dragons? According to the old scriptures it is many centuries since dragons were last sighted.
 	AI_Output (self, other, "DIA_Lord_Hagen_Armee_04_08"); //Tell me - why should I believe a word you say?
@@ -463,7 +463,7 @@ func int DIA_Lord_Hagen_Auge_Condition ()
 func void DIA_Lord_Hagen_Auge_Info ()
 {
 	AI_Output (other, self, "DIA_Lord_Hagen_Auge_15_00"); //What do you know about the Eye of Innos?
-	AI_Output (self, other, "DIA_Lord_Hagen_Auge_04_01"); //It is a divine artifact. (pensive) In the old prophecies it is mentioned in connection with dragons.
+	AI_Output (self, other, "DIA_Lord_Hagen_Auge_04_01"); //It is a divine artifact. In the old prophecies it is mentioned in connection with dragons.
 	AI_Output (self, other, "DIA_Lord_Hagen_Auge_04_02"); //However, the scriptures also say that only a Chosen of Innos can wear it.
 	
 	if (other.guild == GIL_KDF)
@@ -754,9 +754,9 @@ FUNC VOID DIA_Lord_Hagen_Knight_No ()
 FUNC VOID DIA_Lord_Hagen_Knight_Yes()
 {
 	AI_Output (other,self ,"DIA_Lord_Hagen_Knight_Yes_15_00"); //I am ready!
-	AI_Output (self ,other,"DIA_Lord_Hagen_Knight_Yes_04_01"); //(serious) Then so shall it be!
-	AI_Output (self ,other,"DIA_Lord_Hagen_Knight_Yes_04_02"); //(serious) Many men have taken this path and given their lives in the name of Innos.
-	AI_Output (self ,other,"DIA_Lord_Hagen_Knight_Yes_04_03"); //(serious) Do you swear that your deeds will honor their deaths and proclaim the fame of Innos?
+	AI_Output (self ,other,"DIA_Lord_Hagen_Knight_Yes_04_01"); //Then so shall it be!
+	AI_Output (self ,other,"DIA_Lord_Hagen_Knight_Yes_04_02"); //Many men have taken this path and given their lives in the name of Innos.
+	AI_Output (self ,other,"DIA_Lord_Hagen_Knight_Yes_04_03"); //Do you swear that your deeds will honor their deaths and proclaim the fame of Innos?
 	AI_Output (other,self ,"DIA_Lord_Hagen_Knight_Yes_15_04"); //I swear!
 	AI_Output (self ,other,"DIA_Lord_Hagen_Knight_Yes_04_05"); //Then, from now on, you are a member of our fellowship.
 	AI_Output (self ,other,"DIA_Lord_Hagen_Knight_Yes_04_06"); //I hereby appoint you a warrior of Innos.
@@ -899,7 +899,7 @@ FUNC VOID DIA_Lord_Hagen_KAP3U4_PERM_Info()
 		AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_05"); //We must do something against the dragons.
 		if (Hagen_KnowsEyeKaputt == FALSE)
 		{
-			AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_06"); //(to himself) Perhaps the Eye of Innos can save us all now...
+			AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_06"); //Perhaps the Eye of Innos can save us all now...
 		};
 	}
 	else
@@ -1136,7 +1136,7 @@ FUNC VOID DIA_Lord_Hagen_Cornelius_Info ()
 	AI_Output			(other, self, "DIA_Lord_Hagen_Cornelius_15_00"); //Cornelius lied.
 	AI_Output			(self, other, "DIA_Lord_Hagen_Cornelius_04_01"); //How do you know that?
 	AI_Output			(other,self , "DIA_Lord_Hagen_Cornelius_15_02"); //Here, I've got his diary. Everything's in there.
-	AI_Output			(self ,other, "DIA_Lord_Hagen_Cornelius_04_03"); //(furious) That slimy little criminal!
+	AI_Output			(self ,other, "DIA_Lord_Hagen_Cornelius_04_03"); //That slimy little criminal!
 	AI_Output			(self ,other, "DIA_Lord_Hagen_Cornelius_04_04"); //In view of the new evidence, there is nothing else I can do.
 	AI_Output			(self ,other, "DIA_Lord_Hagen_Cornelius_04_05"); //By virtue of the office granted me by king and church, I declare...
 	AI_Output			(self ,other, "DIA_Lord_Hagen_Cornelius_04_06"); //... that the prisoner Bennet is exonerated of all charges and is thereby a free man.
@@ -1203,7 +1203,7 @@ FUNC INT DIA_Lord_Hagen_AugeAmStart_Condition ()
 FUNC VOID DIA_Lord_Hagen_AugeAmStart_Info ()
 {
 	AI_Output (other, self, "DIA_Lord_Hagen_Add_15_10"); //I carry the Eye!
-	AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_11"); //(reverently) You bear the Eye!
+	AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_11"); //You bear the Eye!
 	if (Hagen_KnowsEyeKaputt == TRUE)
 	{
 		AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_12"); //And you have put it back together!
@@ -1478,7 +1478,7 @@ FUNC VOID DIA_Lord_Hagen_AllDragonsDead_Info()
 	AI_Output (self ,other,"DIA_Lord_Hagen_AllDragonsDead_04_02"); //Where is the ore?
 	AI_Output (other,self ,"DIA_Lord_Hagen_AllDragonsDead_15_03"); //The orcs are still besieging the castle in the Valley of Mines. Garond stands no chance of leaving the castle before the siege is ended.
 	
-	AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_20"); //(furious) Damnit!
+	AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_20"); //Damnit!
 	AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_21"); //If Garond isn't capable of handling the situation, then I shall have to see to it myself.
 	AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_22"); //A few orcs won't stop me! Not me!
 	AI_Output (self ,other, "DIA_Lord_Hagen_Add_04_23"); //I have already informed my men. We are preparing for departure.
@@ -1522,7 +1522,7 @@ FUNC VOID DIA_Lord_Hagen_NeedShip_Info()
 	}
 	else if (hero.guild == GIL_KDF)
 	{
-		AI_Output (self ,other,"DIA_Lord_Hagen_NeedShip_04_02"); //(laughs) I hear that almost every day, reverend. But...
+		AI_Output (self ,other,"DIA_Lord_Hagen_NeedShip_04_02"); //I hear that almost every day, reverend. But...
 	};
 
 	AI_Output (self ,other,"DIA_Lord_Hagen_NeedShip_04_03"); //You do not even have a captain, to say nothing of a crew.

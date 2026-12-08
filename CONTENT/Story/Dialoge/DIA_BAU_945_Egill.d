@@ -145,7 +145,7 @@ func int DIA_Egill_STREIT2_Condition ()
 func void DIA_Egill_STREIT2_Info ()
 {
 	AI_Output			(other, self, "DIA_Egill_STREIT2_15_00"); //Your brother tells a similar story.
-	AI_Output			(self, other, "DIA_Egill_STREIT2_08_01"); //(slyly) Aha. What exactly does he say?
+	AI_Output			(self, other, "DIA_Egill_STREIT2_08_01"); //Aha. What exactly does he say?
 	AI_Output			(other, self, "DIA_Egill_STREIT2_15_02"); //That he has also done away with plenty of field raiders.
 	AI_Output			(self, other, "DIA_Egill_STREIT2_08_03"); //What? That loser can't even find his way home by himself.
 	AI_Output			(self, other, "DIA_Egill_STREIT2_08_04"); //Tell him he shouldn't brag like that.

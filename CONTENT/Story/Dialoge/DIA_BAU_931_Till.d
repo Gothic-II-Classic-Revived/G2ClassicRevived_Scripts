@@ -65,7 +65,7 @@ func void DIA_Till_HALLO_Info ()
 func void DIA_Till_HALLO_selber ()
 {
 	AI_Output			(other, self, "DIA_Till_HALLO_selber_15_00"); //Are you in charge here?
-	AI_Output			(self, other, "DIA_Till_HALLO_selber_03_01"); //(intimidated) Eh. No, I'm only Sekob's son. But once my old man is no longer with us, then all the land you can see here will belong to me.
+	AI_Output			(self, other, "DIA_Till_HALLO_selber_03_01"); //Eh. No, I'm only Sekob's son. But once my old man is no longer with us, then all the land you can see here will belong to me.
 	AI_Output			(other, self, "DIA_Till_HALLO_selber_15_02"); //Amazing!
 
 	Info_ClearChoices	(DIA_Till_HALLO);
@@ -241,7 +241,7 @@ func int DIA_Till_BRONKO_Condition ()
 func void DIA_Till_BRONKO_Info ()
 {
 	AI_Output			(other, self, "DIA_Till_BRONKO_15_00"); //There's this guy who demands a toll from every passer-by, claiming HE's the farmer.
-	AI_Output			(self, other, "DIA_Till_BRONKO_03_01"); //(sheepish) Eh. Yes. I know. That's Bronco. He does whatever he wants.
+	AI_Output			(self, other, "DIA_Till_BRONKO_03_01"); //Eh. Yes. I know. That's Bronco. He does whatever he wants.
 	AI_Output			(self, other, "DIA_Till_BRONKO_03_02"); //Not that I haven't pounded it into him a thousand times that he should finally get back to work.
 	AI_Output			(other, self, "DIA_Till_BRONKO_15_03"); //But?
 	AI_Output			(self, other, "DIA_Till_BRONKO_03_04"); //He just doesn't do it.
@@ -411,7 +411,7 @@ func void DIA_Till_BRONKOWIEDERANARBEIT_Info ()
 	
 	if (Till_Angebot <= 50)
 		{
-			AI_Output			(self, other, "DIA_Till_BRONKOWIEDERANARBEIT_03_03"); //(hesitantly) Mmh. Well. Business is business, right?
+			AI_Output			(self, other, "DIA_Till_BRONKOWIEDERANARBEIT_03_03"); //Mmh. Well. Business is business, right?
 
 			CreateInvItems (self, ItMi_Gold, Till_Angebot);									
 			B_GiveInvItems (self, other, ItMi_Gold, Till_Angebot);

@@ -191,7 +191,7 @@ FUNC VOID DIA_Daron_Spenden_Info()
 {	
 	AI_Output (other, self,"DIA_Daron_Spenden_15_00");//So how much does a donation usually run to here?
 	AI_Output (self, other,"DIA_Daron_Spenden_10_01");//Well, that depends on what percentage you want to give. Let me see how much you brought.
-	AI_Output (self, other,"DIA_Daron_Spenden_10_02");//(looking in money pouch) Mmmmh hmmm...
+	AI_Output (self, other,"DIA_Daron_Spenden_10_02");//Mmmmh hmmm...
 	
 	if (Npc_HasItems (other, ItMi_Gold) < 10)
 	{
@@ -383,9 +383,9 @@ func void DIA_Addon_Daron_GuildHelp_Info ()
 	AI_Output	(other, self, "DIA_Addon_Daron_GuildHelp_15_02"); //What's the problem?
 	AI_Output	(self, other, "DIA_Addon_Daron_GuildHelp_10_03"); //A very valuable statuette has been sent to the monastery from the mainland. But it never arrived at the monastery.
 	AI_Output	(other, self, "DIA_Addon_Daron_GuildHelp_15_04"); //Has the ship been raided?
-	AI_Output	(self, other, "DIA_Addon_Daron_GuildHelp_10_05"); //(ashamed) No. It got to Khorinis safe and sound, and I went to collect it there.
+	AI_Output	(self, other, "DIA_Addon_Daron_GuildHelp_10_05"); //No. It got to Khorinis safe and sound, and I went to collect it there.
 	AI_Output	(self, other, "DIA_Addon_Daron_GuildHelp_10_06"); //Then, when I was on my way to the monastery, a band of goblins got hold of it.
-	AI_Output	(self, other, "DIA_Addon_Daron_GuildHelp_10_07"); //(angrily) Now don't you look at me that way. We magicians are only human, too, you know.
+	AI_Output	(self, other, "DIA_Addon_Daron_GuildHelp_10_07"); //Now don't you look at me that way. We magicians are only human, too, you know.
 	
 	B_LogEntry (TOPIC_Revived_DaronStatuette,"Daron lost the statuette to a band of goblins. Now where have I heard that before?"); 
 	

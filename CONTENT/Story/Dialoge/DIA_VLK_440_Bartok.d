@@ -155,7 +155,7 @@ FUNC VOID DIA_Bartok_Bosper_Info()
 	AI_Output (self ,other,"DIA_Bartok_Bosper_04_02"); //I told him how dangerous it's gotten out there. He didn't really listen to me.
 	AI_Output (self ,other,"DIA_Bartok_Bosper_04_03"); //Well, anyway he paid well - I can't complain about that.
 	AI_Output (other ,self,"DIA_Bartok_Bosper_15_04"); //Can you tell me anything else about him?
-	AI_Output (self ,other,"DIA_Bartok_Bosper_04_05"); //(laughs) Bosper had one of his bows stolen recently. In broad daylight.
+	AI_Output (self ,other,"DIA_Bartok_Bosper_04_05"); //Bosper had one of his bows stolen recently. In broad daylight.
 	AI_Output (self ,other,"DIA_Bartok_Bosper_04_06"); //Some guy just waltzed into his store, took a bow, and left.
 	AI_Output (self ,other,"DIA_Bartok_Bosper_04_07"); //The thieves are getting more and more brazen!
 	
@@ -410,7 +410,7 @@ FUNC VOID DIA_Bartok_HuntNOW_Info()
 {	
 	AI_Output (other ,self,"DIA_Bartok_HuntNOW_15_00"); //Let's go hunting!
 	AI_Output (self ,other,"DIA_Bartok_HuntNOW_GO_04_01"); //All right, follow me. Outside the south gate is a wood where we should find more than enough critters.
-	AI_Output (self ,other,"DIA_Bartok_HuntNOW_GO_04_02"); //(to himself) Probably more than we'd like...
+	AI_Output (self ,other,"DIA_Bartok_HuntNOW_GO_04_02"); //Probably more than we'd like...
 	Bartok_Los = TRUE;
 		
 	AI_StopProcessInfos (self);
@@ -469,7 +469,7 @@ func void DIA_Bartok_ImWald_NachHause()
 func void DIA_Bartok_ImWald_Weiter()
 {
 	AI_Output (other ,self,"DIA_Bartok_ImWald_Weiter_15_00"); //Let's go on.
-	AI_Output (self ,other,"DIA_Bartok_ImWald_Weiter_04_01"); //All right. (to self) Let's hope this works out...
+	AI_Output (self ,other,"DIA_Bartok_ImWald_Weiter_04_01"); //All right. Let's hope this works out...
 	
 	if (!Npc_IsDead(CityOrc))
 	{

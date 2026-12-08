@@ -233,7 +233,7 @@ FUNC VOID DIA_Pablo_MyBandits_Info()
 	if (Pablo_belogen == TRUE)
 	{
 		AI_Output (self ,other,"DIA_Pablo_Add_12_09"); //A-HA! So it IS your mug after all. Why didn't you admit that right away, huh?
-		AI_Output (self ,other,"DIA_Pablo_Add_12_10"); //(demanding) What are you wanted for?
+		AI_Output (self ,other,"DIA_Pablo_Add_12_10"); //What are you wanted for?
 		AI_Output (other, self,"DIA_Pablo_Add_15_11"); //I don't know - honest!
 		AI_Output (self ,other,"DIA_Pablo_Add_12_12"); //Yeah, yeah. I know. Let me tell you something. If I thought you were in cahoots with these bandits, you'd already be cooling your heels in the slammer, understood?
 		AI_Output (self ,other,"DIA_Pablo_Add_12_13"); //Still, I had better report this incident to Lord Andre...

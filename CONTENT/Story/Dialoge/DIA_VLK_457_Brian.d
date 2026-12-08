@@ -467,7 +467,7 @@ func void DIA_Brian_NEWLIGHTHOUSEOFFICER_Info ()
 	AI_Output			(other, self, "DIA_Brian_NEWLIGHTHOUSEOFFICER_15_01"); //Jack is considering going back to sea. But his lighthouse would be unguarded then.
 	AI_Output			(self, other, "DIA_Brian_NEWLIGHTHOUSEOFFICER_04_02"); //But it should be clear to Jack that I'll make a smithy out of his lighthouse when he isn't there.
 	AI_Output			(other, self, "DIA_Brian_NEWLIGHTHOUSEOFFICER_15_03"); //Is that a problem?
-	AI_Output			(self, other, "DIA_Brian_NEWLIGHTHOUSEOFFICER_04_04"); //(laughs) Not to me. I won't get Harad's smithy anyway. I've put that thought right out of my head.
+	AI_Output			(self, other, "DIA_Brian_NEWLIGHTHOUSEOFFICER_04_04"); //Not to me. I won't get Harad's smithy anyway. I've put that thought right out of my head.
 	AI_Output			(self, other, "DIA_Brian_NEWLIGHTHOUSEOFFICER_04_05"); //Agreed. We'll meet at Jack's.
 	MIS_Jack_NewLighthouseOfficer = LOG_SUCCESS;
 	AI_StopProcessInfos (self);

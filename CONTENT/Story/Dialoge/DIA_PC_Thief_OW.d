@@ -241,7 +241,7 @@ func void DIA_DiegoOw_TEACH_BACK()
 	};
 	if (other.attribute[ATR_STRENGTH] > Diego_MerkeSTR)
 	{
-		AI_Output (self, other, "DIA_Addon_DiegoOw_Teach_11_03"); //(appraisingly) Good. Your strength has increased.
+		AI_Output (self, other, "DIA_Addon_DiegoOw_Teach_11_03"); //Good. Your strength has increased.
 	};
 	
 	Info_ClearChoices (DIA_DiegoOw_TEACH);

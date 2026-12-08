@@ -475,18 +475,18 @@ FUNC VOID DIA_Hanna_AusKeller_Info()
 		AI_Output (other, self, "DIA_Hanna_Add_15_28"); //I found something interesting in your cellar...
 		AI_Output (self, other, "DIA_Hanna_Add_17_29"); //What were you doing in my cellar?!
 		AI_Output (other, self, "DIA_Hanna_Add_15_30"); //You know damn well!
-		AI_Output (self, other, "DIA_Hanna_Add_17_31"); //(coldly) I don't know what you're talking about...
+		AI_Output (self, other, "DIA_Hanna_Add_17_31"); //I don't know what you're talking about...
 	}
 	else 
 	{
-		AI_Output (self, other, "DIA_Hanna_Add_17_19"); //(distrustful) Look at you! Where do you come from? Hm?
-		AI_Output (other, self, "DIA_Hanna_Add_15_20"); //(embarrassed) I...
-		AI_Output (self, other, "DIA_Hanna_Add_17_21"); //(laughs) I know!
-		AI_Output (self, other, "DIA_Hanna_Add_17_22"); //(conspiratorially) You don't have to tell me. I know everything.
+		AI_Output (self, other, "DIA_Hanna_Add_17_19"); //Look at you! Where do you come from? Hm?
+		AI_Output (other, self, "DIA_Hanna_Add_15_20"); //I...
+		AI_Output (self, other, "DIA_Hanna_Add_17_21"); //I know!
+		AI_Output (self, other, "DIA_Hanna_Add_17_22"); //You don't have to tell me. I know everything.
 		AI_Output (self, other, "DIA_Hanna_Add_17_23"); //Just don't even think of stealing anything here, got it?
 		AI_Output (self, other, "DIA_Hanna_Add_17_24"); //We can't afford drawing attention to the hotel.
 		AI_Output (other, self, "DIA_Hanna_Add_15_25"); //Did you know about the thieves' hideout?
-		AI_Output (self, other, "DIA_Hanna_Add_17_26"); //(smirks) I don't know what you're talking about...
+		AI_Output (self, other, "DIA_Hanna_Add_17_26"); //I don't know what you're talking about...
 	};	
 	
 	AI_StopProcessInfos (self);

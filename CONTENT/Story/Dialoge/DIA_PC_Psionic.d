@@ -181,7 +181,7 @@ func void DIA_Lester_SEND_XARDAS_Info ()
 	AI_Output (other, self, "DIA_Lester_SEND_XARDAS_15_02"); //... dragon. Yes.
 	AI_Output (self, other, "DIA_Lester_SEND_XARDAS_13_03"); //You're getting into the thick of it again, am I right?
 	AI_Output (other, self, "DIA_Lester_SEND_XARDAS_15_04"); //I shouldn't say in the thick of it... not yet.
-	AI_Output (self, other, "DIA_Lester_SEND_XARDAS_13_05"); //(sighs) Well good, if it's so important, then I'll go see him - but not now.
+	AI_Output (self, other, "DIA_Lester_SEND_XARDAS_13_05"); //Well good, if it's so important, then I'll go see him - but not now.
 	AI_Output (self, other, "DIA_Lester_SEND_XARDAS_13_06"); //For the moment, I'm going to rest. I'm still exhausted after the escape from the penal colony.
 	AI_Output (self, other, "DIA_Lester_SEND_XARDAS_13_07"); //I think you've got big plans. I'll see you later at Xardas'.
 	
@@ -219,7 +219,7 @@ func void DIA_Addon_Lester_STADT_Info ()
 	AI_Output	(self, other, "DIA_Addon_Lester_STADT_13_01"); //Khorinis? Well, it's a seaport, nothing special.
 	AI_Output	(self, other, "DIA_Addon_Lester_STADT_13_02"); //Why do you ask?
 	AI_Output	(other, self, "DIA_Addon_Lester_STADT_15_03"); //I must go and see the paladins who are said to be in town.
-	AI_Output	(self, other, "DIA_Addon_Lester_STADT_13_04"); //(laughs) Really? Hah. They won't even let you into the town, and certainly not to where the paladins are.
+	AI_Output	(self, other, "DIA_Addon_Lester_STADT_13_04"); //Really? Hah. They won't even let you into the town, and certainly not to where the paladins are.
 };
 
 ///////////////////////////////////////////////////////////////////////
@@ -341,7 +341,7 @@ FUNC INT DIA_Lester_Sleep_Condition()
 FUNC VOID DIA_Lester_Sleep_Info()
 {	
 	AI_Output	(other, self,"DIA_Lester_Sleep_15_00");	//Are you still exhausted?
-	AI_Output	(self, other,"DIA_Lester_Sleep_13_01");	//And how. (yawns) I told Xardas everything. Now I'm going to sleep for a while. Like, a day or...
+	AI_Output	(self, other,"DIA_Lester_Sleep_13_01");	//And how. I told Xardas everything. Now I'm going to sleep for a while. Like, a day or...
 	AI_Output	(self, other,"DIA_Lester_Sleep_13_02");	//... two... or longer.
 	
 	AI_StopProcessInfos (self);
@@ -481,7 +481,7 @@ func void DIA_Lester_PERM3_Info ()
 			AI_Output			(self, other, "DIA_Lester_PERM3_13_15"); //These headaches just won't stop. There's something brewing.
 		};
 	};
-	AI_Output			(self, other, "DIA_Lester_PERM3_13_16"); //(sighs) I think I'll have a rest first.
+	AI_Output			(self, other, "DIA_Lester_PERM3_13_16"); //I think I'll have a rest first.
 };
 
 //#####################################################################

@@ -132,7 +132,7 @@ func void DIA_Boltan_HalloBennet_Info ()
 {
 	AI_Output (self ,other, "DIA_Boltan_Add_05_08"); //You haven't come to get your buddy out of here, have you?
 	AI_Output (self ,other, "DIA_Boltan_Add_05_09"); //Forget it! As soon as I raise the alarm, the boys will be here in an instant!
-	AI_Output (self ,other, "DIA_Boltan_Add_05_10"); //And then we'll have us some minced mercenary! (dirty laugh)
+	AI_Output (self ,other, "DIA_Boltan_Add_05_10"); //And then we'll have us some minced mercenary!
 };		
 	
 // ************************************************

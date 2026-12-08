@@ -371,44 +371,44 @@ instance SVM_1 (C_SVM)
 	Guards						=	"SVM_1_Guards"						;//GUARDS!
 	Help						=	"SVM_1_Help"						;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_1_GoodMonsterKill"				;//(calls to) Well done - one dirty beast less!
-	GoodKill					= 	"SVM_1_GoodKill"					;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_1_GoodMonsterKill"				;//Well done - one dirty beast less!
+	GoodKill					= 	"SVM_1_GoodKill"					;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_1_NOTNOW"						;//Leave me alone!
 	MakeWay					= "SVM_1_MakeWay"					;//Let me pass!
 	OutOfMyWay				= "SVM_1_OutOfMyWay"				;//Get out of the way, man!
 	YouDeafOrWhat			= "SVM_1_YouDeafOrWhat"			;//Are you deaf? MOVE IT!!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_1_RunCoward"					;//(calls loudly) Stop right there, you lowlife!
+	RunCoward					=	"SVM_1_RunCoward"					;//Stop right there, you lowlife!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_1_GetOutOfHere"				;//Get out of here!
 	WhyAreYouInHere				=	"SVM_1_WhyAreYouInHere"				;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_1_YesGoOutOfHere"				;//Yeah, get away from here!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_1_WhatsThisSupposedToBe"		;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_1_YouDisturbedMySlumber"		;//(wakes up) Damnit, what's up?
+	YouDisturbedMySlumber		=	"SVM_1_YouDisturbedMySlumber"		;//Damnit, what's up?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_1_ITookYourGold"				;//Gold! OK, that's mine for starters ...
 	ShitNoGold					=	"SVM_1_ShitNoGold"					;//The bastard doesn't even have any gold on him.
 	ITakeYourWeapon				=	"SVM_1_ITakeYourWeapon"				;//I think I'll take your weapon for safekeeping.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_1_WhatAreYouDoing"				;//(warning) Hey! Watch it!
+	WhatAreYouDoing				=	"SVM_1_WhatAreYouDoing"				;//Hey! Watch it!
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_1_LookingForTroubleAgain"		;//(aggressively) Haven't you had enough yet?
+	LookingForTroubleAgain		=	"SVM_1_LookingForTroubleAgain"		;//Haven't you had enough yet?
 	StopMagic					=	"SVM_1_StopMagic"					;//Just stay away from me with that magic of yours!
 	ISaidStopMagic				=	"SVM_1_ISaidStopMagic"				;//Cut out that magic! Something wrong with your ears!?
 	WeaponDown					=	"SVM_1_WeaponDown"					;//Put down that weapon!
 	ISaidWeaponDown				=	"SVM_1_ISaidWeaponDown"				;//Are you deaf or what? I said: Put down that weapon!
 	WiseMove					=	"SVM_1_WiseMove"					;//See, that wasn't so hard.
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_1_NextTimeYoureInForIt"		;//(to himself) We'll see about that ...
-	OhMyHead					=	"SVM_1_OhMyHead"					;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_1_NextTimeYoureInForIt"		;//We'll see about that ...
+	OhMyHead					=	"SVM_1_OhMyHead"					;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_1_TheresAFight"				;//(eagerly) And now for some action!
-	OhMyGodItsAFight			=	"SVM_1_OhMyGodItsAFight"			;//(dismayed) They're smashing each other's skulls ...
-	GoodVictory					=	"SVM_1_GoodVictory"					;//(evil laugh) He deserved that!
-	NotBad						= 	"SVM_1_NotBad"						;//(approvingly) Not bad at all ...
-	OhMyGodHesDown				=	"SVM_1_OhMyGodHesDown"				;//(to himself) What a brutal fellow ...
+	TheresAFight				=	"SVM_1_TheresAFight"				;//And now for some action!
+	OhMyGodItsAFight			=	"SVM_1_OhMyGodItsAFight"			;//They're smashing each other's skulls ...
+	GoodVictory					=	"SVM_1_GoodVictory"					;//He deserved that!
+	NotBad						= 	"SVM_1_NotBad"						;//Not bad at all ...
+	OhMyGodHesDown				=	"SVM_1_OhMyGodHesDown"				;//What a brutal fellow ...
 	CheerFriend01				=	"SVM_1_CheerFriend01"				;//Yeah, that's the ticket!
 	CheerFriend02				=	"SVM_1_CheerFriend02"				;//Whatcha waiting for?
 	CheerFriend03				=	"SVM_1_CheerFriend03"				;//Atta boy!
@@ -416,10 +416,10 @@ instance SVM_1 (C_SVM)
 	Ooh02						=	"SVM_1_Ooh02"						;//Show him who's boss!
 	Ooh03						=	"SVM_1_Ooh03"						;//Holy shit!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_1_WhatWasThat"					;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_1_WhatWasThat"					;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_1_GetOutOfMyBed"					;//Get out of my bed!
-	Awake						= "SVM_1_Awake"							;//(hearty yawn)
+	Awake						= "SVM_1_Awake"							;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER				= "SVM_1_ABS_COMMANDER"					;//I hear you went to the commander and set matters right.
 	ABS_MONASTERY				= "SVM_1_ABS_MONASTERY"					;//I hear you went to Father Parlan and repented your sins.
@@ -439,7 +439,7 @@ instance SVM_1 (C_SVM)
 	OC_CRIME					= "SVM_1_OC_CRIME"						;//Commander Garond will demand an explanation from you!
 	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_1_TOUGHGUY_ATTACKLOST"			;//All right, all right, you win. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_1_TOUGHGUY_ATTACKWON"			;//(smugly) Do I have to show you again who's boss?
+	TOUGHGUY_ATTACKWON			= "SVM_1_TOUGHGUY_ATTACKWON"			;//Do I have to show you again who's boss?
 	TOUGHGUY_PLAYERATTACK		= "SVM_1_TOUGHGUY_PLAYERATTACK"			;//Trying to pick another fight with me, are you?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_1_GOLD_1000"						;//1000 gold pieces.
@@ -604,28 +604,28 @@ instance SVM_3 (C_SVM)
 	Guards						=	"SVM_3_Guards"					;//GUARDS!
 	Help						=	"SVM_3_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_3_GoodMonsterKill"		;//(calls to) Well done - one dirty beast less!
-	GoodKill					= 	"SVM_3_GoodKill"				;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_3_GoodMonsterKill"		;//Well done - one dirty beast less!
+	GoodKill					= 	"SVM_3_GoodKill"				;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_3_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_3_MakeWay"					;//Let me pass!
 	OutOfMyWay				= "SVM_3_OutOfMyWay"				;//Get out of the way, man!
 	YouDeafOrWhat			= "SVM_3_YouDeafOrWhat"			;//How many more times? Let me pass!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_3_RunCoward"				;//(calls loudly) Yes! Run as fast as you can!
+	RunCoward					=	"SVM_3_RunCoward"				;//Yes! Run as fast as you can!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_3_GetOutOfHere"			;//Get out of here!
 	WhyAreYouInHere				=	"SVM_3_WhyAreYouInHere"		;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_3_YesGoOutOfHere"			;//Yeah, get away from here!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_3_WhatsThisSupposedToBe"	;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_3_YouDisturbedMySlumber"	;//(wakes up) Damnit, what's up?
+	YouDisturbedMySlumber		=	"SVM_3_YouDisturbedMySlumber"	;//Damnit, what's up?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_3_ITookYourGold"			;//Thanks for the gold, you hero!
 	ShitNoGold					=	"SVM_3_ShitNoGold"				;//You poor sucker, you don't even have any gold on you!
 	ITakeYourWeapon				=	"SVM_3_ITakeYourWeapon"		;//I think I had better take this weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_3_WhatAreYouDoing"		;//(warning) Watch it! One more time, and I'll slug you one.
+	WhatAreYouDoing				=	"SVM_3_WhatAreYouDoing"		;//Watch it! One more time, and I'll slug you one.
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
 	LookingForTroubleAgain		=	"SVM_3_LookingForTroubleAgain"	;//Haven't you had enough yet?
 	StopMagic					=	"SVM_3_StopMagic"				;//Cut out this magic crap!
@@ -634,14 +634,14 @@ instance SVM_3 (C_SVM)
 	ISaidWeaponDown				=	"SVM_3_ISaidWeaponDown"		;//Will you put away that damn weapon?!
 	WiseMove					=	"SVM_3_WiseMove"				;//Smart kid!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_3_NextTimeYoureInForIt"	;//(to himself) Well, we'll see the next time ...
-	OhMyHead					=	"SVM_3_OhMyHead"				;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_3_NextTimeYoureInForIt"	;//Well, we'll see the next time ...
+	OhMyHead					=	"SVM_3_OhMyHead"				;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_3_TheresAFight"			;//(eagerly) Aah, a fight!
-	OhMyGodItsAFight			=	"SVM_3_OhMyGodItsAFight"		;//(dismayed) Oh my God, a fight!
-	GoodVictory					=	"SVM_3_GoodVictory"			;//(evil laugh) You showed him who's boss!
-	NotBad						= 	"SVM_3_NotBad"					;//(approvingly) Not bad ...
-	OhMyGodHesDown				=	"SVM_3_OhMyGodHesDown"			;//(to himself) My God! How brutal...
+	TheresAFight				=	"SVM_3_TheresAFight"			;//Aah, a fight!
+	OhMyGodItsAFight			=	"SVM_3_OhMyGodItsAFight"		;//Oh my God, a fight!
+	GoodVictory					=	"SVM_3_GoodVictory"			;//You showed him who's boss!
+	NotBad						= 	"SVM_3_NotBad"					;//Not bad ...
+	OhMyGodHesDown				=	"SVM_3_OhMyGodHesDown"			;//My God! How brutal...
 	CheerFriend01				=	"SVM_3_CheerFriend01"			;//Hit, then!
 	CheerFriend02				=	"SVM_3_CheerFriend02"			;//Give it your all!
 	CheerFriend03				=	"SVM_3_CheerFriend03"			;//Show him!
@@ -649,10 +649,10 @@ instance SVM_3 (C_SVM)
 	Ooh02						=	"SVM_3_Ooh02"					;//Watch out!
 	Ooh03						=	"SVM_3_Ooh03"					;//Wow! That hit the spot!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_3_WhatWasThat"				;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_3_WhatWasThat"				;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_3_GetOutOfMyBed"			;//Get out of my bed!
-	Awake						= "SVM_3_Awake"					;//(hearty yawn)
+	Awake						= "SVM_3_Awake"					;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER				= "SVM_3_ABS_COMMANDER"			;//So you went to the commander and set matters right.
 	ABS_MONASTERY				= "SVM_3_ABS_MONASTERY"			;//So you went to Father Parlan to atone for your sins.
@@ -672,8 +672,8 @@ instance SVM_3 (C_SVM)
 	OC_CRIME					= "SVM_3_OC_CRIME"					;//Wait until Commander Garond hears of this!
 	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_3_TOUGHGUY_ATTACKLOST"		;//All right, all right, you're the better fighter. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_3_TOUGHGUY_ATTACKWON"		;//(smugly) I assume that, by now, you are well aware which of us is stronger ... What do you want?
-	TOUGHGUY_PLAYERATTACK		= "SVM_3_TOUGHGUY_PLAYERATTACK"	;//I thought you were trying to pick a fight with me. Did you change your mind? You prefer TALKING, right? (laughs)
+	TOUGHGUY_ATTACKWON			= "SVM_3_TOUGHGUY_ATTACKWON"		;//I assume that, by now, you are well aware which of us is stronger ... What do you want?
+	TOUGHGUY_PLAYERATTACK		= "SVM_3_TOUGHGUY_PLAYERATTACK"	;//I thought you were trying to pick a fight with me. Did you change your mind? You prefer TALKING, right?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_3_GOLD_1000"				;//1000 gold pieces.
 	GOLD_950					= "SVM_3_GOLD_950"					;//950 gold pieces.
@@ -829,30 +829,30 @@ instance SVM_4 (C_SVM)
 	Guards						=	"SVM_4_Guards"					;//GUARDS!
 	Help						=	"SVM_4_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_4_GoodMonsterKill"			;//(calls to) Yeah! That's how you deal with those things!
-	GoodKill					= 	"SVM_4_GoodKill"				;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_4_GoodMonsterKill"			;//Yeah! That's how you deal with those things!
+	GoodKill					= 	"SVM_4_GoodKill"				;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_4_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_4_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_4_OutOfMyWay"				;//Get out of the way now!
 	YouDeafOrWhat			= "SVM_4_YouDeafOrWhat"			;//Out of my way or you'll be sorry!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_4_RunCoward"				;//(yells) You haven't seen the last of me!
+	RunCoward					=	"SVM_4_RunCoward"				;//You haven't seen the last of me!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_4_GetOutOfHere"			;//Out!
 	WhyAreYouInHere				=	"SVM_4_WhyAreYouInHere"			;//What's your business here?!
 	YesGoOutOfHere				= 	"SVM_4_YesGoOutOfHere"			;//Just beat it!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_4_WhatsThisSupposedToBe"	;//What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_4_YouDisturbedMySlumber"	;//(wakes up) Wassup?
+	YouDisturbedMySlumber		=	"SVM_4_YouDisturbedMySlumber"	;//Wassup?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_4_ITookYourGold"			;//Thanks for the gold, you hero!
 	ShitNoGold					=	"SVM_4_ShitNoGold"				;//You poor sucker, you don't even have any gold on you!
 	ITakeYourWeapon				=	"SVM_4_ITakeYourWeapon"			;//I think I had better take this weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_4_WhatAreYouDoing"			;//(warning) Watch it! One more time, and I'll slug you one.
+	WhatAreYouDoing				=	"SVM_4_WhatAreYouDoing"			;//Watch it! One more time, and I'll slug you one.
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_4_LookingForTroubleAgain"	;//(aggressive) Do you want another punch in the face?
+	LookingForTroubleAgain		=	"SVM_4_LookingForTroubleAgain"	;//Do you want another punch in the face?
 																	 
 	StopMagic					=	"SVM_4_StopMagic"				;//Cut out this magic crap already!
 	ISaidStopMagic				=	"SVM_4_ISaidStopMagic"			;//Want a licking? Stop it this instant!!!
@@ -860,14 +860,14 @@ instance SVM_4 (C_SVM)
 	ISaidWeaponDown				=	"SVM_4_ISaidWeaponDown"			;//Will you put away that damn weapon?!
 	WiseMove					=	"SVM_4_WiseMove"				;//Smart kid!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_4_NextTimeYoureInForIt"	;//(to himself) Well, we'll see the next time ...
-	OhMyHead					=	"SVM_4_OhMyHead"				;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_4_NextTimeYoureInForIt"	;//Well, we'll see the next time ...
+	OhMyHead					=	"SVM_4_OhMyHead"				;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_4_TheresAFight"			;//(eagerly) Ah, a fight!
-	OhMyGodItsAFight			=	"SVM_4_OhMyGodItsAFight"		;//(dismayed) Oh my God, a fight!
-	GoodVictory					=	"SVM_4_GoodVictory"				;//(evil laugh) You showed him who's boss!
-	NotBad						= 	"SVM_4_NotBad"					;//(approvingly) Not bad ...
-	OhMyGodHesDown				=	"SVM_4_OhMyGodHesDown"			;//(to himself) My God! How brutal...
+	TheresAFight				=	"SVM_4_TheresAFight"			;//Ah, a fight!
+	OhMyGodItsAFight			=	"SVM_4_OhMyGodItsAFight"		;//Oh my God, a fight!
+	GoodVictory					=	"SVM_4_GoodVictory"				;//You showed him who's boss!
+	NotBad						= 	"SVM_4_NotBad"					;//Not bad ...
+	OhMyGodHesDown				=	"SVM_4_OhMyGodHesDown"			;//My God! How brutal...
 	CheerFriend01				=	"SVM_4_CheerFriend01"			;//Yeah, let him have it!
 	CheerFriend02				=	"SVM_4_CheerFriend02"			;//Show him!
 	CheerFriend03				=	"SVM_4_CheerFriend03"			;//Finish him!
@@ -875,10 +875,10 @@ instance SVM_4 (C_SVM)
 	Ooh02						=	"SVM_4_Ooh02"					;//Go ahead, hit back!
 	Ooh03						=	"SVM_4_Ooh03"					;//Ouch! That hurt!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_4_WhatWasThat"				;//(to himself, waking up) Damnit, what was THAT!?
+	WhatWasThat					= "SVM_4_WhatWasThat"				;//Damnit, what was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_4_GetOutOfMyBed"				;//Get out of my bed!
-	Awake						= "SVM_4_Awake"						;//(hearty yawn)
+	Awake						= "SVM_4_Awake"						;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER     = "SVM_4_ABS_COMMANDER"    ;//So the commander put matters right for you.
 	ABS_MONASTERY    = "SVM_4_ABS_MONASTERY"    ;//So you have done penance for your deeds with Father Parlan.
@@ -898,7 +898,7 @@ instance SVM_4 (C_SVM)
 	OC_CRIME       = "SVM_4_OC_CRIME"     ;//Commander Garond won't be happy to hear this - you'll have to pay for this!
  	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_4_TOUGHGUY_ATTACKLOST"		;//Say, you pack a pretty punch ... What is it you want?
-	TOUGHGUY_ATTACKWON			= "SVM_4_TOUGHGUY_ATTACKWON"		;//(smugly) Any more questions?
+	TOUGHGUY_ATTACKWON			= "SVM_4_TOUGHGUY_ATTACKWON"		;//Any more questions?
 	TOUGHGUY_PLAYERATTACK		= "SVM_4_TOUGHGUY_PLAYERATTACK"		;//There you are again!
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_4_GOLD_1000"					;//1000 gold pieces.
@@ -1055,44 +1055,44 @@ instance SVM_5 (C_SVM)
 	Guards						=	"SVM_5_Guards"						;//GUARDS!
 	Help						=	"SVM_5_Help"						;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_5_GoodMonsterKill"				;//(calls to) Well done - one dirty beast less!
-	GoodKill					= 	"SVM_5_GoodKill"					;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_5_GoodMonsterKill"				;//Well done - one dirty beast less!
+	GoodKill					= 	"SVM_5_GoodKill"					;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_5_NOTNOW"						;//Leave me alone!
 	MakeWay					= "SVM_5_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_5_OutOfMyWay"				;//Come on, I want to pass!
 	YouDeafOrWhat			= "SVM_5_YouDeafOrWhat"			;//Are you deaf or are you looking for trouble?
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_5_RunCoward"					;//(calls loudly) Stop right there, you lowlife!
+	RunCoward					=	"SVM_5_RunCoward"					;//Stop right there, you lowlife!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_5_GetOutOfHere"				;//Get out of here!
 	WhyAreYouInHere				=	"SVM_5_WhyAreYouInHere"				;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_5_YesGoOutOfHere"				;//Yeah, get away from here!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_5_WhatsThisSupposedToBe"		;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_5_YouDisturbedMySlumber"		;//(wakes up) Damnit, what's up?
+	YouDisturbedMySlumber		=	"SVM_5_YouDisturbedMySlumber"		;//Damnit, what's up?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_5_ITookYourGold"				;//Gold! OK, that's mine for starters ...
 	ShitNoGold					=	"SVM_5_ShitNoGold"					;//You don't even have any gold on you?
 	ITakeYourWeapon				=	"SVM_5_ITakeYourWeapon"				;//I think I'll take your weapon for safekeeping.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_5_WhatAreYouDoing"				;//(warning) Hey! Watch it!
+	WhatAreYouDoing				=	"SVM_5_WhatAreYouDoing"				;//Hey! Watch it!
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_5_LookingForTroubleAgain"		;//(aggressively) Haven't you had enough yet?
+	LookingForTroubleAgain		=	"SVM_5_LookingForTroubleAgain"		;//Haven't you had enough yet?
 	StopMagic					=	"SVM_5_StopMagic"					;//Just stay away from me with that magic of yours!
 	ISaidStopMagic				=	"SVM_5_ISaidStopMagic"				;//Cut out that magic! Something wrong with your ears!?
 	WeaponDown					=	"SVM_5_WeaponDown"					;//Put down that weapon!
 	ISaidWeaponDown				=	"SVM_5_ISaidWeaponDown"				;//Are you deaf or what? I said: Put down that weapon!
 	WiseMove					=	"SVM_5_WiseMove"					;//See, that wasn't so hard.
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_5_NextTimeYoureInForIt"		;//(to himself) We'll see about that ...
-	OhMyHead					=	"SVM_5_OhMyHead"					;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_5_NextTimeYoureInForIt"		;//We'll see about that ...
+	OhMyHead					=	"SVM_5_OhMyHead"					;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_5_TheresAFight"				;//(eagerly) And now for some action!
-	OhMyGodItsAFight			=	"SVM_5_OhMyGodItsAFight"			;//(dismayed) But they're smashing each other's skulls ...
-	GoodVictory					=	"SVM_5_GoodVictory"					;//(evil laugh) He deserved that!
-	NotBad						= 	"SVM_5_NotBad"						;//(approvingly) Not bad at all ...
-	OhMyGodHesDown				=	"SVM_5_OhMyGodHesDown"				;//(to himself) What a brutal fellow ...
+	TheresAFight				=	"SVM_5_TheresAFight"				;//And now for some action!
+	OhMyGodItsAFight			=	"SVM_5_OhMyGodItsAFight"			;//But they're smashing each other's skulls ...
+	GoodVictory					=	"SVM_5_GoodVictory"					;//He deserved that!
+	NotBad						= 	"SVM_5_NotBad"						;//Not bad at all ...
+	OhMyGodHesDown				=	"SVM_5_OhMyGodHesDown"				;//What a brutal fellow ...
 	CheerFriend01				=	"SVM_5_CheerFriend01"				;//Yeah, that's the ticket!
 	CheerFriend02				=	"SVM_5_CheerFriend02"				;//Whatcha waiting for?
 	CheerFriend03				=	"SVM_5_CheerFriend03"				;//Atta boy!
@@ -1100,10 +1100,10 @@ instance SVM_5 (C_SVM)
 	Ooh02						=	"SVM_5_Ooh02"						;//Show him who's boss!
 	Ooh03						=	"SVM_5_Ooh03"						;//Holy shit!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_5_WhatWasThat"					;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_5_WhatWasThat"					;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_5_GetOutOfMyBed"					;//Get out of my bed!
-	Awake						= "SVM_5_Awake"							;//(hearty yawn)
+	Awake						= "SVM_5_Awake"							;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER				= "SVM_5_ABS_COMMANDER"					;//I hear you went to the commander and set matters right.
 	ABS_MONASTERY				= "SVM_5_ABS_MONASTERY"					;//I heard you went to Father Parlan and did penance.
@@ -1123,7 +1123,7 @@ instance SVM_5 (C_SVM)
 	OC_CRIME					= "SVM_5_OC_CRIME"						;//Commander Garond will demand an explanation from you!
 	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_5_TOUGHGUY_ATTACKLOST"			;//All right, all right, you win. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_5_TOUGHGUY_ATTACKWON"			;//(smugly) Do I have to show you again who's boss?
+	TOUGHGUY_ATTACKWON			= "SVM_5_TOUGHGUY_ATTACKWON"			;//Do I have to show you again who's boss?
 	TOUGHGUY_PLAYERATTACK		= "SVM_5_TOUGHGUY_PLAYERATTACK"			;//Trying to pick another fight with me, are you?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_5_GOLD_1000"						;//1000 gold pieces.
@@ -1281,44 +1281,44 @@ instance SVM_6 (C_SVM)
 	Guards						=	"SVM_6_Guards"					;//GUARDS!
 	Help						=	"SVM_6_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_6_GoodMonsterKill"		;//(calls to) Send those beasts to kingdom come!
-	GoodKill					= 	"SVM_6_GoodKill"				;//(calls) Yeah, give that bastard what for!
+	GoodMonsterKill				=	"SVM_6_GoodMonsterKill"		;//Send those beasts to kingdom come!
+	GoodKill					= 	"SVM_6_GoodKill"				;//Yeah, give that bastard what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_6_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_6_MakeWay"					;//Let me pass!
 	OutOfMyWay				= "SVM_6_OutOfMyWay"				;//Come on, step aside!
 	YouDeafOrWhat			= "SVM_6_YouDeafOrWhat"			;//Clear off! Or do you want me to beat it into your brain?
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_6_RunCoward"				;//(calls loudly) I'll get you yet!
+	RunCoward					=	"SVM_6_RunCoward"				;//I'll get you yet!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_6_GetOutOfHere"			;//Get out of here!
 	WhyAreYouInHere				=	"SVM_6_WhyAreYouInHere"		;//You've no business being here!
 	YesGoOutOfHere				= 	"SVM_6_YesGoOutOfHere"			;//Yeah, get out!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_6_WhatsThisSupposedToBe"	;//What are you up to? What's all this creeping about?
-	YouDisturbedMySlumber		=	"SVM_6_YouDisturbedMySlumber"	;//(wakes up) Damnit, what do you want?
+	YouDisturbedMySlumber		=	"SVM_6_YouDisturbedMySlumber"	;//Damnit, what do you want?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_6_ITookYourGold"			;//Well, at least you've got some gold on you.
 	ShitNoGold					=	"SVM_6_ShitNoGold"				;//Not even any gold - hmpf.
 	ITakeYourWeapon				=	"SVM_6_ITakeYourWeapon"		;//I think I'll take your weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_6_WhatAreYouDoing"		;//(warning) Boy! Don't you ever do that again!
+	WhatAreYouDoing				=	"SVM_6_WhatAreYouDoing"		;//Boy! Don't you ever do that again!
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_6_LookingForTroubleAgain"	;//(aggressively) Need yet another licking?
+	LookingForTroubleAgain		=	"SVM_6_LookingForTroubleAgain"	;//Need yet another licking?
 	StopMagic					=	"SVM_6_StopMagic"				;//Cut out that magic!
 	ISaidStopMagic				=	"SVM_6_ISaidStopMagic"			;//Last warning! Cut out that magic!
 	WeaponDown					=	"SVM_6_WeaponDown"				;//Put that weapon down!
 	ISaidWeaponDown				=	"SVM_6_ISaidWeaponDown"		;//Put that away, or you're in for it!
 	WiseMove					=	"SVM_6_WiseMove"				;//Hey, you're not quite as stupid as you look!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_6_NextTimeYoureInForIt"	;//(to himself) Don't you try that again ...
-	OhMyHead					=	"SVM_6_OhMyHead"				;//(to himself) Ohh! My head ...
+	NextTimeYoureInForIt		=	"SVM_6_NextTimeYoureInForIt"	;//Don't you try that again ...
+	OhMyHead					=	"SVM_6_OhMyHead"				;//Ohh! My head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_6_TheresAFight"			;//(greedily) And now for the fun part ...
-	OhMyGodItsAFight			=	"SVM_6_OhMyGodItsAFight"		;//(dismayed) Oh my goodness ...
-	GoodVictory					=	"SVM_6_GoodVictory"			;//(evil laugh) Let that be a lesson to him...
-	NotBad						= 	"SVM_6_NotBad"					;//(approvingly) That hit the spot!
-	OhMyGodHesDown				=	"SVM_6_OhMyGodHesDown"			;//(to himself) What a filthy brute!
+	TheresAFight				=	"SVM_6_TheresAFight"			;//And now for the fun part ...
+	OhMyGodItsAFight			=	"SVM_6_OhMyGodItsAFight"		;//Oh my goodness ...
+	GoodVictory					=	"SVM_6_GoodVictory"			;//Let that be a lesson to him...
+	NotBad						= 	"SVM_6_NotBad"					;//That hit the spot!
+	OhMyGodHesDown				=	"SVM_6_OhMyGodHesDown"			;//What a filthy brute!
 	CheerFriend01				=	"SVM_6_CheerFriend01"			;//Slug him!
 	CheerFriend02				=	"SVM_6_CheerFriend02"			;//Don't stop now!
 	CheerFriend03				=	"SVM_6_CheerFriend03"			;//Finish him!
@@ -1326,10 +1326,10 @@ instance SVM_6 (C_SVM)
 	Ooh02						=	"SVM_6_Ooh02"					;//Parry, then!
 	Ooh03						=	"SVM_6_Ooh03"					;//Shit, that hurt!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_6_WhatWasThat"				;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_6_WhatWasThat"				;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_6_GetOutOfMyBed"			;//Get out of my bed!
-	Awake						= "SVM_6_Awake"					;//(hearty yawn)
+	Awake						= "SVM_6_Awake"					;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER     = "SVM_6_ABS_COMMANDER"    ;//So the commander patched up things with you.
 	ABS_MONASTERY    = "SVM_6_ABS_MONASTERY"    ;//Father Parlan has relieved you of your guilt.
@@ -1349,7 +1349,7 @@ instance SVM_6 (C_SVM)
 	OC_CRIME       = "SVM_6_OC_CRIME"     ;//Commander Garond is not going to be amused. You had better talk to him before matters get even worse!
  	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_6_TOUGHGUY_ATTACKLOST"		;//All right - you win. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_6_TOUGHGUY_ATTACKWON"		;//(smugly) I think that now you realize who you're dealing with. What do you want?
+	TOUGHGUY_ATTACKWON			= "SVM_6_TOUGHGUY_ATTACKWON"		;//I think that now you realize who you're dealing with. What do you want?
 	TOUGHGUY_PLAYERATTACK		= "SVM_6_TOUGHGUY_PLAYERATTACK"	;//You again? Trying to pick another fight with me, are you?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_6_GOLD_1000"				;//1000 gold pieces.
@@ -1506,30 +1506,30 @@ instance SVM_7 (C_SVM)
 	Guards						=	"SVM_7_Guards"					;//GUARDS!
 	Help						=	"SVM_7_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_7_GoodMonsterKill"			;//(calls to) Yeah! That's how you deal with those things!
-	GoodKill					= 	"SVM_7_GoodKill"				;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_7_GoodMonsterKill"			;//Yeah! That's how you deal with those things!
+	GoodKill					= 	"SVM_7_GoodKill"				;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_7_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_7_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_7_OutOfMyWay"				;//Get out of the way!
 	YouDeafOrWhat			= "SVM_7_YouDeafOrWhat"			;//Looking for trouble? Get out of here!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_7_RunCoward"				;//(yells) You haven't seen the last of me!
+	RunCoward					=	"SVM_7_RunCoward"				;//You haven't seen the last of me!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_7_GetOutOfHere"			;//Out!
 	WhyAreYouInHere				=	"SVM_7_WhyAreYouInHere"			;//What's your business here?!
 	YesGoOutOfHere				= 	"SVM_7_YesGoOutOfHere"			;//Just beat it!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_7_WhatsThisSupposedToBe"	;//What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_7_YouDisturbedMySlumber"	;//(wakes up) Wassup?
+	YouDisturbedMySlumber		=	"SVM_7_YouDisturbedMySlumber"	;//Wassup?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_7_ITookYourGold"			;//Thanks for the gold, you hero!
 	ShitNoGold					=	"SVM_7_ShitNoGold"				;//You poor sucker, you don't even have any gold on you!
 	ITakeYourWeapon				=	"SVM_7_ITakeYourWeapon"			;//I think I had better take this weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_7_WhatAreYouDoing"			;//(warning) Watch it! One more time, and I'll slug you one.
+	WhatAreYouDoing				=	"SVM_7_WhatAreYouDoing"			;//Watch it! One more time, and I'll slug you one.
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_7_LookingForTroubleAgain"	;//(aggressive) Do you want another punch in the face?
+	LookingForTroubleAgain		=	"SVM_7_LookingForTroubleAgain"	;//Do you want another punch in the face?
 																	 
 	StopMagic					=	"SVM_7_StopMagic"				;//Cut out this magic crap already!
 	ISaidStopMagic				=	"SVM_7_ISaidStopMagic"			;//Want a licking? Stop it this instant!!!
@@ -1537,14 +1537,14 @@ instance SVM_7 (C_SVM)
 	ISaidWeaponDown				=	"SVM_7_ISaidWeaponDown"			;//Will you put away that damn weapon?!
 	WiseMove					=	"SVM_7_WiseMove"				;//Smart kid!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_7_NextTimeYoureInForIt"	;//(to himself) Well, we'll see the next time ...
-	OhMyHead					=	"SVM_7_OhMyHead"				;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_7_NextTimeYoureInForIt"	;//Well, we'll see the next time ...
+	OhMyHead					=	"SVM_7_OhMyHead"				;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_7_TheresAFight"			;//(eagerly) Ah, a fight!
-	OhMyGodItsAFight			=	"SVM_7_OhMyGodItsAFight"		;//(dismayed) Oh my God, a fight!
-	GoodVictory					=	"SVM_7_GoodVictory"				;//(evil laugh) You showed him who's boss!
-	NotBad						= 	"SVM_7_NotBad"					;//(approvingly) Not bad ...
-	OhMyGodHesDown				=	"SVM_7_OhMyGodHesDown"			;//(to himself) My God! How brutal...
+	TheresAFight				=	"SVM_7_TheresAFight"			;//Ah, a fight!
+	OhMyGodItsAFight			=	"SVM_7_OhMyGodItsAFight"		;//Oh my God, a fight!
+	GoodVictory					=	"SVM_7_GoodVictory"				;//You showed him who's boss!
+	NotBad						= 	"SVM_7_NotBad"					;//Not bad ...
+	OhMyGodHesDown				=	"SVM_7_OhMyGodHesDown"			;//My God! How brutal...
 	CheerFriend01				=	"SVM_7_CheerFriend01"			;//Yeah, let him have it!
 	CheerFriend02				=	"SVM_7_CheerFriend02"			;//Show him!
 	CheerFriend03				=	"SVM_7_CheerFriend03"			;//Let him have it!
@@ -1552,10 +1552,10 @@ instance SVM_7 (C_SVM)
 	Ooh02						=	"SVM_7_Ooh02"					;//Go ahead, hit back!
 	Ooh03						=	"SVM_7_Ooh03"					;//Ouch! That hurt!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_7_WhatWasThat"				;//(to himself, waking up) Damnit, what was THAT!?
+	WhatWasThat					= "SVM_7_WhatWasThat"				;//Damnit, what was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_7_GetOutOfMyBed"				;//Get out of my bed!
-	Awake						= "SVM_7_Awake"						;//(hearty yawn)
+	Awake						= "SVM_7_Awake"						;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER     = "SVM_7_ABS_COMMANDER"    ;//So the commander put matters right for you.
 	ABS_MONASTERY    = "SVM_7_ABS_MONASTERY"    ;//So you have done penance for your deeds with Father Parlan.
@@ -1575,7 +1575,7 @@ instance SVM_7 (C_SVM)
 	OC_CRIME       = "SVM_7_OC_CRIME"     ;//Commander Garond won't be happy to hear this - you'll have to pay for this!
  	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_7_TOUGHGUY_ATTACKLOST"		;//Say, you pack a pretty punch ... What is it you want?
-	TOUGHGUY_ATTACKWON			= "SVM_7_TOUGHGUY_ATTACKWON"		;//(smugly) Any more questions?
+	TOUGHGUY_ATTACKWON			= "SVM_7_TOUGHGUY_ATTACKWON"		;//Any more questions?
 	TOUGHGUY_PLAYERATTACK		= "SVM_7_TOUGHGUY_PLAYERATTACK"		;//There you are again!
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_7_GOLD_1000"					;//1000 gold pieces.
@@ -1732,28 +1732,28 @@ instance SVM_8 (C_SVM)
 	Guards						=	"SVM_8_Guards"					;//GUARDS!
 	Help						=	"SVM_8_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_8_GoodMonsterKill"		;//(calls to) Well done - one dirty beast less!
-	GoodKill					= 	"SVM_8_GoodKill"				;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_8_GoodMonsterKill"		;//Well done - one dirty beast less!
+	GoodKill					= 	"SVM_8_GoodKill"				;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_8_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_8_MakeWay"					;//May I pass through here?
 	OutOfMyWay				= "SVM_8_OutOfMyWay"				;//Step aside!
 	YouDeafOrWhat			= "SVM_8_YouDeafOrWhat"			;//Do you want me to beat it into your brain? Get out of here!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_8_RunCoward"				;//(calls loudly) Yeah! Run as fast as you can!
+	RunCoward					=	"SVM_8_RunCoward"				;//Yeah! Run as fast as you can!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_8_GetOutOfHere"			;//Get out of here!
 	WhyAreYouInHere				=	"SVM_8_WhyAreYouInHere"		;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_8_YesGoOutOfHere"			;//Yeah, get away from here!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_8_WhatsThisSupposedToBe"	;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_8_YouDisturbedMySlumber"	;//(wakes up) Damnit, what's up?
+	YouDisturbedMySlumber		=	"SVM_8_YouDisturbedMySlumber"	;//Damnit, what's up?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_8_ITookYourGold"			;//Thanks for the gold, you hero!
 	ShitNoGold					=	"SVM_8_ShitNoGold"				;//You poor sucker, you don't even have any gold on you!
 	ITakeYourWeapon				=	"SVM_8_ITakeYourWeapon"		;//I think I had better take this weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_8_WhatAreYouDoing"		;//(warning) Watch it! One more time, and I'll slug you one.
+	WhatAreYouDoing				=	"SVM_8_WhatAreYouDoing"		;//Watch it! One more time, and I'll slug you one.
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
 	LookingForTroubleAgain		=	"SVM_8_LookingForTroubleAgain"	;//Haven't you had enough yet?
 	StopMagic					=	"SVM_8_StopMagic"				;//Cut out this magic crap!
@@ -1762,14 +1762,14 @@ instance SVM_8 (C_SVM)
 	ISaidWeaponDown				=	"SVM_8_ISaidWeaponDown"		;//Will you put away that damn weapon?!
 	WiseMove					=	"SVM_8_WiseMove"				;//Smart kid!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_8_NextTimeYoureInForIt"	;//(to himself) Well, we'll see the next time ...
-	OhMyHead					=	"SVM_8_OhMyHead"				;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_8_NextTimeYoureInForIt"	;//Well, we'll see the next time ...
+	OhMyHead					=	"SVM_8_OhMyHead"				;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_8_TheresAFight"			;//(eagerly) Aah, a fight!
-	OhMyGodItsAFight			=	"SVM_8_OhMyGodItsAFight"		;//(dismayed) Oh my God, a fight!
-	GoodVictory					=	"SVM_8_GoodVictory"			;//(evil laugh) You showed him!
-	NotBad						= 	"SVM_8_NotBad"					;//(approvingly) Not bad ...
-	OhMyGodHesDown				=	"SVM_8_OhMyGodHesDown"			;//(to himself) My God! How brutal...
+	TheresAFight				=	"SVM_8_TheresAFight"			;//Aah, a fight!
+	OhMyGodItsAFight			=	"SVM_8_OhMyGodItsAFight"		;//Oh my God, a fight!
+	GoodVictory					=	"SVM_8_GoodVictory"			;//You showed him!
+	NotBad						= 	"SVM_8_NotBad"					;//Not bad ...
+	OhMyGodHesDown				=	"SVM_8_OhMyGodHesDown"			;//My God! How brutal...
 	CheerFriend01				=	"SVM_8_CheerFriend01"			;//Hit, then!
 	CheerFriend02				=	"SVM_8_CheerFriend02"			;//Give it your all!
 	CheerFriend03				=	"SVM_8_CheerFriend03"			;//Show him!
@@ -1777,10 +1777,10 @@ instance SVM_8 (C_SVM)
 	Ooh02						=	"SVM_8_Ooh02"					;//Watch out!
 	Ooh03						=	"SVM_8_Ooh03"					;//Ow! That hit the spot!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_8_WhatWasThat"				;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_8_WhatWasThat"				;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_8_GetOutOfMyBed"			;//Get out of my bed!
-	Awake						= "SVM_8_Awake"					;//(hearty yawn)
+	Awake						= "SVM_8_Awake"					;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER				= "SVM_8_ABS_COMMANDER"			;//So you went to the commander and set matters right.
 	ABS_MONASTERY				= "SVM_8_ABS_MONASTERY"			;//So you went to Father Parlan to atone for your sins.
@@ -1800,8 +1800,8 @@ instance SVM_8 (C_SVM)
 	OC_CRIME					= "SVM_8_OC_CRIME"					;//Wait until Commander Garond hears of this!
 	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_8_TOUGHGUY_ATTACKLOST"		;//All right, all right, you're the better fighter. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_8_TOUGHGUY_ATTACKWON"		;//(smugly) I assume that, by now, you are well aware which of us is stronger ... What do you want?
-	TOUGHGUY_PLAYERATTACK		= "SVM_8_TOUGHGUY_PLAYERATTACK"	;//I thought you were trying to pick a fight with me. Did you change your mind? You prefer TALKING, right? (laughs)
+	TOUGHGUY_ATTACKWON			= "SVM_8_TOUGHGUY_ATTACKWON"		;//I assume that, by now, you are well aware which of us is stronger ... What do you want?
+	TOUGHGUY_PLAYERATTACK		= "SVM_8_TOUGHGUY_PLAYERATTACK"	;//I thought you were trying to pick a fight with me. Did you change your mind? You prefer TALKING, right?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_8_GOLD_1000"				;//1000 gold pieces.
 	GOLD_950					= "SVM_8_GOLD_950"					;//950 gold pieces.
@@ -1961,44 +1961,44 @@ instance SVM_9 (C_SVM)
 	Guards						=	"SVM_9_Guards"					;//GUARDS!
 	Help						=	"SVM_9_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_9_GoodMonsterKill"		;//(calls to) Send those beasts to kingdom come!
-	GoodKill					= 	"SVM_9_GoodKill"				;//(shouts) Yeah, give it to the bastard!
+	GoodMonsterKill				=	"SVM_9_GoodMonsterKill"		;//Send those beasts to kingdom come!
+	GoodKill					= 	"SVM_9_GoodKill"				;//Yeah, give it to the bastard!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_9_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_9_MakeWay"					;//Let me pass!
 	OutOfMyWay				= "SVM_9_OutOfMyWay"				;//Step aside!
 	YouDeafOrWhat			= "SVM_9_YouDeafOrWhat"			;//Come on, get out of the way!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_9_RunCoward"				;//(shouts loudly) I'll get you!
+	RunCoward					=	"SVM_9_RunCoward"				;//I'll get you!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_9_GetOutOfHere"			;//Get out of here!
 	WhyAreYouInHere				=	"SVM_9_WhyAreYouInHere"		;//You've got no business being here!
 	YesGoOutOfHere				= 	"SVM_9_YesGoOutOfHere"			;//Yeah, get out of here!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_9_WhatsThisSupposedToBe"	;//What are you up to? What are you sneaking around here for?
-	YouDisturbedMySlumber		=	"SVM_9_YouDisturbedMySlumber"	;//(wakes up) Damnit, what do you want?
+	YouDisturbedMySlumber		=	"SVM_9_YouDisturbedMySlumber"	;//Damnit, what do you want?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_9_ITookYourGold"			;//Well, at least you've got some gold on you.
 	ShitNoGold					=	"SVM_9_ShitNoGold"				;//Not even any gold - hmpf.
 	ITakeYourWeapon				=	"SVM_9_ITakeYourWeapon"		;//I think I'll take your weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_9_WhatAreYouDoing"		;//(warning) Boy! Don't you ever do that again!
+	WhatAreYouDoing				=	"SVM_9_WhatAreYouDoing"		;//Boy! Don't you ever do that again!
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_9_LookingForTroubleAgain"	;//(aggressively) Need another licking?
+	LookingForTroubleAgain		=	"SVM_9_LookingForTroubleAgain"	;//Need another licking?
 	StopMagic					=	"SVM_9_StopMagic"				;//Cut out that magic!
 	ISaidStopMagic				=	"SVM_9_ISaidStopMagic"			;//Last warning! Cut out that magic!
 	WeaponDown					=	"SVM_9_WeaponDown"				;//Put down that weapon!
 	ISaidWeaponDown				=	"SVM_9_ISaidWeaponDown"		;//Put that away, or you're in for it!
 	WiseMove					=	"SVM_9_WiseMove"				;//Hey, you're not quite as stupid as you look!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_9_NextTimeYoureInForIt"	;//(to himself) Don't try that again ...
-	OhMyHead					=	"SVM_9_OhMyHead"				;//(to himself) Ohh! My head ...
+	NextTimeYoureInForIt		=	"SVM_9_NextTimeYoureInForIt"	;//Don't try that again ...
+	OhMyHead					=	"SVM_9_OhMyHead"				;//Ohh! My head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_9_TheresAFight"			;//(greedily) And now for the fun part ...
-	OhMyGodItsAFight			=	"SVM_9_OhMyGodItsAFight"		;//(dismayed) Oh my goodness ...
-	GoodVictory					=	"SVM_9_GoodVictory"			;//(evil laugh) Let that be a lesson to him...
-	NotBad						= 	"SVM_9_NotBad"					;//(approvingly) That hit the spot!
-	OhMyGodHesDown				=	"SVM_9_OhMyGodHesDown"			;//(to himself) What a filthy brute!
+	TheresAFight				=	"SVM_9_TheresAFight"			;//And now for the fun part ...
+	OhMyGodItsAFight			=	"SVM_9_OhMyGodItsAFight"		;//Oh my goodness ...
+	GoodVictory					=	"SVM_9_GoodVictory"			;//Let that be a lesson to him...
+	NotBad						= 	"SVM_9_NotBad"					;//That hit the spot!
+	OhMyGodHesDown				=	"SVM_9_OhMyGodHesDown"			;//What a filthy brute!
 	CheerFriend01				=	"SVM_9_CheerFriend01"			;//Slug him!
 	CheerFriend02				=	"SVM_9_CheerFriend02"			;//Don't stop now!
 	CheerFriend03				=	"SVM_9_CheerFriend03"			;//Finish him!
@@ -2006,10 +2006,10 @@ instance SVM_9 (C_SVM)
 	Ooh02						=	"SVM_9_Ooh02"					;//Parry, then!
 	Ooh03						=	"SVM_9_Ooh03"					;//Shit, that hurt!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_9_WhatWasThat"				;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_9_WhatWasThat"				;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_9_GetOutOfMyBed"			;//Get out of my bed!
-	Awake						= "SVM_9_Awake"					;//(hearty yawn)
+	Awake						= "SVM_9_Awake"					;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER     = "SVM_9_ABS_COMMANDER"    ;//So the commander patched up things with you.
 	ABS_MONASTERY    = "SVM_9_ABS_MONASTERY"    ;//Father Parlan has freed you of your guilt.
@@ -2029,7 +2029,7 @@ instance SVM_9 (C_SVM)
 	OC_CRIME       = "SVM_9_OC_CRIME"     ;//Commander Garond is not going to be amused. You had better talk to him before matters get even worse!
  	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_9_TOUGHGUY_ATTACKLOST"		;//All right - you win. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_9_TOUGHGUY_ATTACKWON"		;//(smugly) I think now you know who you're dealing with. What do you want?
+	TOUGHGUY_ATTACKWON			= "SVM_9_TOUGHGUY_ATTACKWON"		;//I think now you know who you're dealing with. What do you want?
 	TOUGHGUY_PLAYERATTACK		= "SVM_9_TOUGHGUY_PLAYERATTACK"	;//You again? Trying to pick another fight with me, are you?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_9_GOLD_1000"				;//1000 gold pieces.
@@ -2186,30 +2186,30 @@ instance SVM_10 (C_SVM)
 	Guards						=	"SVM_10_Guards"					;//GUARDS!
 	Help						=	"SVM_10_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_10_GoodMonsterKill"			;//(calls to) Yeah! That's how you deal with those things!
-	GoodKill					= 	"SVM_10_GoodKill"				;//(calls) That's what the swine deserves!
+	GoodMonsterKill				=	"SVM_10_GoodMonsterKill"			;//Yeah! That's how you deal with those things!
+	GoodKill					= 	"SVM_10_GoodKill"				;//That's what the swine deserves!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_10_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_10_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_10_OutOfMyWay"				;//Get out of my way!
 	YouDeafOrWhat			= "SVM_10_YouDeafOrWhat"			;//Do you want me to beat it into your brain? Get out of here!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_10_RunCoward"				;//(yells) You haven't seen the last of me!
+	RunCoward					=	"SVM_10_RunCoward"				;//You haven't seen the last of me!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_10_GetOutOfHere"			;//Out!
 	WhyAreYouInHere				=	"SVM_10_WhyAreYouInHere"			;//What's your business here?!
 	YesGoOutOfHere				= 	"SVM_10_YesGoOutOfHere"			;//Yeah, beat it!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_10_WhatsThisSupposedToBe"	;//What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_10_YouDisturbedMySlumber"	;//(wakes up) Wassup?
+	YouDisturbedMySlumber		=	"SVM_10_YouDisturbedMySlumber"	;//Wassup?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_10_ITookYourGold"			;//Thanks for the gold, you hero!
 	ShitNoGold					=	"SVM_10_ShitNoGold"				;//You poor sucker - you don't even have any gold on you!
 	ITakeYourWeapon				=	"SVM_10_ITakeYourWeapon"			;//I think I'll take this weapon for safekeeping!
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_10_WhatAreYouDoing"			;//(warning) Watch it! One more time, and I'll slug you.
+	WhatAreYouDoing				=	"SVM_10_WhatAreYouDoing"			;//Watch it! One more time, and I'll slug you.
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_10_LookingForTroubleAgain"	;//(aggressively) Would you like another punch in the face?
+	LookingForTroubleAgain		=	"SVM_10_LookingForTroubleAgain"	;//Would you like another punch in the face?
 																	 
 	StopMagic					=	"SVM_10_StopMagic"				;//Cut out this magic crap already!
 	ISaidStopMagic				=	"SVM_10_ISaidStopMagic"			;//Are you asking for a licking? Stop it at once!!!
@@ -2217,14 +2217,14 @@ instance SVM_10 (C_SVM)
 	ISaidWeaponDown				=	"SVM_10_ISaidWeaponDown"			;//Put that damn weapon away already!
 	WiseMove					=	"SVM_10_WiseMove"				;//Smart kid!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_10_NextTimeYoureInForIt"	;//(to himself) We'll see about that the next time...
-	OhMyHead					=	"SVM_10_OhMyHead"				;//(to himself) Oh man, my head...
+	NextTimeYoureInForIt		=	"SVM_10_NextTimeYoureInForIt"	;//We'll see about that the next time...
+	OhMyHead					=	"SVM_10_OhMyHead"				;//Oh man, my head...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_10_TheresAFight"			;//(eagerly) Aah, a fight!
-	OhMyGodItsAFight			=	"SVM_10_OhMyGodItsAFight"		;//(dismayed) Oh my God, a fight!
-	GoodVictory					=	"SVM_10_GoodVictory"				;//(with an evil laugh) You sure showed him!
-	NotBad						= 	"SVM_10_NotBad"					;//(appreciative) Not bad...
-	OhMyGodHesDown				=	"SVM_10_OhMyGodHesDown"			;//(to himself) My God! How brutal...
+	TheresAFight				=	"SVM_10_TheresAFight"			;//Aah, a fight!
+	OhMyGodItsAFight			=	"SVM_10_OhMyGodItsAFight"		;//Oh my God, a fight!
+	GoodVictory					=	"SVM_10_GoodVictory"				;//You sure showed him!
+	NotBad						= 	"SVM_10_NotBad"					;//Not bad...
+	OhMyGodHesDown				=	"SVM_10_OhMyGodHesDown"			;//My God! How brutal...
 	CheerFriend01				=	"SVM_10_CheerFriend01"			;//Yeah, let him have it!
 	CheerFriend02				=	"SVM_10_CheerFriend02"			;//Show him!
 	CheerFriend03				=	"SVM_10_CheerFriend03"			;//Finish him!
@@ -2232,10 +2232,10 @@ instance SVM_10 (C_SVM)
 	Ooh02						=	"SVM_10_Ooh02"					;//Go ahead, strike back!
 	Ooh03						=	"SVM_10_Ooh03"					;//Ouch! That hurt!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_10_WhatWasThat"				;//(to himself, waking up) Damnit, what was THAT!?
+	WhatWasThat					= "SVM_10_WhatWasThat"				;//Damnit, what was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_10_GetOutOfMyBed"				;//Get out of my bed!
-	Awake						= "SVM_10_Awake"						;//(hearty yawn)
+	Awake						= "SVM_10_Awake"						;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER     = "SVM_10_ABS_COMMANDER"    ;//So the commander put matters right for you.
 	ABS_MONASTERY    = "SVM_10_ABS_MONASTERY"    ;//So you have done penance for your deeds with Father Parlan.
@@ -2255,7 +2255,7 @@ instance SVM_10 (C_SVM)
 	OC_CRIME       = "SVM_10_OC_CRIME"     ;//Commander Garond won't be happy to hear this - you'll have to pay for this!
  	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_10_TOUGHGUY_ATTACKLOST"		;//Say, you're packing a pretty punch ... What is it you want?
-	TOUGHGUY_ATTACKWON			= "SVM_10_TOUGHGUY_ATTACKWON"		;//(smugly) Any more questions?
+	TOUGHGUY_ATTACKWON			= "SVM_10_TOUGHGUY_ATTACKWON"		;//Any more questions?
 	TOUGHGUY_PLAYERATTACK		= "SVM_10_TOUGHGUY_PLAYERATTACK"		;//There you are again!
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_10_GOLD_1000"					;//1000 gold pieces.
@@ -2371,7 +2371,7 @@ instance SVM_10 (C_SVM)
 
 instance SVM_11 (C_SVM)
 {
-	SC_HeyWaitASecond			= 	"SVM_11_Addon_HeyWaitASecond"			;//(calls) Wait!
+	SC_HeyWaitASecond			= 	"SVM_11_Addon_HeyWaitASecond"			;//Wait!
 	
 	// ------ B_Say_GuildGreetings ---------------------------------------------------------------------------------------
 	MILGreetings				= 	"SVM_11_MILGreetings"				;//For the King!
@@ -2414,44 +2414,44 @@ instance SVM_11 (C_SVM)
 	Guards						=	"SVM_11_Guards"						;//GUARDS!
 	Help						=	"SVM_11_Help"						;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_11_GoodMonsterKill"				;//(calls) Well done - one dirty beast less!
-	GoodKill					= 	"SVM_11_GoodKill"					;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_11_GoodMonsterKill"				;//Well done - one dirty beast less!
+	GoodKill					= 	"SVM_11_GoodKill"					;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_11_NOTNOW"						;//Leave me alone!
 	MakeWay					= "SVM_11_MakeWay"					;//May I pass through here?
 	OutOfMyWay				= "SVM_11_OutOfMyWay"				;//Step aside!
 	YouDeafOrWhat			= "SVM_11_YouDeafOrWhat"			;//Do you want me to beat it into your brain? Get out of here!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_11_RunCoward"					;//(calls loudly) Stop right there, you lowlife!
+	RunCoward					=	"SVM_11_RunCoward"					;//Stop right there, you lowlife!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_11_GetOutOfHere"				;//Get out of here!
 	WhyAreYouInHere				=	"SVM_11_WhyAreYouInHere"				;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_11_YesGoOutOfHere"				;//Yeah, make yourself scarce!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_11_WhatsThisSupposedToBe"		;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_11_YouDisturbedMySlumber"		;//(wakes up) Damnit, what's up?
+	YouDisturbedMySlumber		=	"SVM_11_YouDisturbedMySlumber"		;//Damnit, what's up?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_11_ITookYourGold"				;//Gold! OK, that's mine for starters ...
 	ShitNoGold					=	"SVM_11_ShitNoGold"					;//You don't even have any gold on you?
 	ITakeYourWeapon				=	"SVM_11_ITakeYourWeapon"				;//I think I'll take your weapon for safekeeping.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_11_WhatAreYouDoing"				;//(warning) Hey! Watch it!
+	WhatAreYouDoing				=	"SVM_11_WhatAreYouDoing"				;//Hey! Watch it!
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_11_LookingForTroubleAgain"		;//(aggressively) Haven't you had enough yet?
+	LookingForTroubleAgain		=	"SVM_11_LookingForTroubleAgain"		;//Haven't you had enough yet?
 	StopMagic					=	"SVM_11_StopMagic"					;//Just stay away from me with that magic of yours!
 	ISaidStopMagic				=	"SVM_11_ISaidStopMagic"				;//Cut out that magic! Something wrong with your ears!?
 	WeaponDown					=	"SVM_11_WeaponDown"					;//Put down that weapon!
 	ISaidWeaponDown				=	"SVM_11_ISaidWeaponDown"				;//Are you deaf or what? I said: Put down that weapon!
 	WiseMove					=	"SVM_11_WiseMove"					;//See, that wasn't so hard.
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_11_NextTimeYoureInForIt"		;//(to himself) We'll see about that ...
-	OhMyHead					=	"SVM_11_OhMyHead"					;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_11_NextTimeYoureInForIt"		;//We'll see about that ...
+	OhMyHead					=	"SVM_11_OhMyHead"					;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_11_TheresAFight"				;//(eagerly) And now for some action!
-	OhMyGodItsAFight			=	"SVM_11_OhMyGodItsAFight"			;//(dismayed) They're smashing each other's skulls ...
-	GoodVictory					=	"SVM_11_GoodVictory"					;//(evil laugh) He deserved that!
-	NotBad						= 	"SVM_11_NotBad"						;//(approvingly) Not bad at all ...
-	OhMyGodHesDown				=	"SVM_11_OhMyGodHesDown"				;//(to himself) What a brutal fellow ...
+	TheresAFight				=	"SVM_11_TheresAFight"				;//And now for some action!
+	OhMyGodItsAFight			=	"SVM_11_OhMyGodItsAFight"			;//They're smashing each other's skulls ...
+	GoodVictory					=	"SVM_11_GoodVictory"					;//He deserved that!
+	NotBad						= 	"SVM_11_NotBad"						;//Not bad at all ...
+	OhMyGodHesDown				=	"SVM_11_OhMyGodHesDown"				;//What a brutal fellow ...
 	CheerFriend01				=	"SVM_11_CheerFriend01"				;//Yeah, that's the ticket!
 	CheerFriend02				=	"SVM_11_CheerFriend02"				;//Whatcha waiting for?
 	CheerFriend03				=	"SVM_11_CheerFriend03"				;//Atta boy!
@@ -2459,10 +2459,10 @@ instance SVM_11 (C_SVM)
 	Ooh02						=	"SVM_11_Ooh02"						;//Show him who's boss!
 	Ooh03						=	"SVM_11_Ooh03"						;//Holy shit!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_11_WhatWasThat"					;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_11_WhatWasThat"					;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_11_GetOutOfMyBed"					;//Get out of my bed!
-	Awake						= "SVM_11_Awake"							;//(hearty yawn)
+	Awake						= "SVM_11_Awake"							;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER				= "SVM_11_ABS_COMMANDER"					;//I hear you went to the commander and set matters right.
 	ABS_MONASTERY				= "SVM_11_ABS_MONASTERY"					;//I hear you went to Father Parlan and repented your sins.
@@ -2482,7 +2482,7 @@ instance SVM_11 (C_SVM)
 	OC_CRIME					= "SVM_11_OC_CRIME"						;//Commander Garond will demand an explanation from you!
 	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_11_TOUGHGUY_ATTACKLOST"			;//All right, all right, you win. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_11_TOUGHGUY_ATTACKWON"			;//(smugly) Do I have to show you again who's boss?
+	TOUGHGUY_ATTACKWON			= "SVM_11_TOUGHGUY_ATTACKWON"			;//Do I have to show you again who's boss?
 	TOUGHGUY_PLAYERATTACK		= "SVM_11_TOUGHGUY_PLAYERATTACK"			;//Trying to pick another fight with me, are you?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_11_GOLD_1000"						;//1000 gold pieces.
@@ -2640,44 +2640,44 @@ instance SVM_12 (C_SVM)
 	Guards						=	"SVM_12_Guards"					;//GUARDS!
 	Help						=	"SVM_12_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_12_GoodMonsterKill"		;//(calls to) Send those beasts to kingdom come!
-	GoodKill					= 	"SVM_12_GoodKill"				;//(shouts) Yeah, give it to the bastard!
+	GoodMonsterKill				=	"SVM_12_GoodMonsterKill"		;//Send those beasts to kingdom come!
+	GoodKill					= 	"SVM_12_GoodKill"				;//Yeah, give it to the bastard!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_12_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_12_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_12_OutOfMyWay"				;//Come on, let me pass!
 	YouDeafOrWhat			= "SVM_12_YouDeafOrWhat"			;//Are you deaf or are you looking for trouble?
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_12_RunCoward"				;//(shouts loudly) I'll get you!
+	RunCoward					=	"SVM_12_RunCoward"				;//I'll get you!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_12_GetOutOfHere"			;//Get out of here!
 	WhyAreYouInHere				=	"SVM_12_WhyAreYouInHere"		;//You've got no business being here!
 	YesGoOutOfHere				= 	"SVM_12_YesGoOutOfHere"			;//Yeah, get out of here!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_12_WhatsThisSupposedToBe"	;//What are you up to? What are you sneaking around here for?
-	YouDisturbedMySlumber		=	"SVM_12_YouDisturbedMySlumber"	;//(wakes up) Damnit, what do you want?
+	YouDisturbedMySlumber		=	"SVM_12_YouDisturbedMySlumber"	;//Damnit, what do you want?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_12_ITookYourGold"			;//Well, at least you've got some gold on you.
 	ShitNoGold					=	"SVM_12_ShitNoGold"				;//Not even any gold - hmpf.
 	ITakeYourWeapon				=	"SVM_12_ITakeYourWeapon"		;//I think I'll take your weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_12_WhatAreYouDoing"		;//(warning) Boy! Don't you ever do that again!
+	WhatAreYouDoing				=	"SVM_12_WhatAreYouDoing"		;//Boy! Don't you ever do that again!
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_12_LookingForTroubleAgain"	;//(aggressively) Need another licking?
+	LookingForTroubleAgain		=	"SVM_12_LookingForTroubleAgain"	;//Need another licking?
 	StopMagic					=	"SVM_12_StopMagic"				;//Cut out that magic!
 	ISaidStopMagic				=	"SVM_12_ISaidStopMagic"			;//Last warning! Cut out that magic!
 	WeaponDown					=	"SVM_12_WeaponDown"				;//Put down that weapon!
 	ISaidWeaponDown				=	"SVM_12_ISaidWeaponDown"		;//Put that away, or you're in for it!
 	WiseMove					=	"SVM_12_WiseMove"				;//Hey, you're not quite as stupid as you look!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_12_NextTimeYoureInForIt"	;//(to himself) Don't try that again ...
-	OhMyHead					=	"SVM_12_OhMyHead"				;//(to himself) Ohh! My head ...
+	NextTimeYoureInForIt		=	"SVM_12_NextTimeYoureInForIt"	;//Don't try that again ...
+	OhMyHead					=	"SVM_12_OhMyHead"				;//Ohh! My head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_12_TheresAFight"			;//(greedily) And now for the fun part ...
-	OhMyGodItsAFight			=	"SVM_12_OhMyGodItsAFight"		;//(dismayed) Oh my goodness ...
-	GoodVictory					=	"SVM_12_GoodVictory"			;//(evil laugh) Let that be a lesson to him...
-	NotBad						= 	"SVM_12_NotBad"					;//(approvingly) That hit the spot!
-	OhMyGodHesDown				=	"SVM_12_OhMyGodHesDown"			;//(to himself) What a filthy brute!
+	TheresAFight				=	"SVM_12_TheresAFight"			;//And now for the fun part ...
+	OhMyGodItsAFight			=	"SVM_12_OhMyGodItsAFight"		;//Oh my goodness ...
+	GoodVictory					=	"SVM_12_GoodVictory"			;//Let that be a lesson to him...
+	NotBad						= 	"SVM_12_NotBad"					;//That hit the spot!
+	OhMyGodHesDown				=	"SVM_12_OhMyGodHesDown"			;//What a filthy brute!
 	CheerFriend01				=	"SVM_12_CheerFriend01"			;//Slug him!
 	CheerFriend02				=	"SVM_12_CheerFriend02"			;//Don't stop now!
 	CheerFriend03				=	"SVM_12_CheerFriend03"			;//Finish him!
@@ -2685,10 +2685,10 @@ instance SVM_12 (C_SVM)
 	Ooh02						=	"SVM_12_Ooh02"					;//Parry, then!
 	Ooh03						=	"SVM_12_Ooh03"					;//Shit, that hurt!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_12_WhatWasThat"				;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_12_WhatWasThat"				;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_12_GetOutOfMyBed"			;//Get out of my bed!
-	Awake						= "SVM_12_Awake"					;//(hearty yawn)
+	Awake						= "SVM_12_Awake"					;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER     = "SVM_12_ABS_COMMANDER"    ;//So the commander patched up things with you.
 	ABS_MONASTERY    = "SVM_12_ABS_MONASTERY"    ;//So Father Parlan has freed you of your guilt.
@@ -2708,7 +2708,7 @@ instance SVM_12 (C_SVM)
 	OC_CRIME       = "SVM_12_OC_CRIME"     ;//Commander Garond is not going to be amused. You had better talk to him before matters get even worse!
  	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_12_TOUGHGUY_ATTACKLOST"		;//All right - you win. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_12_TOUGHGUY_ATTACKWON"		;//(smugly) I think now you know who you're dealing with. What do you want?
+	TOUGHGUY_ATTACKWON			= "SVM_12_TOUGHGUY_ATTACKWON"		;//I think now you know who you're dealing with. What do you want?
 	TOUGHGUY_PLAYERATTACK		= "SVM_12_TOUGHGUY_PLAYERATTACK"	;//You again? Trying to pick another fight with me, are you?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_12_GOLD_1000"				;//1000 gold pieces.
@@ -2865,28 +2865,28 @@ instance SVM_13 (C_SVM)
 	Guards						=	"SVM_13_Guards"					;//GUARDS!
 	Help						=	"SVM_13_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_13_GoodMonsterKill"		;//(calls to) Well done - one dirty beast less!
-	GoodKill					= 	"SVM_13_GoodKill"				;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_13_GoodMonsterKill"		;//Well done - one dirty beast less!
+	GoodKill					= 	"SVM_13_GoodKill"				;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_13_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_13_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_13_OutOfMyWay"				;//Get out of the way!
 	YouDeafOrWhat			= "SVM_13_YouDeafOrWhat"			;//You looking for trouble? Get out of here!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_13_RunCoward"				;//(calls loudly) Yes! Run as fast as you can!
+	RunCoward					=	"SVM_13_RunCoward"				;//Yes! Run as fast as you can!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_13_GetOutOfHere"			;//Get out of here!
 	WhyAreYouInHere				=	"SVM_13_WhyAreYouInHere"		;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_13_YesGoOutOfHere"			;//Yeah, get away from here!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_13_WhatsThisSupposedToBe"	;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_13_YouDisturbedMySlumber"	;//(wakes up) Damnit, what's up?
+	YouDisturbedMySlumber		=	"SVM_13_YouDisturbedMySlumber"	;//Damnit, what's up?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_13_ITookYourGold"			;//Thanks for the gold, you hero!
 	ShitNoGold					=	"SVM_13_ShitNoGold"				;//You poor sucker, you don't even have any gold on you!
 	ITakeYourWeapon				=	"SVM_13_ITakeYourWeapon"		;//I think I had better take this weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_13_WhatAreYouDoing"		;//(warning) Watch it! One more time, and I'll slug you one.
+	WhatAreYouDoing				=	"SVM_13_WhatAreYouDoing"		;//Watch it! One more time, and I'll slug you one.
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
 	LookingForTroubleAgain		=	"SVM_13_LookingForTroubleAgain"	;//Haven't you had enough yet?
 	StopMagic					=	"SVM_13_StopMagic"				;//Cut out this magic crap!
@@ -2895,14 +2895,14 @@ instance SVM_13 (C_SVM)
 	ISaidWeaponDown				=	"SVM_13_ISaidWeaponDown"		;//Will you put away that damn weapon?!
 	WiseMove					=	"SVM_13_WiseMove"				;//Smart kid!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_13_NextTimeYoureInForIt"	;//(to himself) Well, we'll see the next time ...
-	OhMyHead					=	"SVM_13_OhMyHead"				;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_13_NextTimeYoureInForIt"	;//Well, we'll see the next time ...
+	OhMyHead					=	"SVM_13_OhMyHead"				;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_13_TheresAFight"			;//(eagerly) Ah, a fight!
-	OhMyGodItsAFight			=	"SVM_13_OhMyGodItsAFight"		;//(dismayed) Oh my God, a fight!
-	GoodVictory					=	"SVM_13_GoodVictory"			;//(evil laugh) You showed him who's boss!
-	NotBad						= 	"SVM_13_NotBad"					;//(approvingly) Not bad ...
-	OhMyGodHesDown				=	"SVM_13_OhMyGodHesDown"			;//(to himself) My God! How brutal...
+	TheresAFight				=	"SVM_13_TheresAFight"			;//Ah, a fight!
+	OhMyGodItsAFight			=	"SVM_13_OhMyGodItsAFight"		;//Oh my God, a fight!
+	GoodVictory					=	"SVM_13_GoodVictory"			;//You showed him who's boss!
+	NotBad						= 	"SVM_13_NotBad"					;//Not bad ...
+	OhMyGodHesDown				=	"SVM_13_OhMyGodHesDown"			;//My God! How brutal...
 	CheerFriend01				=	"SVM_13_CheerFriend01"			;//Hit, then!
 	CheerFriend02				=	"SVM_13_CheerFriend02"			;//Give it your all!
 	CheerFriend03				=	"SVM_13_CheerFriend03"			;//Show him!
@@ -2910,10 +2910,10 @@ instance SVM_13 (C_SVM)
 	Ooh02						=	"SVM_13_Ooh02"					;//Watch out!
 	Ooh03						=	"SVM_13_Ooh03"					;//Wow! That hit the spot!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_13_WhatWasThat"				;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_13_WhatWasThat"				;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_13_GetOutOfMyBed"			;//Get out of my bed!
-	Awake						= "SVM_13_Awake"					;//(hearty yawn)
+	Awake						= "SVM_13_Awake"					;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER				= "SVM_13_ABS_COMMANDER"			;//So you went to the commander and set matters right.
 	ABS_MONASTERY				= "SVM_13_ABS_MONASTERY"			;//So you went to Father Parlan to atone for your sins.
@@ -2933,8 +2933,8 @@ instance SVM_13 (C_SVM)
 	OC_CRIME					= "SVM_13_OC_CRIME"					;//Wait until Commander Garond hears of this!
 	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_13_TOUGHGUY_ATTACKLOST"		;//All right, all right, you're the better fighter. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_13_TOUGHGUY_ATTACKWON"		;//(smugly) I assume that, by now, you are well aware which of us is stronger ... What do you want?
-	TOUGHGUY_PLAYERATTACK		= "SVM_13_TOUGHGUY_PLAYERATTACK"	;//I thought you were trying to pick a fight with me. Did you change your mind? You prefer TALKING, right? (laughs)
+	TOUGHGUY_ATTACKWON			= "SVM_13_TOUGHGUY_ATTACKWON"		;//I assume that, by now, you are well aware which of us is stronger ... What do you want?
+	TOUGHGUY_PLAYERATTACK		= "SVM_13_TOUGHGUY_PLAYERATTACK"	;//I thought you were trying to pick a fight with me. Did you change your mind? You prefer TALKING, right?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_13_GOLD_1000"				;//1000 gold pieces.
 	GOLD_950					= "SVM_13_GOLD_950"					;//950 gold pieces.
@@ -3091,44 +3091,44 @@ instance SVM_14 (C_SVM)
 	Guards						=	"SVM_14_Guards"						;//GUARDS!
 	Help						=	"SVM_14_Help"						;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_14_GoodMonsterKill"				;//(calls to) Well done - one dirty beast less!
-	GoodKill					= 	"SVM_14_GoodKill"					;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_14_GoodMonsterKill"				;//Well done - one dirty beast less!
+	GoodKill					= 	"SVM_14_GoodKill"					;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_14_NOTNOW"						;//Leave me alone!
 	MakeWay					= "SVM_14_MakeWay"					;//Step aside!
 	OutOfMyWay				= "SVM_14_OutOfMyWay"				;//Let me pass.
 	YouDeafOrWhat			= "SVM_14_YouDeafOrWhat"			;//Now make yourself scarce!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_14_RunCoward"					;//(calls loudly) Stop right there, you lowlife!
+	RunCoward					=	"SVM_14_RunCoward"					;//Stop right there, you lowlife!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_14_GetOutOfHere"				;//Get out of here!
 	WhyAreYouInHere				=	"SVM_14_WhyAreYouInHere"				;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_14_YesGoOutOfHere"				;//Yeah, make yourself scarce!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_14_WhatsThisSupposedToBe"		;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_14_YouDisturbedMySlumber"		;//(wakes up) Damnit, what's up?
+	YouDisturbedMySlumber		=	"SVM_14_YouDisturbedMySlumber"		;//Damnit, what's up?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_14_ITookYourGold"				;//Gold! OK, that's mine for starters ...
 	ShitNoGold					=	"SVM_14_ShitNoGold"					;//You don't even have any gold on you?
 	ITakeYourWeapon				=	"SVM_14_ITakeYourWeapon"				;//I think I'll take your weapon for safekeeping.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_14_WhatAreYouDoing"				;//(warning) Hey! Watch it!
+	WhatAreYouDoing				=	"SVM_14_WhatAreYouDoing"				;//Hey! Watch it!
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
-	LookingForTroubleAgain		=	"SVM_14_LookingForTroubleAgain"		;//(aggressively) Haven't you had enough yet?
+	LookingForTroubleAgain		=	"SVM_14_LookingForTroubleAgain"		;//Haven't you had enough yet?
 	StopMagic					=	"SVM_14_StopMagic"					;//Just stay away from me with that magic of yours!
 	ISaidStopMagic				=	"SVM_14_ISaidStopMagic"				;//Cut out that magic! Something wrong with your ears!?
 	WeaponDown					=	"SVM_14_WeaponDown"					;//Put down that weapon!
 	ISaidWeaponDown				=	"SVM_14_ISaidWeaponDown"				;//Can't you hear me? I said: Put down that weapon!
 	WiseMove					=	"SVM_14_WiseMove"					;//See, that wasn't so hard.
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_14_NextTimeYoureInForIt"		;//(to himself) We'll talk about that ...
-	OhMyHead					=	"SVM_14_OhMyHead"					;//(to himself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_14_NextTimeYoureInForIt"		;//We'll talk about that ...
+	OhMyHead					=	"SVM_14_OhMyHead"					;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_14_TheresAFight"				;//(eagerly) And now for some action!
-	OhMyGodItsAFight			=	"SVM_14_OhMyGodItsAFight"			;//(dismayed) They're smashing each other's skulls ...
-	GoodVictory					=	"SVM_14_GoodVictory"					;//(evil laugh) He deserved that!
-	NotBad						= 	"SVM_14_NotBad"						;//(approvingly) Not bad at all ...
-	OhMyGodHesDown				=	"SVM_14_OhMyGodHesDown"				;//(to himself) What a brutal fellow ...
+	TheresAFight				=	"SVM_14_TheresAFight"				;//And now for some action!
+	OhMyGodItsAFight			=	"SVM_14_OhMyGodItsAFight"			;//They're smashing each other's skulls ...
+	GoodVictory					=	"SVM_14_GoodVictory"					;//He deserved that!
+	NotBad						= 	"SVM_14_NotBad"						;//Not bad at all ...
+	OhMyGodHesDown				=	"SVM_14_OhMyGodHesDown"				;//What a brutal fellow ...
 	CheerFriend01				=	"SVM_14_CheerFriend01"				;//Yeah, that's the ticket!
 	CheerFriend02				=	"SVM_14_CheerFriend02"				;//Whatcha waiting for?
 	CheerFriend03				=	"SVM_14_CheerFriend03"				;//Atta boy!
@@ -3136,10 +3136,10 @@ instance SVM_14 (C_SVM)
 	Ooh02						=	"SVM_14_Ooh02"						;//Show him who's boss!
 	Ooh03						=	"SVM_14_Ooh03"						;//Holy shit!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_14_WhatWasThat"					;//(to himself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_14_WhatWasThat"					;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_14_GetOutOfMyBed"					;//Get out of my bed!
-	Awake						= "SVM_14_Awake"							;//(hearty yawn)
+	Awake						= "SVM_14_Awake"							;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER				= "SVM_14_ABS_COMMANDER"					;//I hear you went to the commander and set matters right.
 	ABS_MONASTERY				= "SVM_14_ABS_MONASTERY"					;//I hear you went to Father Parlan and repented your sins.
@@ -3159,7 +3159,7 @@ instance SVM_14 (C_SVM)
 	OC_CRIME					= "SVM_14_OC_CRIME"						;//Commander Garond will demand an explanation from you!
 	// ----------------------------------------------------------------------------------------------------------------------
 	TOUGHGUY_ATTACKLOST			= "SVM_14_TOUGHGUY_ATTACKLOST"			;//All right, all right, you win. What do you want?
-	TOUGHGUY_ATTACKWON			= "SVM_14_TOUGHGUY_ATTACKWON"			;//(smugly) Do I have to show you again who's boss?
+	TOUGHGUY_ATTACKWON			= "SVM_14_TOUGHGUY_ATTACKWON"			;//Do I have to show you again who's boss?
 	TOUGHGUY_PLAYERATTACK		= "SVM_14_TOUGHGUY_PLAYERATTACK"			;//Trying to pick another fight with me, are you?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GOLD_1000					= "SVM_14_GOLD_1000"						;//1000 gold pieces.
@@ -3309,7 +3309,7 @@ INSTANCE SVM_15	(C_SVM)		//	PLAYER	trocken,ernst
 	Aargh_2					=	"SVM_15_Aargh_2"					;//Aargh
 	Aargh_3					=	"SVM_15_Aargh_3"					;//Aargh
 	Dead					=	"SVM_15_Dead"						;//Aaargl
-	Awake					=	"SVM_15_Awake"						;//(wakes up)
+	Awake					=	"SVM_15_Awake"						;//
 	
 	// ------ Story SVMs ----------------------------------------------------------------------------
 	
@@ -3333,7 +3333,7 @@ INSTANCE SVM_15	(C_SVM)		//	PLAYER	trocken,ernst
 	STONEPLATE_2			= 	"SVM_15_Addon_STONEPLATE_2"				;//JHERHEDRA!
 	STONEPLATE_3			= 	"SVM_15_Addon_STONEPLATE_3"				;//URIZIEL RATIS!
 		
-	COUGH					=   "SVM_15_Addon_COUGH"					;//(cough) Oh, man. Brrr!!
+	COUGH					=   "SVM_15_Addon_COUGH"					;//Oh, man. Brrr!!
 	HUI						=	"SVM_15_Addon_HUI"						;//Oh oh oh!
 	
 	ATTENTAT_ADDON_DESCRIPTION	=	"SVM_15_ATTENTAT_ADDON_DESCRIPTION"		;//What do you know about the attempt on Esteban's life?
@@ -3399,28 +3399,28 @@ instance SVM_16 (C_SVM)
 	Guards						=	"SVM_16_Guards"					;//GUARDS!
 	Help						=	"SVM_16_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_16_GoodMonsterKill"			;//(calls) Well done!
-	GoodKill					= 	"SVM_16_GoodKill"				;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_16_GoodMonsterKill"			;//Well done!
+	GoodKill					= 	"SVM_16_GoodKill"				;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_16_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_16_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_16_OutOfMyWay"				;//Get out of the way!
 	YouDeafOrWhat			= "SVM_16_YouDeafOrWhat"			;//Are you deaf? Move it!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_16_RunCoward"				;//(calls loudly) Stop right there, you coward!
+	RunCoward					=	"SVM_16_RunCoward"				;//Stop right there, you coward!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_16_GetOutOfHere"			;//Get out of here!
 	WhyAreYouInHere				=	"SVM_16_WhyAreYouInHere"		;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_16_YesGoOutOfHere"			;//Yeah, make yourself scarce!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_16_WhatsThisSupposedToBe"	;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_16_YouDisturbedMySlumber"	;//(wakes up) What's the matter?
+	YouDisturbedMySlumber		=	"SVM_16_YouDisturbedMySlumber"	;//What's the matter?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_16_ITookYourGold"			;//Thanks for the gold, you hero!
 	ShitNoGold					=	"SVM_16_ShitNoGold"				;//You poor sucker, you don't even have any gold on you!
 	ITakeYourWeapon				=	"SVM_16_ITakeYourWeapon"			;//I think I had better take this weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_16_WhatAreYouDoing"			;//(warning) Watch it! One more time, and I'll slug you one.
+	WhatAreYouDoing				=	"SVM_16_WhatAreYouDoing"			;//Watch it! One more time, and I'll slug you one.
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
 	LookingForTroubleAgain		=	"SVM_16_LookingForTroubleAgain"	;//Haven't you had enough yet?
 	StopMagic					=	"SVM_16_StopMagic"				;//Cut out this magic crap!
@@ -3429,14 +3429,14 @@ instance SVM_16 (C_SVM)
 	ISaidWeaponDown				=	"SVM_16_ISaidWeaponDown"		;//Will you put away that damn weapon?!
 	WiseMove					=	"SVM_16_WiseMove"				;//Smart kid!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_16_NextTimeYoureInForIt"	;//(to herself) Well, we'll see the next time ...
-	OhMyHead					=	"SVM_16_OhMyHead"				;//(to herself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_16_NextTimeYoureInForIt"	;//Well, we'll see the next time ...
+	OhMyHead					=	"SVM_16_OhMyHead"				;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_16_TheresAFight"			;//(eagerly) Aah, a fight!
-	OhMyGodItsAFight			=	"SVM_16_OhMyGodItsAFight"		;//(dismayed) Oh my God, a fight!
-	GoodVictory					=	"SVM_16_GoodVictory"			;//(evil laugh) You showed him who's boss!
-	NotBad						= 	"SVM_16_NotBad"					;//(approvingly) Not bad ...
-	OhMyGodHesDown				=	"SVM_16_OhMyGodHesDown"			;//(to herself) My God! How brutal...
+	TheresAFight				=	"SVM_16_TheresAFight"			;//Aah, a fight!
+	OhMyGodItsAFight			=	"SVM_16_OhMyGodItsAFight"		;//Oh my God, a fight!
+	GoodVictory					=	"SVM_16_GoodVictory"			;//You showed him who's boss!
+	NotBad						= 	"SVM_16_NotBad"					;//Not bad ...
+	OhMyGodHesDown				=	"SVM_16_OhMyGodHesDown"			;//My God! How brutal...
 	CheerFriend01				=	"SVM_16_CheerFriend01"			;//Whack him!
 	CheerFriend02				=	"SVM_16_CheerFriend02"			;//Give him what for!
 	CheerFriend03				=	"SVM_16_CheerFriend03"			;//Let him have it!
@@ -3444,10 +3444,10 @@ instance SVM_16 (C_SVM)
 	Ooh02						=	"SVM_16_Ooh02"					;//Watch out, then!
 	Ooh03						=	"SVM_16_Ooh03"					;//Oh! That hurt!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_16_WhatWasThat"				;//(to herself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_16_WhatWasThat"				;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_16_GetOutOfMyBed"			;//Get out of my bed!
-	Awake						= "SVM_16_Awake"					;//(hearty yawn)
+	Awake						= "SVM_16_Awake"					;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER     			= "SVM_16_ABS_COMMANDER"    		;//So you went to the commander and cleared your name.
 	ABS_MONASTERY    			= "SVM_16_ABS_MONASTERY"    		;//So you went to Father Parlan and atoned for your sins.
@@ -3608,28 +3608,28 @@ instance SVM_17 (C_SVM)
 	Guards						=	"SVM_17_Guards"					;//GUARDS!
 	Help						=	"SVM_17_Help"					;//Help!
 	// ------ B_AssessMurder -----------------------------------------------------------------------------------------------
-	GoodMonsterKill				=	"SVM_17_GoodMonsterKill"			;//(calls) Well done!
-	GoodKill					= 	"SVM_17_GoodKill"				;//(calls) Yeah, give the swine what for!
+	GoodMonsterKill				=	"SVM_17_GoodMonsterKill"			;//Well done!
+	GoodKill					= 	"SVM_17_GoodKill"				;//Yeah, give the swine what for!
 	// ------ B_AssessTalk -----------------------------------------------------------------------------------------------
 	NOTNOW						= 	"SVM_17_NOTNOW"					;//Leave me alone!
 	MakeWay					= "SVM_17_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_17_OutOfMyWay"				;//Get out of the way!
 	YouDeafOrWhat			= "SVM_17_YouDeafOrWhat"			;//Are you deaf? Move it!
 	// ------ ZS_Attack ----------------------------------------------------------------------------------------------------
-	RunCoward					=	"SVM_17_RunCoward"				;//(calls loudly) Stop right there, you coward!
+	RunCoward					=	"SVM_17_RunCoward"				;//Stop right there, you coward!
 	// ------ ZS_ClearRoom -------------------------------------------------------------------------------------------------
 	GetOutOfHere				=	"SVM_17_GetOutOfHere"			;//Get out of here!
 	WhyAreYouInHere				=	"SVM_17_WhyAreYouInHere"		;//What do you want here!? Go!
 	YesGoOutOfHere				= 	"SVM_17_YesGoOutOfHere"			;//Yeah, make yourself scarce!
 	// ------ ZS_ObservePlayer ---------------------------------------------------------------------------------------------
 	WhatsThisSupposedToBe		=	"SVM_17_WhatsThisSupposedToBe"	;//Hey you! What are you creeping around there for?
-	YouDisturbedMySlumber		=	"SVM_17_YouDisturbedMySlumber"	;//(wakes up) Wassup?
+	YouDisturbedMySlumber		=	"SVM_17_YouDisturbedMySlumber"	;//Wassup?
 	// ------ ZS_RansackBody -----------------------------------------------------------------------------------------------
 	ITookYourGold				=	"SVM_17_ITookYourGold"			;//Thanks for the gold, you hero!
 	ShitNoGold					=	"SVM_17_ShitNoGold"				;//You poor sucker, you don't even have any gold on you!
 	ITakeYourWeapon				=	"SVM_17_ITakeYourWeapon"			;//I think I had better take this weapon.
 	// ------ ZS_ReactToDamage ---------------------------------------------------------------------------------------------
-	WhatAreYouDoing				=	"SVM_17_WhatAreYouDoing"			;//(warning) Watch it! One more time, and I'll slug you one.
+	WhatAreYouDoing				=	"SVM_17_WhatAreYouDoing"			;//Watch it! One more time, and I'll slug you one.
 	// ------ ZS_ReactToWeapon ---------------------------------------------------------------------------------------------
 	LookingForTroubleAgain		=	"SVM_17_LookingForTroubleAgain"	;//Haven't you had enough yet?
 	StopMagic					=	"SVM_17_StopMagic"				;//Cut out this magic crap!
@@ -3638,14 +3638,14 @@ instance SVM_17 (C_SVM)
 	ISaidWeaponDown				=	"SVM_17_ISaidWeaponDown"		;//Will you put away that damn weapon?!
 	WiseMove					=	"SVM_17_WiseMove"				;//Smart kid!
 	// ------ ZS_Unconscious ------------------------------------------------------------------------------------------------
-	NextTimeYoureInForIt		=	"SVM_17_NextTimeYoureInForIt"	;//(to herself) Well, we'll see the next time ...
-	OhMyHead					=	"SVM_17_OhMyHead"				;//(to herself) Oh man, my head ...
+	NextTimeYoureInForIt		=	"SVM_17_NextTimeYoureInForIt"	;//Well, we'll see the next time ...
+	OhMyHead					=	"SVM_17_OhMyHead"				;//Oh man, my head ...
 	// ------ ZS_WatchFight -------------------------------------------------------------------------------------------------
-	TheresAFight				=	"SVM_17_TheresAFight"			;//(eagerly) Aah, a fight!
-	OhMyGodItsAFight			=	"SVM_17_OhMyGodItsAFight"		;//(dismayed) Oh my God, a fight!
-	GoodVictory					=	"SVM_17_GoodVictory"			;//(evil laugh) You showed him who's boss!
-	NotBad						= 	"SVM_17_NotBad"					;//(approvingly) Not bad ...
-	OhMyGodHesDown				=	"SVM_17_OhMyGodHesDown"			;//(to herself) My God! How brutal...
+	TheresAFight				=	"SVM_17_TheresAFight"			;//Aah, a fight!
+	OhMyGodItsAFight			=	"SVM_17_OhMyGodItsAFight"		;//Oh my God, a fight!
+	GoodVictory					=	"SVM_17_GoodVictory"			;//You showed him who's boss!
+	NotBad						= 	"SVM_17_NotBad"					;//Not bad ...
+	OhMyGodHesDown				=	"SVM_17_OhMyGodHesDown"			;//My God! How brutal...
 	CheerFriend01				=	"SVM_17_CheerFriend01"			;//Whack him!
 	CheerFriend02				=	"SVM_17_CheerFriend02"			;//Give him what for!
 	CheerFriend03				=	"SVM_17_CheerFriend03"			;//Let him have it!
@@ -3653,10 +3653,10 @@ instance SVM_17 (C_SVM)
 	Ooh02						=	"SVM_17_Ooh02"					;//Watch out, then!
 	Ooh03						=	"SVM_17_Ooh03"					;//Oh! That hurt!
 	// ----------------------------------------------------------------------------------------------------------------------
-	WhatWasThat					= "SVM_17_WhatWasThat"				;//(to herself, waking up) What was THAT!?
+	WhatWasThat					= "SVM_17_WhatWasThat"				;//What was THAT!?
 	// ----------------------------------------------------------------------------------------------------------------------
 	GetOutOfMyBed				= "SVM_17_GetOutOfMyBed"			;//Get out of my bed!
-	Awake						= "SVM_17_Awake"					;//(hearty yawn)
+	Awake						= "SVM_17_Awake"					;//
 	// ----------------------------------------------------------------------------------------------------------------------
 	ABS_COMMANDER     			= "SVM_17_ABS_COMMANDER"    		;//So you went to the commander and cleared your name.
 	ABS_MONASTERY    			= "SVM_17_ABS_MONASTERY"    		;//So you went to Father Parlan and atoned for your sins.
@@ -3790,8 +3790,8 @@ INSTANCE SVM_18	(C_SVM)
 
 INSTANCE SVM_19	(C_SVM)
 {
-	DieEnemy     	= "SVM_19_DieEnemy"     	;//(hisses) There he is!
-	RunCoward    	= "SVM_19_RunCoward"    	;//(hisses) We shall get you!
+	DieEnemy     	= "SVM_19_DieEnemy"     	;//There he is!
+	RunCoward    	= "SVM_19_RunCoward"    	;//We shall get you!
 	MakeWay					= "SVM_19_MakeWay"					;//Let me pass.
 	OutOfMyWay				= "SVM_19_OutOfMyWay"				;//Get out of the way!
 	YouDeafOrWhat			= "SVM_19_YouDeafOrWhat"			;//Are you deaf? Move it!

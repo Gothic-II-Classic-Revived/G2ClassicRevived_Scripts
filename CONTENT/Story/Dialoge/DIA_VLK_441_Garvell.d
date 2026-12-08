@@ -146,7 +146,7 @@ func int DIA_Garvell_Schiff_Condition ()
 func void DIA_Garvell_Schiff_Info ()
 {
 	AI_Output (other, self, "DIA_Garvell_Schiff_15_00"); //Why can't you finish your ship?
-	AI_Output (self, other, "DIA_Garvell_Schiff_04_01"); //(dismissively) Oh, we have thousands of problems. The hull still isn't stable, and it's still missing a lot of boards.
+	AI_Output (self, other, "DIA_Garvell_Schiff_04_01"); //Oh, we have thousands of problems. The hull still isn't stable, and it's still missing a lot of boards.
 	AI_Output (self, other, "DIA_Garvell_Schiff_04_02"); //But I have hardly any gold left to buy new material with, and the last delivery had bugs in it.
 	AI_Output (self, other, "DIA_Garvell_Schiff_04_03"); //My boys don't work productively. One wants a fast ship above all else, the other one is worried about the figurehead!
 	AI_Output (self, other, "DIA_Garvell_Schiff_04_04"); //As if we didn't have more important things to do!

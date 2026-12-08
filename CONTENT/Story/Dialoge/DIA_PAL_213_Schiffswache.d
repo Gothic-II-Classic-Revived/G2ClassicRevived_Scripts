@@ -208,9 +208,9 @@ FUNC INT DIA_Pal_213_Schiffswache_IAmKDF_Condition()
 FUNC VOID DIA_Pal_213_Schiffswache_IAmKDF_Info()
 {
 	AI_Output (other,self ,"DIA_Pal_213_Schiffswache_IAmKDF_15_00"); //You question the wish of a Fire Magician?
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF_01_01"); //(nervous) No, of course not. May Innos forgive me.
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF_01_02"); //(nervous) The Magicians of Fire are the guardians of the wisdom of Innos...
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF_01_03"); //(nervous)... whoever doubts them, doubts Innos and forfeits any right to mercy.
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF_01_01"); //No, of course not. May Innos forgive me.
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF_01_02"); //The Magicians of Fire are the guardians of the wisdom of Innos...
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF_01_03"); //... whoever doubts them, doubts Innos and forfeits any right to mercy.
 };
 
 //**********************************************************
@@ -239,7 +239,7 @@ FUNC INT DIA_Pal_213_Schiffswache_IAmKDF2_Condition()
 FUNC VOID DIA_Pal_213_Schiffswache_IAmKDF2_Info()
 {
 	AI_Output (other,self ,"DIA_Pal_213_Schiffswache_IAmKDF2_15_00"); //What happens if I go aboard?
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF2_01_01"); //(nervous) I shall kill... I mean, stop you.
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF2_01_01"); //I shall kill... I mean, stop you.
 };
 
 //**********************************************************
@@ -268,9 +268,9 @@ FUNC INT DIA_Pal_213_Schiffswache_IAmKDF3_Condition()
 FUNC VOID DIA_Pal_213_Schiffswache_IAmKDF3_Info()
 {
 	AI_Output (other,self ,"DIA_Pal_213_Schiffswache_IAmKDF3_15_00"); //You would attack a Fire Magician?
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF3_01_01"); //(nervous) I would never lay a hand on a magician.
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF3_01_01"); //I would never lay a hand on a magician.
 	AI_Output (other,self ,"DIA_Pal_213_Schiffswache_IAmKDF3_15_02"); //So what would you do if I went aboard?
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF3_01_03"); //(sheepishly) Nothing, Sir.
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF3_01_03"); //Nothing, Sir.
 };
 
 //**********************************************************
@@ -299,7 +299,7 @@ FUNC INT DIA_Pal_213_Schiffswache_IAmKDF4_Condition()
 FUNC VOID DIA_Pal_213_Schiffswache_IAmKDF4_Info()
 {
 	AI_Output (other,self ,"DIA_Pal_213_Schiffswache_IAmKDF4_15_00"); //I will go aboard now.
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF4_01_01"); //(nervous) You mustn't do that, Lord Hagen's orders were quite clear.
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF4_01_01"); //You mustn't do that, Lord Hagen's orders were quite clear.
 };
 
 //**********************************************************
@@ -328,7 +328,7 @@ FUNC INT DIA_Pal_213_Schiffswache_IAmKDF5_Condition()
 FUNC VOID DIA_Pal_213_Schiffswache_IAmKDF5_Info()
 {
 	AI_Output (other,self ,"DIA_Pal_213_Schiffswache_IAmKDF5_15_00"); //Do Lord Hagen's orders include me, too?
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF5_01_01"); //(nervous) I don't know.
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF5_01_01"); //I don't know.
 	AI_Output (other,self ,"DIA_Pal_213_Schiffswache_IAmKDF5_15_02"); //Just think - would Lord Hagen dare to suspect a magician of theft?
 	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF5_01_03"); //I don't believe that.
 };
@@ -359,7 +359,7 @@ FUNC INT DIA_Pal_213_Schiffswache_IAmKDF6_Condition()
 FUNC VOID DIA_Pal_213_Schiffswache_IAmKDF6_Info()
 {
 	AI_Output (other,self ,"DIA_Pal_213_Schiffswache_IAmKDF6_15_00"); //For the last time: Let me board the ship!
-	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF6_01_01"); //(nervous) Understood. You may go on board.
+	AI_Output (self ,other,"DIA_Pal_213_Schiffswache_IAmKDF6_01_01"); //Understood. You may go on board.
 
 	MIS_ShipIsFree = TRUE;
 	B_StartOtherRoutine	(Girion,"WaitForShip");

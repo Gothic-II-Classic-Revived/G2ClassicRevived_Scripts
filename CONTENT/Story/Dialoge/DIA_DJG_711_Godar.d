@@ -273,7 +273,7 @@ FUNC VOID DIA_Godar_Prison_Court ()
 FUNC VOID DIA_Godar_Prison_Pissoff ()
 {
 	AI_Output (other,self ,"DIA_Godar_Prison_Pissoff_15_00"); //You shouldn't have let yourself get caught.
-	AI_Output (self ,other,"DIA_Godar_Prison_Pissoff_13_01"); //(angry) I bet you've never been in jail, have you?
+	AI_Output (self ,other,"DIA_Godar_Prison_Pissoff_13_01"); //I bet you've never been in jail, have you?
 	AI_Output (self ,other,"DIA_Godar_Prison_Pissoff_13_02"); //Then I should teach you a lesson about what all can happen to a body in jail.
 	
 	AI_StopProcessInfos (self);

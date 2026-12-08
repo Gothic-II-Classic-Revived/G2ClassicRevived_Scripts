@@ -137,7 +137,7 @@ FUNC INT DIA_Udar_ImGood_Condition()
 FUNC VOID DIA_Udar_ImGood_Info()
 {	
 	AI_Output	(other,self ,"DIA_Udar_ImGood_15_00");	//I am the greatest.
-	AI_Output	(self ,other,"DIA_Udar_ImGood_09_01");	//(laughing) You're all right!
+	AI_Output	(self ,other,"DIA_Udar_ImGood_09_01");	//You're all right!
 	AI_Output	(self ,other,"DIA_Udar_ImGood_09_02");	//Well, if you want to learn, then I'll help you.
 	
 	Udar_TeachPlayer = TRUE;

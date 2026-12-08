@@ -74,7 +74,7 @@ func void DIA_Kervo_HILFE_Info ()
 {
 	AI_Output			(other, self, "DIA_Kervo_HILFE_15_00"); //Have you tried getting through to the pass?
 	AI_Output			(self, other, "DIA_Kervo_HILFE_13_01"); //Do I look insane to you? 20 soldiers couldn't drag me out of here as long as those beasts are out there. I despise those things.
-	AI_Output			(self, other, "DIA_Kervo_HILFE_13_02"); //(completely unnerved) I only have to smell them and I break out in a cold sweat. And their constant gurgling makes the blood freeze in my veins.
+	AI_Output			(self, other, "DIA_Kervo_HILFE_13_02"); //I only have to smell them and I break out in a cold sweat. And their constant gurgling makes the blood freeze in my veins.
 	AI_Output			(self, other, "DIA_Kervo_HILFE_13_03"); //If you're that eager to have them skin you alive, go right ahead.
 
 	Info_ClearChoices	(DIA_Kervo_HILFE);

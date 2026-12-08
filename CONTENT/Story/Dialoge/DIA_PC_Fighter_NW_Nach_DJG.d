@@ -47,7 +47,7 @@ FUNC VOID DIA_GornNW_nach_DJG_AllDragonsDead_Info()
 	AI_Output (other,self ,"DIA_GornNW_nach_DJG_AllDragonsDead_15_00"); //Are you relaxed?
 	AI_Output (self ,other,"DIA_GornNW_nach_DJG_AllDragonsDead_12_01"); //Sure, why not? The dragons are dead, aren't they?
 	AI_Output (other,self ,"DIA_GornNW_nach_DJG_AllDragonsDead_15_02"); //The case is a little more complicated.
-	AI_Output (self ,other,"DIA_GornNW_nach_DJG_AllDragonsDead_12_03"); //(laughs) Well. Like always. Let me know when you need my axe.
+	AI_Output (self ,other,"DIA_GornNW_nach_DJG_AllDragonsDead_12_03"); //Well. Like always. Let me know when you need my axe.
 };
 
 ///////////////////////////////////////////////////////////////////////
@@ -75,7 +75,7 @@ func void DIA_GornNW_nach_DJG_KnowWhereEnemy_Info ()
 	AI_Output			(other, self, "DIA_GornNW_nach_DJG_KnowWhereEnemy_15_00"); //I could use you and your axe.
 	AI_Output			(self, other, "DIA_GornNW_nach_DJG_KnowWhereEnemy_12_01"); //Well. I'm not surprised. What can I do for you?
 	AI_Output			(other, self, "DIA_GornNW_nach_DJG_KnowWhereEnemy_15_02"); //Would you sail to an island with me and kick some enemy butt?
-	AI_Output			(self, other, "DIA_GornNW_nach_DJG_KnowWhereEnemy_12_03"); //(laughs) Sure. Right away. Just tell me what to do.
+	AI_Output			(self, other, "DIA_GornNW_nach_DJG_KnowWhereEnemy_12_03"); //Sure. Right away. Just tell me what to do.
 	
 	Log_CreateTopic (TOPIC_Crew, LOG_MISSION);   
 	Log_SetTopicStatus(TOPIC_Crew, LOG_RUNNING); 

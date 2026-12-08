@@ -98,7 +98,7 @@ FUNC INT DIA_Rangar_Hallo_Condition()
 FUNC VOID DIA_Rangar_Hallo_Info()
 {
 	AI_Output (other, self, "DIA_Rangar_Hallo_15_00");//Hey, what's up?
-	AI_Output (self, other, "DIA_Rangar_Hallo_07_01");//As long as the paladins don't have any new assignments for me, I can have myself a couple of beers here. What more could you ask? (grins)
+	AI_Output (self, other, "DIA_Rangar_Hallo_07_01");//As long as the paladins don't have any new assignments for me, I can have myself a couple of beers here. What more could you ask?
 	AI_Output (other, self, "DIA_Rangar_Hallo_15_02");//You're working for the paladins?
 	AI_Output (self, other, "DIA_Rangar_Hallo_07_03");//Yeah, I report to them on the situation in the city. At the moment, everything is quiet.
 };
@@ -229,9 +229,9 @@ func int DIA_Addon_Rangar_Erwischt_Condition ()
 func void DIA_Addon_Rangar_Erwischt_Info ()
 {
 	AI_Output	(other, self, "DIA_Addon_Rangar_Erwischt_15_00"); //What are you doing there?
-	AI_Output	(self, other, "DIA_Addon_Rangar_Erwischt_07_01"); //(feeling caught) Uuhm. I... Er... It's none of your business. Get lost.
+	AI_Output	(self, other, "DIA_Addon_Rangar_Erwischt_07_01"); //Uuhm. I... Er... It's none of your business. Get lost.
 	AI_Output	(other, self, "DIA_Addon_Rangar_Erwischt_15_02"); //Martin will be so happy when I tell him who's rummaging through his belongings while he's gone.
-	AI_Output	(self, other, "DIA_Addon_Rangar_Erwischt_07_03"); //(scornfully) You do whatever you want. I'll be on my way then, little man.
+	AI_Output	(self, other, "DIA_Addon_Rangar_Erwischt_07_03"); //You do whatever you want. I'll be on my way then, little man.
 	B_GivePlayerXP (XP_Addon_Martin_GotRangar);
 	AI_StopProcessInfos (self);
 	Npc_ExchangeRoutine	(self,"Start");
@@ -264,5 +264,5 @@ func int DIA_Addon_Rangar_nachhaken_Condition ()
 func void DIA_Addon_Rangar_nachhaken_Info ()
 {
 	AI_Output	(other, self, "DIA_Addon_Rangar_nachhaken_15_00"); //Do you really think you're going to get away with this?
-	AI_Output	(self, other, "DIA_Addon_Rangar_nachhaken_07_01"); //(indifferently) Don't make such a fuss about a little bit of grub.
+	AI_Output	(self, other, "DIA_Addon_Rangar_nachhaken_07_01"); //Don't make such a fuss about a little bit of grub.
 };

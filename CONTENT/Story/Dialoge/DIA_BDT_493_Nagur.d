@@ -114,7 +114,7 @@ FUNC VOID DIA_Nagur_Hallo_Info()
 			AI_Output (self ,other,"DIA_Nagur_Add_08_02"); //And don't think I don't recognize you just because you're wearing different togs!
 		};
 		
-		AI_Output (self ,other,"DIA_Nagur_Add_08_03"); //(conspiratorially) You're about to stick your nose into things that are none of your business!
+		AI_Output (self ,other,"DIA_Nagur_Add_08_03"); //You're about to stick your nose into things that are none of your business!
 		AI_Output (self ,other,"DIA_Nagur_Add_08_04"); //Get lost!
 		
 		MIS_Nagur_Bote = LOG_SUCCESS; //HACK: Attila kommt bei 3* Success oder 1* suckt --> nur noch die anderen beiden Missionen sind Trigger
@@ -144,7 +144,7 @@ FUNC VOID DIA_Nagur_Job_Info()
 	if (other.guild == GIL_NOV)
 	|| (other.guild == GIL_KDF)
 	{
-		AI_Output (self ,other,"DIA_Nagur_Add_08_00"); //There ARE no jobs for monastery folk down here at the harbor! (laughs)
+		AI_Output (self ,other,"DIA_Nagur_Add_08_00"); //There ARE no jobs for monastery folk down here at the harbor!
 		B_Nagur_Abfertigen();
 	}
 	else if (other.guild == GIL_MIL)
@@ -155,7 +155,7 @@ FUNC VOID DIA_Nagur_Job_Info()
 	}
 	else
 	{
-		AI_Output (self, other, "DIA_Nagur_Job_08_01");//(appraising) Well, well, so you're looking for a special job. Okay, but we play by my rules, understood?
+		AI_Output (self, other, "DIA_Nagur_Job_08_01");//Well, well, so you're looking for a special job. Okay, but we play by my rules, understood?
 		AI_Output (other, self, "DIA_Nagur_Job_15_02");//What does that mean?
 		AI_Output (self, other, "DIA_Nagur_Job_08_03");//That means you do what I say and you get a third of the profits.
 		AI_Output (self, other, "DIA_Nagur_Job_08_04");//If you don't like it, then there's no job.
@@ -238,7 +238,7 @@ FUNC VOID DIA_Nagur_Auftrag_Baltram()
 FUNC VOID DIA_Nagur_Auftrag_Wann()
 {
 	AI_Output (other, self, "DIA_Nagur_Auftrag_Wann_15_00");//When should I talk to Baltram?
-	AI_Output (self, other, "DIA_Nagur_Auftrag_Wann_08_01");//You can go right away. He should know by now that his messenger won't show up any more. (dirty laugh)
+	AI_Output (self, other, "DIA_Nagur_Auftrag_Wann_08_01");//You can go right away. He should know by now that his messenger won't show up any more.
 };
 FUNC VOID DIA_Nagur_Auftrag_Okay()
 {

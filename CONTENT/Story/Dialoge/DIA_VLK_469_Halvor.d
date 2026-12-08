@@ -165,8 +165,8 @@ func void DIA_Halvor_MESSAGE_Info ()
 	AI_Output (other, self, "DIA_Halvor_MESSAGE_15_00"); //I think this piece of paper belongs to you...
 	AI_Output (self, other, "DIA_Halvor_MESSAGE_06_01"); //What...? Let me see.
 	B_UseFakeScroll 	();
-	AI_Output (self, other, "DIA_Halvor_MESSAGE_06_02"); //(sweating) Er... OK, let's stay calm about this - er... listen. I have resold the goods I got from the bandits.
-	AI_Output (self, other, "DIA_Halvor_MESSAGE_06_03"); //(hastily) But there's no reason to take this straight to the militia, right? I'm sure we can come to an understanding, can't we?
+	AI_Output (self, other, "DIA_Halvor_MESSAGE_06_02"); //Er... OK, let's stay calm about this - er... listen. I have resold the goods I got from the bandits.
+	AI_Output (self, other, "DIA_Halvor_MESSAGE_06_03"); //But there's no reason to take this straight to the militia, right? I'm sure we can come to an understanding, can't we?
 	
 	Info_ClearChoices (DIA_Halvor_MESSAGE);
 	Info_AddChoice    (DIA_Halvor_MESSAGE,"Make me an offer, then.",DIA_Halvor_MESSAGE_OFFER);
@@ -247,7 +247,7 @@ FUNC VOID DIA_Halvor_Zeichen_Info()
 {
 	AI_PlayAni (other, "T_YES");
 	AI_Output (self, other, "DIA_Halvor_Zeichen_06_00");//I see. You haven't come just to buy fish.
-	AI_Output (self, other, "DIA_Halvor_Zeichen_06_01");//(quietly) I'll make you an offer. If you have any silver plates or chalices - I'll take them for a good price.
+	AI_Output (self, other, "DIA_Halvor_Zeichen_06_01");//I'll make you an offer. If you have any silver plates or chalices - I'll take them for a good price.
 	
 	CreateInvItems (self, ItKe_Lockpick, 20);
 	

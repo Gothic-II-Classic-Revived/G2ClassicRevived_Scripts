@@ -321,7 +321,7 @@ FUNC INT DIA_Thorben_Schuldenbuch_Condition()
 FUNC VOID DIA_Thorben_Schuldenbuch_Info()
 {	
 	AI_Output (other, self,"DIA_Thorben_Schuldenbuch_15_00"); //I've got Lehmar's ledger right here...
-	AI_Output (self, other,"DIA_Thorben_Schuldenbuch_06_01"); //(suspiciously) Where did you get that?
+	AI_Output (self, other,"DIA_Thorben_Schuldenbuch_06_01"); //Where did you get that?
 	AI_Output (other, self,"DIA_Thorben_Schuldenbuch_15_02"); //That shouldn't interest you so much as the fact that your name is in it.
 	AI_Output (self, other,"DIA_Thorben_Schuldenbuch_06_03"); //Give it to me!
 	B_GiveInvItems (other, self, ItWr_Schuldenbuch, 1);

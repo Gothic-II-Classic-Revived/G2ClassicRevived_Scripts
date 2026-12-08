@@ -74,7 +74,7 @@ FUNC VOID DIA_Hokurn_Hello_No ()
 FUNC VOID DIA_Hokurn_Hello_ASK1 ()
 {
 	AI_Output (other,self ,"DIA_Hokurn_Hello_ASK1_15_00"); //One more thing...
-	AI_Output (self ,other,"DIA_Hokurn_Hello_ASK1_01_01"); //(bellows) Didn't you understand me? PISS OFF!!!
+	AI_Output (self ,other,"DIA_Hokurn_Hello_ASK1_01_01"); //Didn't you understand me? PISS OFF!!!
 	
 	Info_ClearChoices (DIA_Hokurn_Hello);
 	Info_AddChoice (DIA_Hokurn_Hello,DIALOG_ENDE,DIA_Hokurn_Hello_END);
@@ -84,7 +84,7 @@ FUNC VOID DIA_Hokurn_Hello_ASK1 ()
 FUNC VOID DIA_Hokurn_Hello_ASK2 ()
 {
 	AI_Output (other,self ,"DIA_Hokurn_Hello_ASK2_15_00"); //It's important.
-	AI_Output (self ,other,"DIA_Hokurn_Hello_ASK2_01_01"); //(bellows) You asked for it.
+	AI_Output (self ,other,"DIA_Hokurn_Hello_ASK2_01_01"); //You asked for it.
 	
 	AI_StopProcessInfos (self);
 	B_Attack (self,other,AR_NONE, 1);
@@ -97,7 +97,7 @@ FUNC VOID DIA_Hokurn_Hello_END ()
 
 FUNC VOID B_Hokurn_Sauf ()
 {
-	AI_Output (self ,other,"B_Hokurn_Sauf_01_00"); //(burps) Ha, that hit the spot.
+	AI_Output (self ,other,"B_Hokurn_Sauf_01_00"); //Ha, that hit the spot.
 	AI_Output (self ,other,"B_Hokurn_Sauf_01_01"); //So, now I can think clearly again. What can I do for you?
 };
 
@@ -155,7 +155,7 @@ FUNC INT DIA_Hokurn_Drink_Condition()
 FUNC VOID DIA_Hokurn_Drink_Info()
 {
 	AI_Output (other,self ,"DIA_Hokurn_Drink_15_00"); //I brought you something to drink.
-	AI_Output (self ,other,"DIA_Hokurn_Drink_01_01"); //(greedy) Gimme!!
+	AI_Output (self ,other,"DIA_Hokurn_Drink_01_01"); //Gimme!!
 	
 	IF	(Npc_HasItems (other,ItFo_Booze) 	>=1)	
 	{
@@ -202,7 +202,7 @@ FUNC INT DIA_Hokurn_Question_Condition()
 FUNC VOID DIA_Hokurn_Question_Info()
 {
 	AI_Output (other,self ,"DIA_Hokurn_Question_15_00"); //I need some information.
-	AI_Output (self ,other,"DIA_Hokurn_Question_01_01"); //(annoyed) I thought you understood me. I only talk to friends.
+	AI_Output (self ,other,"DIA_Hokurn_Question_01_01"); //I thought you understood me. I only talk to friends.
 	AI_Output (self ,other,"DIA_Hokurn_Question_01_02"); //And friends offer you something to drink. Got it? Now scram!
 };
 

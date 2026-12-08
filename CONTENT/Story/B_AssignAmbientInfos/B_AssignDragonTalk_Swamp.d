@@ -86,7 +86,7 @@ FUNC VOID DIA_Dragon_Swamp_Hello_Info()
 	AI_Output			(other, self, "DIA_Dragon_Swamp_Hello_15_04"); //Tell me what I want to know, or I shall make you drown in your own blood.
 	AI_Output			(self, other, "DIA_Dragon_Swamp_Hello_20_05"); //Ha ha ha. You dare to threaten me, little worm? Name just one reason why I should not tear you into a thousand pieces right now.
 	AI_Output			(other, self, "DIA_Dragon_Swamp_Hello_15_06"); //I'm an envoy of Innos, and I carry the sacred Eye on me. You have no choice. You must surrender to my will, or be destroyed.
-	AI_Output			(self, other, "DIA_Dragon_Swamp_Hello_20_07"); //(bellows) Arrh. Say what you want of me.
+	AI_Output			(self, other, "DIA_Dragon_Swamp_Hello_20_07"); //Arrh. Say what you want of me.
 };
 
 

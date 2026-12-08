@@ -156,7 +156,7 @@ func void DIA_Gorn_DI_UndeadDragonDead_Info ()
 			{
 				AI_Output			(self ,other, "DIA_Gorn_DI_UndeadDragonDead_12_02"); //Now what happens?
 				AI_Output			(other ,self, "DIA_Gorn_DI_UndeadDragonDead_15_03"); //Nothing more. I want to go home.
-				AI_Output			(self ,other, "DIA_Gorn_DI_UndeadDragonDead_12_04"); //(laughs) Home? Where's that? As far as I know, there's no such thing for you.
+				AI_Output			(self ,other, "DIA_Gorn_DI_UndeadDragonDead_12_04"); //Home? Where's that? As far as I know, there's no such thing for you.
 				AI_Output			(self ,other, "DIA_Gorn_DI_UndeadDragonDead_12_05"); //Let me make a suggestion. We storm the next tavern and drink ourselves senseless.
 				AI_Output			(other ,self, "DIA_Gorn_DI_UndeadDragonDead_15_06"); //Mmh. Maybe.
 				AI_Output			(self ,other, "DIA_Gorn_DI_UndeadDragonDead_12_07"); //Hey, come off it, man. It's over.

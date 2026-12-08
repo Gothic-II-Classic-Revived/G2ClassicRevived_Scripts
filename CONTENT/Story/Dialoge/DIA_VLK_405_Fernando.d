@@ -230,7 +230,7 @@ func int DIA_Addon_Fernando_BanditTrader_Condition ()
 func void DIA_Addon_Fernando_BanditTrader_Info ()
 {
 	AI_Output	(other, self, "DIA_Addon_Fernando_BanditTrader_15_00"); //You've been selling weapons to the bandits.
-	AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_01"); //(baffled) But - what makes you think THAT?
+	AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_01"); //But - what makes you think THAT?
 
 	B_LogEntry (TOPIC_Addon_BanditTrader,"Fernando the overseas trader admitted himself that he supplied weapons to the bandits."); 
 
@@ -262,15 +262,15 @@ func void DIA_Addon_Fernando_BanditTrader_Info ()
 	{
 		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_07"); //So YOU did this. YOU'RE the one who gave me away. I'm going to make you pay for this.
 		AI_Output	(other, self, "DIA_Addon_Fernando_BanditTrader_15_08"); //You'd first have to get out of here, and I hardly think they're going to let you go any time soon.
-		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_09"); //(angrily, to himself) My time will come.
+		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_09"); //My time will come.
 		B_NpcClearObsessionByDMT (self);
 	}
 	else
 	{
-		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_10"); //(pleading) I didn't mean to do that, believe me.
-		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_11"); //(pleading) First, all they wanted from me was food supplies. Business was really slow, so I got involved with them.
-		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_12"); //(pleading) Then they became more aggressive and threatened to kill me if I didn't sell them the swords they wanted.
-		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_13"); //(pleading) You can't blame me for this. I am a victim of circumstances.
+		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_10"); //I didn't mean to do that, believe me.
+		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_11"); //First, all they wanted from me was food supplies. Business was really slow, so I got involved with them.
+		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_12"); //Then they became more aggressive and threatened to kill me if I didn't sell them the swords they wanted.
+		AI_Output	(self, other, "DIA_Addon_Fernando_BanditTrader_14_13"); //You can't blame me for this. I am a victim of circumstances.
 		
 		if (Fernando_ImKnast == FALSE)//Joly:zur Sicherheit
 		{

@@ -42,10 +42,10 @@ func int DIA_AngarDJG_HALLO_Condition ()
 func void DIA_AngarDJG_HALLO_Info ()
 {
 	AI_Output			(other, self, "DIA_AngarDJG_HALLO_15_00"); //Don't I know you? You are Cor Angar. You used to be a templar in the swamp camp.
-	AI_Output			(self, other, "DIA_AngarDJG_HALLO_04_01"); //(resigned) Call me Angar. I have set aside my title. The Brotherhood of the Sleeper has disbanded.
+	AI_Output			(self, other, "DIA_AngarDJG_HALLO_04_01"); //Call me Angar. I have set aside my title. The Brotherhood of the Sleeper has disbanded.
 	AI_Output			(self, other, "DIA_AngarDJG_HALLO_04_02"); //Curious, but you seem somehow familiar to me. Yet, I cannot quite recall you.
 	AI_Output			(other, self, "DIA_AngarDJG_HALLO_15_03"); //What's the matter with you?
-	AI_Output			(self, other, "DIA_AngarDJG_HALLO_04_04"); //(dismissively) Oh. I haven't been able to sleep properly for some time. These constant nightmares.
+	AI_Output			(self, other, "DIA_AngarDJG_HALLO_04_04"); //Oh. I haven't been able to sleep properly for some time. These constant nightmares.
 	B_LogEntry (TOPIC_Dragonhunter,"I found Angar in the Valley of Mines.");
 };
 
@@ -458,8 +458,8 @@ func int DIA_AngarDJG_UndeadMageDead_Condition ()
 
 func void DIA_AngarDJG_UndeadMageDead_Info ()
 {
-	AI_Output			(self, other, "DIA_AngarDJG_UNDEADMAGECOMES_04_00"); //(whispers) There it is! Do you hear that?
-	AI_Output			(self, other, "DIA_AngarDJG_UndeadMageDead_04_00"); //(bellows) Only death and destruction. I must get out of here.
+	AI_Output			(self, other, "DIA_AngarDJG_UNDEADMAGECOMES_04_00"); //There it is! Do you hear that?
+	AI_Output			(self, other, "DIA_AngarDJG_UndeadMageDead_04_00"); //Only death and destruction. I must get out of here.
 	AI_StopProcessInfos (self);
 	self.aivar[AIV_PARTYMEMBER] = FALSE;
 	Npc_ExchangeRoutine	(self,"RunToEntrance");

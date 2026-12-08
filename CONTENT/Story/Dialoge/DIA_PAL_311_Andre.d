@@ -477,7 +477,7 @@ func void DIA_Andre_Message_EyeInnos()
 func void DIA_Andre_Message_Dragons()
 {
 	AI_Output (other, self, "DIA_Andre_Message_Dragons_15_00"); //The hosts of orcs are led by DRA-
-	AI_Output (self, other, "DIA_Andre_Message_Dragons_08_01"); //(interrupting) I KNOW that the armies of the orcs are growing ever stronger.
+	AI_Output (self, other, "DIA_Andre_Message_Dragons_08_01"); //I KNOW that the armies of the orcs are growing ever stronger.
 	AI_Output (self, other, "DIA_Andre_Message_Dragons_08_02"); //You don't mean to tell me that THAT is what you wish to report to Lord Hagen.
 	AI_Output (self, other, "DIA_Andre_Message_Dragons_08_03"); //He would tear your head from your shoulders if you wasted his time with such stories.
 	AI_Output (self, other, "DIA_Andre_Message_Dragons_08_04"); //And I am sure that you are clever enough to know that for yourself.
@@ -652,7 +652,7 @@ func int DIA_Andre_Alternative_Condition ()
 func void DIA_Andre_Alternative_Info ()
 {
 	AI_Output (other, self, "DIA_Andre_Alternative_15_00"); //Isn't there a faster way to join you?
-	AI_Output (self, other, "DIA_Andre_Alternative_08_01"); //Mmh (stops short) - you're really serious about this, aren't you?
+	AI_Output (self, other, "DIA_Andre_Alternative_08_01"); //Mmh - you're really serious about this, aren't you?
 	AI_Output (self, other, "DIA_Andre_Alternative_08_02"); //Good, listen. I have a problem. If you solve it for me, I shall see to it that you are accepted into the militia.
 	AI_Output (self, other, "DIA_Andre_Alternative_08_03"); //But the most important thing is: you must not breathe a word of it to anyone!
 	

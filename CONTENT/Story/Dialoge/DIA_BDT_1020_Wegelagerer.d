@@ -64,7 +64,7 @@ func void DIA_BDT_1020_Wegelagerer_FirstWarn_Info()
 FUNC VOID DIA_BDT_1020_Wegelagerer_AGON ()
 {
 	AI_Output (other,self ,"DIA_BDT_1020_Wegelagerer_AGON_15_00"); //Say, have you seen a novice?
-	AI_Output (self ,other,"DIA_BDT_1020_Wegelagerer_AGON_06_01"); //(puzzled) er - what? Hmm... (thinking) That might well be.
+	AI_Output (self ,other,"DIA_BDT_1020_Wegelagerer_AGON_06_01"); //er - what? Hmm... That might well be.
 	AI_Output (self ,other,"DIA_BDT_1020_Wegelagerer_AGON_06_02"); //Give me 20 gold pieces, and I'll tell you!
 
 	Wegelagerer_Surprise = TRUE;
@@ -79,7 +79,7 @@ FUNC VOID DIA_BDT_1020_Wegelagerer_AGON ()
 FUNC VOID DIA_BDT_1020_Wegelagerer_FirstWarn_HowMuch ()
 {
 	AI_Output (other,self ,"DIA_BDT_1020_Wegelagerer_FirstWarn_HowMuch_15_00"); //How much do you want?
-	AI_Output (self ,other,"DIA_BDT_1020_Wegelagerer_FirstWarn_HowMuch_06_01"); //(grins) 20 gold pieces and we could be friends.
+	AI_Output (self ,other,"DIA_BDT_1020_Wegelagerer_FirstWarn_HowMuch_06_01"); //20 gold pieces and we could be friends.
 	
 	Info_ClearChoices (DIA_BDT_1020_Wegelagerer_FirstWarn);
 	
@@ -125,7 +125,7 @@ FUNC VOID DIA_BDT_1020_Wegelagerer_FirstWarn_GiveMoney ()
 	
 	if (Wegelagerer_Surprise == FALSE)
 	{
-		AI_Output (self,other ,"DIA_BDT_1020_Wegelagerer_FirstWarn_GiveMoney_06_01"); //(sneering) I should say 20 gold pieces wasn't too much to pay for your life. You can pass.
+		AI_Output (self,other ,"DIA_BDT_1020_Wegelagerer_FirstWarn_GiveMoney_06_01"); //I should say 20 gold pieces wasn't too much to pay for your life. You can pass.
 	};
 	if (Wegelagerer_Surprise == TRUE)
 	{

@@ -82,7 +82,7 @@ FUNC VOID DIA_Alrik_Hallo_Info()
 	
 	if (Npc_GetDistToWP (self,"NW_CITY_PATH_HABOUR_16_01") <= 500) //In Ecke
 	{
-		AI_Output (self ,other,"DIA_Alrik_Hallo_09_01"); //(laughs) This is my home!
+		AI_Output (self ,other,"DIA_Alrik_Hallo_09_01"); //This is my home!
 	}
 	else //In Kneipe oder auf dem Weg
 	{
@@ -160,7 +160,7 @@ FUNC VOID DIA_Alrik_Regeln_Info()
 	AI_Output (self ,other,"DIA_Alrik_Regeln_09_01"); //Quite simple: All regular weapons are allowed. No bows or crossbows and NO magic!
 	AI_Output (self ,other,"DIA_Alrik_Regeln_09_02"); //We fight until one of us drops. And as soon as one of us is flat on his back, it's over, got it?
 	AI_Output (self ,other,"DIA_Alrik_Regeln_09_03"); //Whoever leaves the corner is out! So if you quit, I win!
-	AI_Output (self ,other,"DIA_Alrik_Regeln_09_04"); //The stake is 50 gold coins. If you win, you get 100 back. If not - well - then your money is down the drain. (grins)
+	AI_Output (self ,other,"DIA_Alrik_Regeln_09_04"); //The stake is 50 gold coins. If you win, you get 100 back. If not - well - then your money is down the drain.
 	AI_Output (self ,other,"DIA_Alrik_Regeln_09_05"); //Got it?
 	AI_Output (other,self ,"DIA_Alrik_Regeln_15_06"); //Yep!
 };
@@ -313,7 +313,7 @@ func void DIA_Alrik_WannaFight_Gold()
 {
 	AI_Output (other, self,"DIA_Alrik_WannaFight_Gold_15_00"); //Here you are...
 	B_GiveInvItems (other, self, itmi_gold, 50);
-	AI_Output (self ,other,"DIA_Alrik_WannaFight_Gold_09_01"); //(loudly) We have a new challenger!
+	AI_Output (self ,other,"DIA_Alrik_WannaFight_Gold_09_01"); //We have a new challenger!
 	AI_Output (self ,other,"DIA_Alrik_WannaFight_Gold_09_02"); //The bets are placed...
 	
 	Npc_RemoveInvItems (self, itmi_gold, Npc_HasItems(self, itmi_gold) );
@@ -432,7 +432,7 @@ FUNC VOID DIA_Alrik_AfterFight_Info()
 		}
 		else if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_WON)
 		{
-			AI_Output (self, other,"DIA_Alrik_AfterFight_09_06"); //It was a good fight. Your stake is gone - don't make too much of it, it was for a good cause! (grins)
+			AI_Output (self, other,"DIA_Alrik_AfterFight_09_06"); //It was a good fight. Your stake is gone - don't make too much of it, it was for a good cause!
 		}
 		else //FIGHT_CANCEL
 		{
@@ -511,8 +511,8 @@ FUNC INT DIA_Alrik_DuWohnst_Condition()
  
 FUNC VOID DIA_Alrik_DuWohnst_Info()
 {
-	AI_Output (other,self ,"DIA_Alrik_DuWohnst_15_00"); //(surprised) You 'live' behind the warehouse?
-	AI_Output (self ,other,"DIA_Alrik_DuWohnst_09_01"); //It's only temporary. (grins) When you have as much gold as I do, you can afford a bit of luxury!
+	AI_Output (other,self ,"DIA_Alrik_DuWohnst_15_00"); //You 'live' behind the warehouse?
+	AI_Output (self ,other,"DIA_Alrik_DuWohnst_09_01"); //It's only temporary. When you have as much gold as I do, you can afford a bit of luxury!
 	AI_Output (self ,other,"DIA_Alrik_DuWohnst_09_02"); //I was a drill instructor in the army, but I left that bunch to seek my fortune in adventure.
 	AI_Output (self ,other,"DIA_Alrik_DuWohnst_09_03"); //Now I've wound up in this shithole. My last 100 gold pieces went to the guards at the city gate.
 	AI_Output (self ,other,"DIA_Alrik_DuWohnst_09_04"); //So, I'm seeing to it that I come into money again. I even had to sell my sword.
@@ -550,7 +550,7 @@ FUNC VOID DIA_Alrik_WerSchwert_Info()
 	AI_Output (self ,other,"DIA_Alrik_WerSchwert_09_01"); //I swapped it to a trader in the marketplace for some stuff.
 	AI_Output (self ,other,"DIA_Alrik_WerSchwert_09_02"); //The guy's called Jora. The torches and the bit of meat that he gave me are long used up.
 	AI_Output (other,self ,"DIA_Alrik_WerSchwert_15_03"); //He isn't likely to give me the sword for nothing...
-	AI_Output (self ,other,"DIA_Alrik_WerSchwert_09_04"); //It's an old sword. He won't want much for it. Just think of the money as an extra stake for the fight. (grins)
+	AI_Output (self ,other,"DIA_Alrik_WerSchwert_09_04"); //It's an old sword. He won't want much for it. Just think of the money as an extra stake for the fight.
 		
 	MIS_Alrik_Sword = LOG_RUNNING;
 };
@@ -670,7 +670,7 @@ FUNC VOID DIA_Alrik_Ausbilden_Info()
 	if (Alrik_Kaempfe == 0)
 	&& (hero.guild == GIL_NONE)
 	{
-		AI_Output (self ,other,"DIA_Alrik_Ausbilden_09_01"); //If you really want to learn how to fight, then go up against me. (smirks) The lesson is no extra charge.
+		AI_Output (self ,other,"DIA_Alrik_Ausbilden_09_01"); //If you really want to learn how to fight, then go up against me. The lesson is no extra charge.
 		Alrik_VorausErzaehlt = TRUE; 
 	}
 	else //>0

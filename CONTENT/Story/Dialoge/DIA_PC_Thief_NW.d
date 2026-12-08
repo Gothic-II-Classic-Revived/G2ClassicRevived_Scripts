@@ -92,7 +92,7 @@ FUNC VOID DIA_DiegoNW_NeedHelp_Info()
 	if (Diego_IsDead == TRUE)
 	{
 		AI_Output (self ,other,"DIA_Addon_DiegoNW_NeedHelp_11_01"); //Hey, you look completely flabbergasted!
-		AI_Output (self ,other,"DIA_Addon_DiegoNW_NeedHelp_11_02"); //(laughs) You thought I had bought it, didn't you?
+		AI_Output (self ,other,"DIA_Addon_DiegoNW_NeedHelp_11_02"); //You thought I had bought it, didn't you?
 		AI_Output (self ,other,"DIA_Addon_DiegoNW_NeedHelp_11_03"); //I was unconscious for quite some time. But, as you can see, I'm still alive.
 		AI_Output (self ,other,"DIA_Addon_DiegoNW_NeedHelp_11_04"); //The most important thing is that we're both here now.
 		AI_Output (self ,other,"DIA_Addon_DiegoNW_NeedHelp_11_05"); //You've got to help me.
@@ -235,7 +235,7 @@ FUNC VOID DIA_DiegoNW_NeedHelp_Problem_WillHelpYou_WhereGold()
 FUNC VOID DIA_DiegoNW_NeedHelp_Problem_WillHelpYou_WhereGold_End_TryIt ()
 {
 	AI_Output (other,self ,"DIA_DiegoNW_NeedHelp_Problem_TryIt_15_00"); //I will try to find your gold.
-	AI_Output (self ,other,"DIA_DiegoNW_NeedHelp_Problem_TryIt_11_01"); //(grins) Just do it. That's enough for me.
+	AI_Output (self ,other,"DIA_DiegoNW_NeedHelp_Problem_TryIt_11_01"); //Just do it. That's enough for me.
 
 	Info_ClearChoices (DIA_DiegoNW_NeedHelp);
 };
@@ -390,7 +390,7 @@ FUNC VOID DIA_DiegoNW_DeliveredLetter_Info()
 	AI_Output (other,self ,"DIA_DiegoNW_DeliveredLetter_15_00"); //I delivered the letter.
 	AI_Output (self ,other,"DIA_DiegoNW_DeliveredLetter_11_01"); //Very good. How did Gerbrandt take it?
 	AI_Output (other,self ,"DIA_DiegoNW_DeliveredLetter_15_02"); //He was rather shocked and made himself scarce right away.
-	AI_Output (self ,other,"DIA_DiegoNW_DeliveredLetter_11_03"); //(satisfied) I should think so.
+	AI_Output (self ,other,"DIA_DiegoNW_DeliveredLetter_11_03"); //I should think so.
 	AI_Output (self ,other,"DIA_DiegoNW_DeliveredLetter_11_04"); //I'm afraid that, first of all, I need to attend to furnishing my new house. If I remember correctly, Gerbrandt's taste is horrible.
 	  
 	B_GivePlayerXP (XP_DiegoHasANewHome);

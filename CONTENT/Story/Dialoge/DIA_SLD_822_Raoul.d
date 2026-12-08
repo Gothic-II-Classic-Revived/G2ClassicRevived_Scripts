@@ -55,7 +55,7 @@ FUNC VOID DIA_Raoul_NoSentenza_Info()
 	&& (!C_NpcIsDown(Sentenza))
 	{
 		AI_Output (self ,other,"DIA_Raoul_NoSentenza_01_02"); //SENTENZA! Come here!
-		AI_Output (self ,other,"DIA_Raoul_NoSentenza_01_03"); //(feigned polite) One moment, he'll be right here!
+		AI_Output (self ,other,"DIA_Raoul_NoSentenza_01_03"); //One moment, he'll be right here!
 		AI_Output (self ,other,"DIA_Raoul_NoSentenza_01_04"); //Then you're in for a nasty surprise!
 		
 		B_Attack (Sentenza, other, AR_NONE, 0);
@@ -95,11 +95,11 @@ FUNC VOID DIA_Raoul_Hello_Info()
 {	
 	if (self.aivar[AIV_TalkedToPlayer] == FALSE)
 	{
-		AI_Output (self ,other,"DIA_Raoul_Hello_01_00"); //(bored) What do you want?
+		AI_Output (self ,other,"DIA_Raoul_Hello_01_00"); //What do you want?
 	}
 	else
 	{
-		AI_Output (self ,other,"DIA_Raoul_Hello_01_01"); //(annoyed) What do you want this time?
+		AI_Output (self ,other,"DIA_Raoul_Hello_01_01"); //What do you want this time?
 	};
 };
 
@@ -372,7 +372,7 @@ func int DIA_Raoul_TROLL_Condition ()
 
 func void DIA_Raoul_TROLL_Info ()
 {
-	AI_Output			(self, other, "DIA_Raoul_TROLL_01_00"); //(cynical) Will you look at that!
+	AI_Output			(self, other, "DIA_Raoul_TROLL_01_00"); //Will you look at that!
 	AI_Output			(other, self, "DIA_Raoul_TROLL_15_01"); //What do you want?
 
 		if ((hero.guild == GIL_MIL) || (hero.guild == GIL_PAL))
@@ -412,7 +412,7 @@ func void DIA_Raoul_TROLL_rechnung ()
 	AI_Output			(self, other, "DIA_Raoul_TROLL_rechnung_01_02"); //I detest somebody who dresses up all important and brags about his heroic deeds.
 	AI_Output			(self, other, "DIA_Raoul_TROLL_rechnung_01_03"); //Just yesterday, I slugged one of the boys here in the mouth, because he claimed he could bring down a black troll with one hand tied behind his back.
 	AI_Output			(other, self, "DIA_Raoul_TROLL_rechnung_15_04"); //So what?
-	AI_Output			(self, other, "DIA_Raoul_TROLL_rechnung_01_05"); //(tartly) What's that supposed to mean, 'so what'?
+	AI_Output			(self, other, "DIA_Raoul_TROLL_rechnung_01_05"); //What's that supposed to mean, 'so what'?
 	AI_Output			(self, other, "DIA_Raoul_TROLL_rechnung_01_06"); //Have you ever even seen a black troll, big mouth? Do you have any idea how big those monsters are, man?
 	AI_Output			(self, other, "DIA_Raoul_TROLL_rechnung_01_07"); //If you get just one step too close to them, they'll tear you to pieces.
 
@@ -715,9 +715,9 @@ func int DIA_Raoul_Ship_Condition ()
 func void DIA_Raoul_Ship_Info ()
 {
 	AI_Output			(other, self, "DIA_Raoul_Ship_15_00"); //Would you fancy an ocean cruise out of here?
-	AI_Output			(self, other, "DIA_Raoul_Ship_01_01"); //What are you planning? Are you going to capture the paladins' ship? (laughs)
+	AI_Output			(self, other, "DIA_Raoul_Ship_01_01"); //What are you planning? Are you going to capture the paladins' ship?
 	AI_Output			(other, self, "DIA_Raoul_Ship_15_02"); //And what if I am?
-	AI_Output			(self, other, "DIA_Raoul_Ship_01_03"); //(serious) You are completely crazy. No, thanks. Not for me.
+	AI_Output			(self, other, "DIA_Raoul_Ship_01_03"); //You are completely crazy. No, thanks. Not for me.
 	AI_Output			(self, other, "DIA_Raoul_Ship_01_04"); //I don't see any reason to leave Khorinis. Whether I earn my dough here or on the mainland - it's all the same to me.
 	AI_Output			(self, other, "DIA_Raoul_Ship_01_05"); //Find somebody else.
 

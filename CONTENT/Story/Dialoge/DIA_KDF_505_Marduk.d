@@ -249,13 +249,13 @@ FUNC VOID DIA_Marduk_Kap3_Hello_NotYourConcern ()
 	
 	if (hero.guild == GIL_PAL)
 	{
-		AI_Output (self ,other,"DIA_Marduk_Kap3_Hello_NotYourConcern_05_01"); //(scolding) A paladin should always be polite and modest. It is your task to protect those who cannot protect themselves.
-		AI_Output (self ,other,"DIA_Marduk_Kap3_Hello_NotYourConcern_05_02"); //(scolding) It is a privilege and you should be thankful that Innos offers you this opportunity. Think about that!
+		AI_Output (self ,other,"DIA_Marduk_Kap3_Hello_NotYourConcern_05_01"); //A paladin should always be polite and modest. It is your task to protect those who cannot protect themselves.
+		AI_Output (self ,other,"DIA_Marduk_Kap3_Hello_NotYourConcern_05_02"); //It is a privilege and you should be thankful that Innos offers you this opportunity. Think about that!
 	};
 	if (hero.guild == GIL_DJG)
 	{
-		AI_Output (self ,other,"DIA_Marduk_Kap3_Hello_NotYourConcern_05_03"); //(angry) There were times when it was not possible for rabble to enter our holy monastery. You are proof that those were better times.
-		AI_Output (self ,other,"DIA_Marduk_Kap3_Hello_NotYourConcern_05_04"); //(warning) I warn you, don't get up to anything here or you will be immediately punished. We shall exercise no false lenience.
+		AI_Output (self ,other,"DIA_Marduk_Kap3_Hello_NotYourConcern_05_03"); //There were times when it was not possible for rabble to enter our holy monastery. You are proof that those were better times.
+		AI_Output (self ,other,"DIA_Marduk_Kap3_Hello_NotYourConcern_05_04"); //I warn you, don't get up to anything here or you will be immediately punished. We shall exercise no false lenience.
 	};	
 	Info_ClearChoices (DIA_Marduk_Kap3_Hello);
 };
@@ -433,10 +433,10 @@ FUNC VOID DIA_Marduk_Kap3_PERM_Info()
 	
 	if (MIS_SCKnowsInnosEyeIsBroken == TRUE)
 	{
-		AI_Output (self ,other,"DIA_Marduk_Kap3_PERM_05_04"); //(concerned) The enemy has apparently already entered the city.
+		AI_Output (self ,other,"DIA_Marduk_Kap3_PERM_05_04"); //The enemy has apparently already entered the city.
 		AI_Output (other,self ,"DIA_Marduk_Kap3_PERM_15_05"); //What do you mean?
 		AI_Output (self ,other,"DIA_Marduk_Kap3_PERM_05_06"); //One of the paladins, Lothar, was murdered in the street.
-		AI_Output (self ,other,"DIA_Marduk_Kap3_PERM_05_07"); //(angry) In broad daylight! It has gone too far, but I fear that is only the beginning.
+		AI_Output (self ,other,"DIA_Marduk_Kap3_PERM_05_07"); //In broad daylight! It has gone too far, but I fear that is only the beginning.
 	
 		if (MIS_RescueBennet == LOG_SUCCESS)
 		{

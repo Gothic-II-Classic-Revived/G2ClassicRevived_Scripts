@@ -45,7 +45,7 @@ func int DIA_Pyrokar_WELCOME_Condition ()
 func void DIA_Pyrokar_WELCOME_Info ()
 {
 	AI_Output (self, other, "DIA_Pyrokar_WELCOME_11_00"); //So you're the new novice. Well, I assume you have already been given a task by Master Parlan.
-	AI_Output (self, other, "DIA_Pyrokar_WELCOME_11_01"); //(slightly reproachful) You know that everyone within the Community of the Fire must carry out his duty according to the will of Innos.
+	AI_Output (self, other, "DIA_Pyrokar_WELCOME_11_01"); //You know that everyone within the Community of the Fire must carry out his duty according to the will of Innos.
 };
 ///////////////////////////////////////////////////////////////////////
 //	Info Hagen
@@ -144,7 +144,7 @@ func int DIA_Pyrokar_GOAWAY_Condition ()
 };
 func void DIA_Pyrokar_GOAWAY_Info ()
 {
-	AI_Output (self, other, "DIA_Pyrokar_GOAWAY_11_00"); //(annoyed) Obedience is a virtue you are still going to learn. One way or another.
+	AI_Output (self, other, "DIA_Pyrokar_GOAWAY_11_00"); //Obedience is a virtue you are still going to learn. One way or another.
 	
 	AI_StopProcessInfos (self); 
 };
@@ -172,11 +172,11 @@ func int DIA_Pyrokar_FIRE_Condition ()
 func void DIA_Pyrokar_FIRE_Info ()
 {
 	AI_Output (other, self, "DIA_Pyrokar_FIRE_15_00"); //I want to undergo the Test of Fire.
-	AI_Output (self, other, "DIA_Pyrokar_FIRE_11_01"); //(surprised) So you know about... you want to pass the Test of Fire?
+	AI_Output (self, other, "DIA_Pyrokar_FIRE_11_01"); //So you know about... you want to pass the Test of Fire?
 	AI_Output (other, self, "DIA_Pyrokar_FIRE_15_02"); //Yes, I refer to the Law of the Fire, which says...
-	AI_Output (self, other, "DIA_Pyrokar_FIRE_11_03"); //(interrupts brusquely) We know the Law of the Fire. We have also seen many novices die during the test. You ought to reconsider this decision.
+	AI_Output (self, other, "DIA_Pyrokar_FIRE_11_03"); //We know the Law of the Fire. We have also seen many novices die during the test. You ought to reconsider this decision.
 	AI_Output (other, self, "DIA_Pyrokar_FIRE_15_04"); //Yes, I have. I want the test - and I am going to pass it.
-	AI_Output (self, other, "DIA_Pyrokar_FIRE_11_05"); //(warning) If you absolutely insist, then the High Council will put you to the test.
+	AI_Output (self, other, "DIA_Pyrokar_FIRE_11_05"); //If you absolutely insist, then the High Council will put you to the test.
 	AI_Output (other, self, "DIA_Pyrokar_FIRE_15_06"); //I insist on being given the Test of Fire.
 	AI_Output (self, other, "DIA_Pyrokar_FIRE_11_07"); //In that case - so be it. When you're ready, each magician from the High Council will give you a mission which you have to fulfill.
 	AI_Output (self, other, "DIA_Pyrokar_FIRE_11_08"); //May Innos have mercy on your soul.
@@ -208,10 +208,10 @@ func void DIA_Pyrokar_TEST_Info ()
 {
 	AI_Output (other, self, "DIA_Pyrokar_TEST_15_00"); //I am ready to face your test, Master.
 	AI_Output (self, other, "DIA_Pyrokar_TEST_11_01"); //And only Innos alone knows whether you are going to pass it. You shall be put to the same test which is given to the chosen novices.
-	AI_Output (self, other, "DIA_Pyrokar_TEST_11_02"); //The Test of Magic. (aloof) You probably know that only ONE of the novices can pass the test.
+	AI_Output (self, other, "DIA_Pyrokar_TEST_11_02"); //The Test of Magic. You probably know that only ONE of the novices can pass the test.
 	AI_Output (other, self, "DIA_Pyrokar_TEST_15_03"); //I see. Who are my competitors, then?
 	AI_Output (self, other, "DIA_Pyrokar_TEST_11_04"); //Innos in his wisdom has chosen three novices who are also going to be put through this test: Agon, Igaraz and Ulf. They have already started the search.
-	AI_Output (self, other, "DIA_Pyrokar_TEST_11_05"); //(curtly) But enough of that! Hear the words of the test: 'Follow the signs of Innos and bring us what the believer finds behind the path.'
+	AI_Output (self, other, "DIA_Pyrokar_TEST_11_05"); //But enough of that! Hear the words of the test: 'Follow the signs of Innos and bring us what the believer finds behind the path.'
 	AI_Output (self, other, "DIA_Pyrokar_TEST_11_06"); //You are going to need this key.
 	AI_Output (self, other, "DIA_Pyrokar_TEST_11_07"); //That is all we have to say to you.
 	
@@ -318,7 +318,7 @@ func void DIA_Pyrokar_SUCCESS_Info ()
 {
 	
 	AI_Output (other, self, "DIA_Pyrokar_SUCCESS_15_00"); //I found the runestone.
-	AI_Output (self, other, "DIA_Pyrokar_SUCCESS_11_01"); //(incredulously) You... did it?! You followed the signs and discovered the hidden portal...
+	AI_Output (self, other, "DIA_Pyrokar_SUCCESS_11_01"); //You... did it?! You followed the signs and discovered the hidden portal...
 	AI_Output (other, self, "DIA_Pyrokar_SUCCESS_15_02"); //... and I defeated all those monsters who had already marked me down as a snack.
 	AI_Output (self, other, "DIA_Pyrokar_SUCCESS_11_03"); //And the other novices, then? What about Agon? Did they not succeed before you?
 	AI_Output (other, self, "DIA_Pyrokar_SUCCESS_15_04"); //They have failed. I suppose they weren't destined to pass the test.
@@ -393,7 +393,7 @@ func void DIA_Pyrokar_MAGICAN_Info ()
 {
 	AI_Output (other, self, "DIA_Pyrokar_MAGICAN_15_00"); //Will I be accepted into the Magicians' Guild now?
 	AI_Output (self, other, "DIA_Pyrokar_MAGICAN_11_01"); //You did it. You have passed the Test of Fire. We were certain all along that you would succeed in doing this.
-	AI_Output (self, other, "DIA_Pyrokar_MAGICAN_11_02"); //(insistent) Just as certain as we are that you will continue to give your best to become a WORTHY servant of Innos.
+	AI_Output (self, other, "DIA_Pyrokar_MAGICAN_11_02"); //Just as certain as we are that you will continue to give your best to become a WORTHY servant of Innos.
 	AI_Output (self, other, "DIA_Pyrokar_MAGICAN_11_03"); //So, if you are ready to swear the Oath of Fire, you shall be accepted into our ranks as a magician.
 	
 };
@@ -424,7 +424,7 @@ func void DIA_Pyrokar_OATH_Info ()
 	
 
 
-	AI_Output (self, other, "DIA_Pyrokar_OATH_11_02"); //(solemnly) Do you swear, before Lord Innos the Almighty, his servants and the Holy Flame...
+	AI_Output (self, other, "DIA_Pyrokar_OATH_11_02"); //Do you swear, before Lord Innos the Almighty, his servants and the Holy Flame...
 	AI_Output (self, other, "DIA_Pyrokar_OATH_11_03"); //... that henceforth and forever, your very life shall be united with the fire...
 	AI_Output (self, other, "DIA_Pyrokar_OATH_11_04"); //... until your body and soul find rest in its sacred halls and the flame of your life dies away?
 	AI_Output (other, self, "DIA_Pyrokar_OATH_15_05"); //I swear.
@@ -539,7 +539,7 @@ FUNC VOID DIA_Pyrokar_Wunsch_Nothing ()
 {
 	AI_Teleport (Dyrian,"TAVERNE");
 	AI_Output (other,self ,"DIA_Pyrokar_Wunsch_Nothing_15_00"); //None.
-	AI_Output (self ,other,"DIA_Pyrokar_Wunsch_Nothing_11_01"); //(astonished) So be it. The new magician foregoes his act.
+	AI_Output (self ,other,"DIA_Pyrokar_Wunsch_Nothing_11_01"); //So be it. The new magician foregoes his act.
 	
 	B_GivePlayerXP (-XP_Ambient);
 	
@@ -1345,9 +1345,9 @@ func void DIA_Pyrokar_BUCHZURUECK_Info ()
 	AI_Output			(self, other, "DIA_Pyrokar_BUCHZURUECK_11_02"); //Show me.
 	B_GiveInvItems 		(other, self, ItWr_XardasBookForPyrokar_Mis,1);
 	Npc_RemoveInvItems 	(self, ItWr_XardasBookForPyrokar_Mis,1);
-	AI_Output			(self, other, "DIA_Pyrokar_BUCHZURUECK_11_03"); //(amazed) But this is incredible. Do you have even the slightest notion what it is that you just gave me?
+	AI_Output			(self, other, "DIA_Pyrokar_BUCHZURUECK_11_03"); //But this is incredible. Do you have even the slightest notion what it is that you just gave me?
 	AI_Output			(other, self, "DIA_Pyrokar_BUCHZURUECK_15_04"); //Ehm. No.
-	AI_Output			(self, other, "DIA_Pyrokar_BUCHZURUECK_11_05"); //(irritated) This is an ancient, long-lost tome from days gone by.
+	AI_Output			(self, other, "DIA_Pyrokar_BUCHZURUECK_11_05"); //This is an ancient, long-lost tome from days gone by.
 	AI_Output			(self, other, "DIA_Pyrokar_BUCHZURUECK_11_06"); //We all thought that it was lost for good, and now I learn that Xardas knew all along what had become of it.
 	AI_Output			(other, self, "DIA_Pyrokar_BUCHZURUECK_15_07"); //So will you be there for the ritual?
 	AI_Output			(self, other, "DIA_Pyrokar_BUCHZURUECK_11_08"); //Yes, I shall depart for the Circle of the Sun, but certainly not because I am convinced of Xardas' good intentions.
@@ -1890,7 +1890,7 @@ func void DIA_Pyrokar_WASISTIRDORATH_Info ()
 	AI_Output			(self, other, "DIA_Pyrokar_WASISTIRDORATH_11_04"); //Back then, the black hordes of the enemy were helpless against the superior numbers and the heroic courage of the knights and paladins.
 	AI_Output			(self, other, "DIA_Pyrokar_WASISTIRDORATH_11_05"); //It would have been easy to destroy the other two temples as well and rid the land of evil forever...
 	AI_Output			(self, other, "DIA_Pyrokar_WASISTIRDORATH_11_06"); //... but after the second temple fell, they simply disappeared.
-	AI_Output			(other, self, "DIA_Pyrokar_WASISTIRDORATH_15_07"); //(mocking) Disappeared. An entire temple. Yeah, right.
+	AI_Output			(other, self, "DIA_Pyrokar_WASISTIRDORATH_15_07"); //Disappeared. An entire temple. Yeah, right.
 	AI_Output			(self, other, "DIA_Pyrokar_WASISTIRDORATH_11_08"); //Do not mock me. The situation is serious. If the Halls of Irdorath have indeed regained their power, then it will not be easy to defeat the enemy.
 	AI_Output			(self, other, "DIA_Pyrokar_WASISTIRDORATH_11_09"); //For that, you would have to find it first, and I think that this will be your next, and hardest, task.
 	AI_Output			(other, self, "DIA_Pyrokar_WASISTIRDORATH_15_10"); //We shall see.
@@ -2277,7 +2277,7 @@ func void DIA_Pyrokar_PotionofDeath_Info ()
 	AI_Output (self ,other,"DIA_Pyrokar_PotionofDeath_Potion_11_01"); //That cannot be. I cannot believe it.
 	AI_Output (other,self ,"DIA_Pyrokar_PotionofDeath_Potion_15_02"); //What's the matter?
 	AI_Output (self ,other,"DIA_Pyrokar_PotionofDeath_Potion_11_03"); //If these are really the genuine Tears of Innos, then...
-	AI_Output (other,self ,"DIA_Pyrokar_PotionofDeath_Potion_15_04"); //(interrupts) Hardly.
+	AI_Output (other,self ,"DIA_Pyrokar_PotionofDeath_Potion_15_04"); //Hardly.
 	AI_Output (self ,other,"DIA_Pyrokar_PotionofDeath_Potion_11_05"); //Do not interrupt me. If these are the real Tears of Innos, then we have a powerful weapon against the enemy.
 	
 	Info_ClearChoices (DIA_Pyrokar_PotionofDeath);

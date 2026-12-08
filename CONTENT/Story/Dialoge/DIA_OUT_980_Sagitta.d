@@ -636,7 +636,7 @@ func void DIA_Sagitta_HEALRANDOLPH_geld ()
 func void DIA_Sagitta_HEALRANDOLPH_no ()
 {
 	AI_Output			(other, self, "DIA_Sagitta_HEALRANDOLPH_no_15_00"); //Nah. Not for nonsense like that.
-	AI_Output			(self, other, "DIA_Sagitta_HEALRANDOLPH_no_17_01"); //(laughs) He didn't give you any money? That's so like him!
+	AI_Output			(self, other, "DIA_Sagitta_HEALRANDOLPH_no_17_01"); //He didn't give you any money? That's so like him!
 	Info_ClearChoices	(DIA_Sagitta_HEALRANDOLPH);
 };
 

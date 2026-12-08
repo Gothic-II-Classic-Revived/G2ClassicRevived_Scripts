@@ -49,7 +49,7 @@ FUNC INT DIA_Agon_Hello_Condition()
 
 FUNC VOID DIA_Agon_Hello_Info()
 {
-	AI_Output (self ,other,"DIA_Agon_Hello_07_00"); //(scornful) What do you want?
+	AI_Output (self ,other,"DIA_Agon_Hello_07_00"); //What do you want?
 };
 
 // *************************************************************************
@@ -152,7 +152,7 @@ FUNC VOID DIA_Agon_YouAndBabo_Info()
 {
 	AI_Output	(other,self ,"DIA_Agon_YouAndBabo_15_00"); //What happened between you and Babo?
 	AI_Output	(self ,other,"DIA_Agon_YouAndBabo_07_01"); //You shouldn't believe everything you hear.
-	AI_Output	(self ,other,"DIA_Agon_YouAndBabo_07_02"); //(insistently) Let's get something straight: I shall go my own way. The way that Innos foreordained for me.
+	AI_Output	(self ,other,"DIA_Agon_YouAndBabo_07_02"); //Let's get something straight: I shall go my own way. The way that Innos foreordained for me.
 	AI_Output	(self ,other,"DIA_Agon_YouAndBabo_07_03"); //I won't allow anyone to stand in my way, and certainly not that simpleton Babo.
 
 	Info_ClearChoices 	(DIA_Agon_YouAndBabo);
@@ -165,7 +165,7 @@ FUNC VOID DIA_Agon_YouAndBabo_AllTogether ()
 {
 	AI_Output (other,self ,"DIA_Agon_YouAndBabo_AllTogether_15_00"); //Shouldn't we novices stick together?
 	AI_Output (self ,other,"DIA_Agon_YouAndBabo_AllTogether_07_01"); //The rest of you can stick together as much as you like.
-	AI_Output (self ,other,"DIA_Agon_YouAndBabo_AllTogether_07_02"); //But please, don't waste my time. (cold) And no one should get in my way.
+	AI_Output (self ,other,"DIA_Agon_YouAndBabo_AllTogether_07_02"); //But please, don't waste my time. And no one should get in my way.
 	
 	Info_ClearChoices 	(DIA_Agon_YouAndBabo);
 };
@@ -235,7 +235,7 @@ FUNC INT DIA_Agon_GolemDead_Condition()
 
 FUNC VOID DIA_Agon_GolemDead_Info()
 {
-	AI_Output (self ,other,"DIA_Agon_GolemDead_07_00"); //(triumphant) You are too late!
+	AI_Output (self ,other,"DIA_Agon_GolemDead_07_00"); //You are too late!
 	AI_Output (self ,other,"DIA_Agon_GolemDead_07_01"); //I was here first! I have won!
 	 
 	Info_ClearChoices (DIA_Agon_GolemDead);
@@ -246,7 +246,7 @@ FUNC VOID DIA_Agon_GolemDead_Info()
 
 FUNC VOID DIA_Agon_GolemDead_NoWay ()
 {
-	AI_Output (other,self ,"DIA_Agon_GolemDead_NoWay_15_00"); //(menacing) Only if you get out of here alive.
+	AI_Output (other,self ,"DIA_Agon_GolemDead_NoWay_15_00"); //Only if you get out of here alive.
 	AI_Output (self ,other,"DIA_Agon_GolemDead_NoWay_07_01"); //Do you want to kill me? You will never succeed.
 
 	AI_StopProcessInfos (self);	
@@ -256,7 +256,7 @@ FUNC VOID DIA_Agon_GolemDead_NoWay ()
 FUNC VOID DIA_Agon_GolemDead_ShutUp ()
 {
 	AI_Output (other,self ,"DIA_Agon_GolemDead_ShutUp_15_00"); //Shut up!
-	AI_Output (self ,other,"DIA_Agon_GolemDead_ShutUp_07_01"); //(mocking) It is hopeless, you have lost! Resign yourself to it.
+	AI_Output (self ,other,"DIA_Agon_GolemDead_ShutUp_07_01"); //It is hopeless, you have lost! Resign yourself to it.
 	AI_Output (self ,other,"DIA_Agon_GolemDead_ShutUp_07_02"); //Only I am destined to become a magician.
 	
 	Info_ClearChoices (DIA_Agon_GolemDead);
@@ -268,7 +268,7 @@ FUNC VOID DIA_Agon_GolemDead_ShutUp ()
 FUNC VOID DIA_Agon_GolemDead_ShutUp_MyChest ()
 {
 	AI_Output (other,self ,"DIA_Agon_GolemDead_ShutUp_MyChest_15_00"); //Destined my ass. The chest is mine.
-	AI_Output (self ,other,"DIA_Agon_GolemDead_ShutUp_MyChest_07_01"); //(furious) No, you cannot do that, I will kill you first.
+	AI_Output (self ,other,"DIA_Agon_GolemDead_ShutUp_MyChest_07_01"); //No, you cannot do that, I will kill you first.
 	
 	AI_StopProcessInfos (self);	
 	B_Attack (self,other,AR_NONE, 1);
@@ -277,7 +277,7 @@ FUNC VOID DIA_Agon_GolemDead_ShutUp_MyChest ()
 FUNC VOID DIA_Agon_GolemDead_ShutUp_YouWin ()
 {
 	AI_Output (other,self ,"DIA_Agon_GolemDead_ShutUp_YouWin_15_00"); //You win.
-	AI_Output (self ,other,"DIA_Agon_GolemDead_ShutUp_YouWin_07_01"); //(furious) No, you cannot deceive me. You're trying to get rid of me.
+	AI_Output (self ,other,"DIA_Agon_GolemDead_ShutUp_YouWin_07_01"); //No, you cannot deceive me. You're trying to get rid of me.
 	AI_Output (self ,other,"DIA_Agon_GolemDead_ShutUp_YouWin_07_02"); //I shall prevent that!
 	
 	AI_StopProcessInfos (self);	
@@ -287,9 +287,9 @@ FUNC VOID DIA_Agon_GolemDead_ShutUp_YouWin ()
 FUNC VOID DIA_Agon_GolemDead_Congrat ()
 {
 	AI_Output (other,self ,"DIA_Agon_GolemDead_Congrat_15_00"); //Congratulations, you have really deserved it.
-	AI_Output (self ,other,"DIA_Agon_GolemDead_Congrat_07_01"); //(distrustful) What does that mean? What are you planning?
+	AI_Output (self ,other,"DIA_Agon_GolemDead_Congrat_07_01"); //What does that mean? What are you planning?
 	AI_Output (other,self ,"DIA_Agon_GolemDead_Congrat_15_02"); //What are you talking about?
-	AI_Output (self ,other,"DIA_Agon_GolemDead_Congrat_07_03"); //(nervous) You want to dispute my victory. You want to kill me and take all the glory for yourself!
+	AI_Output (self ,other,"DIA_Agon_GolemDead_Congrat_07_03"); //You want to dispute my victory. You want to kill me and take all the glory for yourself!
 	AI_Output (self ,other,"DIA_Agon_GolemDead_Congrat_07_04"); //You will never succeed!
 	
 	AI_StopProcessInfos (self);	
@@ -321,8 +321,8 @@ FUNC INT DIA_Agon_GolemLives_Condition()
 
 FUNC VOID DIA_Agon_GolemLives_Info()
 {
-	AI_Output (self ,other,"DIA_Agon_GolemLives_07_00"); //(surprised) You found the hiding place before me. That cannot be...
-	AI_Output (self ,other,"DIA_Agon_GolemLives_07_01"); //(determined) That must not be! I shall not permit it.
+	AI_Output (self ,other,"DIA_Agon_GolemLives_07_00"); //You found the hiding place before me. That cannot be...
+	AI_Output (self ,other,"DIA_Agon_GolemLives_07_01"); //That must not be! I shall not permit it.
 	AI_Output (self ,other,"DIA_Agon_GolemLives_07_02"); //They won't even find your corpse.
 	
 	AI_StopProcessInfos (self);
@@ -393,7 +393,7 @@ FUNC VOID DIA_Agon_Perm_Info()
 	}
 	else
 	{
-		AI_Output	(self ,other,"DIA_Agon_Perm_07_02"); //(arrogant) You are only a guest here in the monastery of Innos. Therefore you should act accordingly and not disturb me while I am working. Good day.
+		AI_Output	(self ,other,"DIA_Agon_Perm_07_02"); //You are only a guest here in the monastery of Innos. Therefore you should act accordingly and not disturb me while I am working. Good day.
 	};
 };
 

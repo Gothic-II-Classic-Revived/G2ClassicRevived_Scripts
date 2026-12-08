@@ -435,7 +435,7 @@ func int DIA_Brutus_WARUMNICHTARBBEIT_Condition ()
 func void DIA_Brutus_WARUMNICHTARBBEIT_Info ()
 {
 	AI_Output			(other, self, "DIA_Brutus_WARUMNICHTARBBEIT_15_00"); //Why aren't you at work?
-	AI_Output			(self, other, "DIA_Brutus_WARUMNICHTARBBEIT_06_01"); //(distraught) But that's disgusting!
+	AI_Output			(self, other, "DIA_Brutus_WARUMNICHTARBBEIT_06_01"); //But that's disgusting!
 	AI_Output			(self, other, "DIA_Brutus_WARUMNICHTARBBEIT_06_02"); //Have you had a look in my chamber? Those filthy meatbugs are everywhere.
 	AI_Output			(self, other, "DIA_Brutus_WARUMNICHTARBBEIT_06_03"); //I have no idea who set up quarters in there before, but I'm certainly not going back into that filthy sty.
 	AI_Output			(self, other, "DIA_Brutus_WARUMNICHTARBBEIT_06_04"); //I hate those beasts. And stop grinning like an idiot.
@@ -531,9 +531,9 @@ func void DIA_Brutus_PERM4_Info ()
 		else 
  		{
 			AI_Output			(other, self, "DIA_Brutus_PERM4_15_00"); //Are you all right?
-			AI_Output			(self, other, "DIA_Brutus_PERM4_06_01"); //(apprehensively) And you are sure that those meatbugs are gone?
+			AI_Output			(self, other, "DIA_Brutus_PERM4_06_01"); //And you are sure that those meatbugs are gone?
 			AI_Output			(other, self, "DIA_Brutus_PERM4_15_02"); //Ahem... look, there's one right behind you.
-			AI_Output			(self, other, "DIA_Brutus_PERM4_06_03"); //(bellows) What?
+			AI_Output			(self, other, "DIA_Brutus_PERM4_06_03"); //What?
 		
 			B_NpcClearObsessionByDMT (self);
 			
@@ -584,7 +584,7 @@ func void DIA_Brutus_BESSEN_Info ()
 	else
 	{
 	AI_Output			(other, self, "DIA_Brutus_BESSEN_15_03"); //Somebody needs to cut those demons out of your head.
-	AI_Output			(self, other, "DIA_Brutus_BESSEN_06_04"); //(screams) NO!
+	AI_Output			(self, other, "DIA_Brutus_BESSEN_06_04"); //NO!
 	B_NpcClearObsessionByDMT (self);
 		
 	Npc_SetTarget 		(self, other);

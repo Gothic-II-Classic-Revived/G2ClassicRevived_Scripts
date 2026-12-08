@@ -131,9 +131,9 @@ FUNC VOID DIA_Moe_Hallo_Reizen()
 FUNC VOID DIA_Moe_Hallo_Miliz()
 {
 	AI_Output (other ,self,"DIA_Moe_Hallo_Miliz_15_00"); //Let's find out what the militia thinks of that...
-	AI_Output (self ,other,"DIA_Moe_Hallo_Miliz_01_01"); //(laughs) The militia isn't here. And do you know why they aren't here?
+	AI_Output (self ,other,"DIA_Moe_Hallo_Miliz_01_01"); //The militia isn't here. And do you know why they aren't here?
 	AI_Output (self ,other,"DIA_Moe_Hallo_Miliz_01_02"); //This here is the harbor district, runt. None of the militia will pick a fight with me down here.
-	AI_Output (self ,other,"DIA_Moe_Hallo_Miliz_01_03"); //At the most, they go to the 'Red Lantern'. You see, it's just you and me. (filthy grin)
+	AI_Output (self ,other,"DIA_Moe_Hallo_Miliz_01_03"); //At the most, they go to the 'Red Lantern'. You see, it's just you and me.
 };
 FUNC VOID DIA_Moe_Hallo_Pruegel()
 {
@@ -154,7 +154,7 @@ FUNC VOID DIA_Moe_Hallo_Aerger()
 FUNC VOID DIA_Moe_Hallo_Ruhig()
 {
 	AI_Output (other ,self,"DIA_Moe_Hallo_Ruhig_15_00"); //Calm down, all I want to do is drink a beer.
-	AI_Output (self ,other,"DIA_Moe_Hallo_Ruhig_01_01"); //Okay, but it'll cost you 50 gold pieces to get in. (grins)
+	AI_Output (self ,other,"DIA_Moe_Hallo_Ruhig_01_01"); //Okay, but it'll cost you 50 gold pieces to get in.
 	
 	Info_ClearChoices (DIA_Moe_Hallo);
 	Info_AddChoice    (DIA_Moe_Hallo,"Forget it, you won't get a single coin!",DIA_Moe_Hallo_Vergisses);
@@ -206,7 +206,7 @@ FUNC VOID DIA_Moe_Hallo_Alles()
 	
 	B_GiveInvItems (other, self, ItMi_Gold, Npc_HasItems (other,ItMi_Gold));
 	
-	AI_Output (self ,other,"DIA_Moe_Hallo_Alles_01_01"); //All right, that's enough, then. Ever generous - that's me. (grins)
+	AI_Output (self ,other,"DIA_Moe_Hallo_Alles_01_01"); //All right, that's enough, then. Ever generous - that's me.
 	AI_StopProcessInfos (self);
 };
 //************************************************
@@ -276,7 +276,7 @@ FUNC VOID DIA_Moe_Harbor_Rumors ()
 		else if (hero.guild == GIL_KDF)
 		|| (hero.guild == GIL_PAL)
 		{
-			AI_Output (self ,other,"DIA_Moe_Harbor_Rumors_01_03"); //(contrived) It's bad. Times are hard and we're all trying to stay on the straight and narrow.
+			AI_Output (self ,other,"DIA_Moe_Harbor_Rumors_01_03"); //It's bad. Times are hard and we're all trying to stay on the straight and narrow.
 			AI_Output (other,self ,"DIA_Moe_Harbor_Rumors_15_04"); //Stop mocking me.
 			AI_Output (self ,other,"DIA_Moe_Harbor_Rumors_01_05"); //How could you think something like that of me? I am deeply wounded.
 		}

@@ -54,7 +54,7 @@ FUNC VOID DIA_SLD_6_JOIN_Info()
 	}
 	else
 	{
-		AI_Output (self, other, "DIA_SLD_6_JOIN_06_03"); //Talk to Torlof. He'll show you... (laughs)
+		AI_Output (self, other, "DIA_SLD_6_JOIN_06_03"); //Talk to Torlof. He'll show you...
 	};
 };
 
@@ -83,7 +83,7 @@ FUNC VOID DIA_SLD_6_PEOPLE_Info()
 {	
 	AI_Output (other, self, "DIA_SLD_6_PEOPLE_15_00"); //Who's in charge here?
 	AI_Output (self, other, "DIA_SLD_6_PEOPLE_06_01"); //The farm belongs to Onar, if that's what you mean. But Lee is our leader.
-	AI_Output (self, other, "DIA_SLD_6_PEOPLE_06_02"); //He used to be a general in the royal army. But he's not all that chummy with the king any more. (laughs)
+	AI_Output (self, other, "DIA_SLD_6_PEOPLE_06_02"); //He used to be a general in the royal army. But he's not all that chummy with the king any more.
 	AI_Output (self, other, "DIA_SLD_6_PEOPLE_06_03"); //Remember his name. If you get into trouble here, he's probably the only one who can take care of it. Anyone else will simply have your hide.
 };
 

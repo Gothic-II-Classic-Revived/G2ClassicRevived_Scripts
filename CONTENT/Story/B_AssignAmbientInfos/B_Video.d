@@ -16,21 +16,21 @@ func void B_Video()
 	AI_Output (self, other, "INTRO_Xardas_Speech_14_08"); //He is - back!
 	
 	// ------ Lagerfeuer ------
-	AI_Output (self, other, "INTRO_DiegoGorn_12_00"); //(at the campfire) Of course he's still alive. What did you think?
+	AI_Output (self, other, "INTRO_DiegoGorn_12_00"); //Of course he's still alive. What did you think?
 	AI_Output (self, other, "INTRO_DiegoGorn_11_01"); //Let's hope so ...
-	AI_Output (self, other, "INTRO_DiegoGorn_12_02"); //(ground shakes) Did you feel that?
+	AI_Output (self, other, "INTRO_DiegoGorn_12_02"); //Did you feel that?
 	AI_Output (self, other, "INTRO_DiegoGorn_11_03"); //What?
 	AI_Output (self, other, "INTRO_DiegoGorn_12_04"); //The ground...
 	
 	
 	// ------ Extro ------
-	AI_Output (other, self, "Extro_Tempel_15_01"); //(astonished) Xardas! What ...
-	AI_Output (other, self, "Extro_Tempel_14_02"); //(complains) Not now ...
-	AI_Output (other, self, "Extro_Tempel_14_03"); //(fanatically) I am ready for it ... choose me! Yeah ...
-	AI_Output (other, self, "Extro_Tempel_15_04"); //(to himself) Where is he?
+	AI_Output (other, self, "Extro_Tempel_15_01"); //Xardas! What ...
+	AI_Output (other, self, "Extro_Tempel_14_02"); //Not now ...
+	AI_Output (other, self, "Extro_Tempel_14_03"); //I am ready for it ... choose me! Yeah ...
+	AI_Output (other, self, "Extro_Tempel_15_04"); //Where is he?
 	
 	// ------ Outro ------
-	AI_Output (self, other, "OUTRO_Xardas_14_00"); //(quoting) And the human slew the beast and it entered into Beliar's realm...
+	AI_Output (self, other, "OUTRO_Xardas_14_00"); //And the human slew the beast and it entered into Beliar's realm...
 	AI_Output (other, self, "OUTRO_Xardas_15_01"); //Xardas! What exactly happened in the Temple of Irdorath?
 	AI_Output (self, other, "OUTRO_Xardas_14_02"); //With the help of Innos, you have defeated the avatar of Evil.
 	AI_Output (self, other, "OUTRO_Xardas_14_03"); //And I have taken its power unto myself ...
@@ -45,19 +45,19 @@ func void B_Video()
 	AI_Output (self, other, "OUTRO_Xardas_14_12"); //But one thing is certain. We SHALL meet again ...
 	
 	// ------ Outro Xardas Kapitän ------
-	AI_Output (self, other, "OUTRO_Xardas_04_00"); //(calls) Cast off!
+	AI_Output (self, other, "OUTRO_Xardas_04_00"); //Cast off!
 	
 	// ------ Drachenangriff ------
-	AI_Output (self, other, "Cutscene_Drachen_04_00"); //(looks in the distance, sees something) hmmm?
-	AI_Output (self, other, "Cutscene_Drachen_04_01"); //(mumbles) Oh, shit!
-	AI_Output (self, other, "Cutscene_Drachen_04_02"); //(pained coughs, choking) - (various)
-	AI_Output (self, other, "Cutscene_Drachen_04_03"); //Aaaargh! (various)
-	AI_Output (self, other, "Cutscene_Drachen_04_04"); //(long drawn-out death scream, 4 seconds)
+	AI_Output (self, other, "Cutscene_Drachen_04_00"); //hmmm?
+	AI_Output (self, other, "Cutscene_Drachen_04_01"); //Oh, shit!
+	AI_Output (self, other, "Cutscene_Drachen_04_02"); //
+	AI_Output (self, other, "Cutscene_Drachen_04_03"); //Aaaargh!
+	AI_Output (self, other, "Cutscene_Drachen_04_04"); //
 	
 	// ------ OrkSturm ------
-	AI_Output (self, other, "Cutscene_OrcSturm_04_00"); //Close the gate!!! (various)
-	AI_Output (self, other, "Cutscene_OrcSturm_04_01"); //Stop them!!! (various)
-	AI_Output (self, other, "Cutscene_OrcSturm_04_02"); //Aaaargh! (various)
+	AI_Output (self, other, "Cutscene_OrcSturm_04_00"); //Close the gate!!!
+	AI_Output (self, other, "Cutscene_OrcSturm_04_01"); //Stop them!!!
+	AI_Output (self, other, "Cutscene_OrcSturm_04_02"); //Aaaargh!
 	
 	// ------ Outro Credits ------
 	AI_Output (self, other, "OUTRO_Schiff_12_00"); //We're overloaded. We have to toss some of the gold overboard.
@@ -74,16 +74,16 @@ func void B_Video()
 	AI_Output (other, self, "OUTRO_Schiff_15_11"); //Relax! Everything will turn out all right!
 	
 	//ADDON
-	AI_Output	(other, self, "DIA_Addon_AddonIntro_15_00"); //(astonished) ... humans?
-	AI_Output	(self, other, "DIA_Addon_AddonIntro_14_01"); //(scornfully) Humans are weak.
-	AI_Output	(self, other, "DIA_Addon_AddonIntro_14_02"); //(scornfully) They succumb all too easily to the temptations of evil.
+	AI_Output	(other, self, "DIA_Addon_AddonIntro_15_00"); //... humans?
+	AI_Output	(self, other, "DIA_Addon_AddonIntro_14_01"); //Humans are weak.
+	AI_Output	(self, other, "DIA_Addon_AddonIntro_14_02"); //They succumb all too easily to the temptations of evil.
 	AI_Output	(self, other, "DIA_Addon_AddonIntro_14_03"); //And so, they get involved with powers they do not understand, and certainly cannot control.
 	AI_Output	(self, other, "DIA_Addon_AddonIntro_14_04"); //Those who are steadfast in their faith have already begun the battle against the enemy.
 	
 	//ADDON - NEU
 	AI_Output	(self, other, "DIA_Addon_Xardas_AddonIntro_Add_14_00"); //After the fall of the Barrier and the banishment of the Sleeper, Beliar's wrath has grown even greater!
 	AI_Output	(self, other, "DIA_Addon_Xardas_AddonIntro_Add_14_01"); //A mighty artifact, so it is written in the old scriptures, will be brought back to this world.
-	AI_Output	(self, other, "DIA_Addon_Xardas_AddonIntro_Add_14_02"); //(quoting) 'When the God of Darkness sends his henchmen out to search'
+	AI_Output	(self, other, "DIA_Addon_Xardas_AddonIntro_Add_14_02"); //'When the God of Darkness sends his henchmen out to search'
 	AI_Output	(self, other, "DIA_Addon_Xardas_AddonIntro_Add_14_03"); //And just that has happened. 
 	AI_Output	(self, other, "DIA_Addon_Xardas_AddonIntro_Add_14_04"); //This search - has long since begun!
 	AI_Output	(self, other, "DIA_Addon_Xardas_AddonIntro_Add_14_05"); //In their search, Beliar's henchmen are desecrating the oldest shrines of the gods.

@@ -80,7 +80,7 @@ FUNC INT DIA_Jan_Dragons_Condition()
 FUNC VOID DIA_Jan_Dragons_Info()
 {		
 		AI_Output (other,self ,"DIA_Jan_Dragons_15_00"); //You forgot about the dragons!
-		AI_Output (self ,other,"DIA_Jan_Dragons_10_01"); //(mockingly) How could I forget. I'll tell you what. I'm a blacksmith, not a warrior.
+		AI_Output (self ,other,"DIA_Jan_Dragons_10_01"); //How could I forget. I'll tell you what. I'm a blacksmith, not a warrior.
 		AI_Output (self ,other,"DIA_Jan_Dragons_10_02"); //I make weapons. The fighting I leave to others.
 		AI_Output (other,self ,"DIA_Jan_Dragons_15_03"); //Then why aren't you standing behind an anvil?
 		AI_Output (self ,other,"DIA_Jan_Dragons_10_04"); //The paladins here won't let me into the smithy. I can't make anything unless I want to wind up in the dungeon.

@@ -38,8 +38,8 @@ FUNC VOID DIA_1061_Wache_Hallo_Info()
 {
 	AI_Output (self, other, "DIA_1061_Wache_Hallo_01_00");//Halt - you can't go through here.
 	AI_Output (other, self, "DIA_1061_Wache_Hallo_15_01");//I want to talk to your leader.
-	AI_Output (self, other, "DIA_1061_Wache_Hallo_01_02");//(ironic) Oh, I see, you want to talk to my boss. Well, then OF COURSE I will let you through.
-	AI_Output (self, other, "DIA_1061_Wache_Hallo_01_03");//(deadly serious) But only if you know his name - because if you don't, I'll be obliged to kill you! Well?
+	AI_Output (self, other, "DIA_1061_Wache_Hallo_01_02");//Oh, I see, you want to talk to my boss. Well, then OF COURSE I will let you through.
+	AI_Output (self, other, "DIA_1061_Wache_Hallo_01_03");//But only if you know his name - because if you don't, I'll be obliged to kill you! Well?
 	
 	Info_ClearChoices (DIA_1061_Wache_Hallo);
 	Info_AddChoice (DIA_1061_Wache_Hallo,"Lee",DIA_1061_Wache_Hallo_Lee);

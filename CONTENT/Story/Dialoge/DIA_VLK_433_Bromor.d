@@ -86,7 +86,7 @@ func void DIA_Bromor_Pay_Info ()
 	
 	if B_GiveInvItems (other, self, ItMi_Gold, 50)
 	{
-		AI_Output (self, other, "DIA_Bromor_Pay_07_01"); //Fine. (grins) You're not likely to forget the next few hours of your life any time soon.
+		AI_Output (self, other, "DIA_Bromor_Pay_07_01"); //Fine. You're not likely to forget the next few hours of your life any time soon.
 		AI_Output (self, other, "DIA_Bromor_Pay_07_02"); //Go upstairs with Nadja, then. Have fun.
 	
 		if (DIA_Bromor_Pay_OneTime == FALSE)
@@ -127,7 +127,7 @@ func int DIA_Bromor_DOPE_Condition ()
 func void DIA_Bromor_DOPE_Info ()
 {
 	AI_Output (other, self, "DIA_Bromor_DOPE_15_00"); //Can I get 'special' goods here, too?
-	AI_Output (self, other, "DIA_Bromor_DOPE_07_01"); //Sure, all my girls are very special. (grins)
+	AI_Output (self, other, "DIA_Bromor_DOPE_07_01"); //Sure, all my girls are very special.
 	AI_Output (self, other, "DIA_Bromor_DOPE_07_02"); //If you have enough gold, you can go upstairs with Nadja.
 };
 

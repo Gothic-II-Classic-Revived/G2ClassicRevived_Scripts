@@ -102,7 +102,7 @@ func int DIA_Meldor_Lehmar_Condition ()
 func void DIA_Meldor_Lehmar_Info ()
 {
 	AI_Output (other, self, "DIA_Meldor_Lehmar_15_00"); //Are you giving it away?
-	AI_Output (self, other, "DIA_Meldor_Lehmar_07_01"); //(bored) No. But right across the street here is the house of Lehmar, the moneylender.
+	AI_Output (self, other, "DIA_Meldor_Lehmar_07_01"); //No. But right across the street here is the house of Lehmar, the moneylender.
 	AI_Output (self, other, "DIA_Meldor_Lehmar_07_02"); //I'm sure he'll give you a few gold pieces, just go ahead.
 	Npc_ExchangeRoutine (self, "START");
 };
@@ -156,7 +156,7 @@ func int DIA_Meldor_InsOV_Condition ()
 func void DIA_Meldor_InsOV_Info ()
 {
 	AI_Output (other, self, "DIA_Meldor_InsOV_15_00"); //Actually, I was on my way to the upper quarter...
-	AI_Output (self, other, "DIA_Meldor_InsOV_07_01"); //(sarcastically) Yeah, right. And I was about to board a ship and have it take me to the King for an audience.
+	AI_Output (self, other, "DIA_Meldor_InsOV_07_01"); //Yeah, right. And I was about to board a ship and have it take me to the King for an audience.
 	AI_Output (self, other, "DIA_Meldor_InsOV_07_02"); //People like you and me haven't been allowed in the upper quarter since the paladins came.
 };
 
@@ -218,7 +218,7 @@ func void DIA_Meldor_Smoke_Info ()
 	if (Hlp_IsItem (heroArmor, ITAR_REVIVED_MIL_L) == TRUE) 
 	|| (Hlp_IsItem (heroArmor, ITAR_REVIVED_MIL_M) == TRUE)
 	{
-		AI_Output (self, other, "DIA_Meldor_Smoke_07_01"); //(appraisingly) Nope, no idea.
+		AI_Output (self, other, "DIA_Meldor_Smoke_07_01"); //Nope, no idea.
 	}
 	else
 	{

@@ -47,7 +47,7 @@ func void DIA_Vatras_DI_HEAL_Info ()
 	
 	if hero.attribute [ATR_HITPOINTS] < hero.attribute[ATR_HITPOINTS_MAX]
 	{
-		AI_Output			(self, other, "DIA_Vatras_DI_HEAL_05_01"); //(devout) Adanos bless this body. It is destined to restore the balance of the world.
+		AI_Output			(self, other, "DIA_Vatras_DI_HEAL_05_01"); //Adanos bless this body. It is destined to restore the balance of the world.
 		hero.attribute [ATR_HITPOINTS] = hero.attribute[ATR_HITPOINTS_MAX];
 		PrintScreen (PRINT_FullyHealed, - 1, - 1, FONT_Screen, 2);   
 	}
@@ -218,7 +218,7 @@ func void DIA_Vatras_DI_PEDROTOT_Info ()
 		if (Npc_IsDead(Pedro_DI)) 
 		{
 			AI_Output			(other, self, "DIA_Vatras_DI_PEDROTOT_15_06"); //It's kind of too late for that. He's dead.
-			AI_Output			(self, other, "DIA_Vatras_DI_PEDROTOT_05_07"); //(surprised) Oh. That is very regrettable. I shall pray for his poor soul.
+			AI_Output			(self, other, "DIA_Vatras_DI_PEDROTOT_05_07"); //Oh. That is very regrettable. I shall pray for his poor soul.
 		}
 		else
 		{
@@ -567,7 +567,7 @@ func void DIA_Vatras_DI_UndeadDragonDead_Info ()
 			
 		AI_Output (self, other, "DIA_Vatras_Add_05_15"); //Only Adanos alone stands between the warring gods in order to preserve the balance!
 		AI_Output (other, self, "DIA_Vatras_Add_15_16"); //He should have helped me instead.
-		AI_Output (self, other, "DIA_Vatras_Add_05_17"); //(mischievously) But he did - of that you can be certain.
+		AI_Output (self, other, "DIA_Vatras_Add_05_17"); //But he did - of that you can be certain.
 					
 		DIA_Vatras_DI_UndeadDragonDead_OneTime = TRUE;
 	};	

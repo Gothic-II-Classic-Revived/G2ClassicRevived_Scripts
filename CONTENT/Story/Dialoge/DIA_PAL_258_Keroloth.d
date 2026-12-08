@@ -357,7 +357,7 @@ func int DIA_Keroloth_KAP4_HELLO_Condition ()
 func void DIA_Keroloth_KAP4_HELLO_Info ()
 {
 	AI_Output			(other, self, "DIA_Keroloth_KAP4_HELLO_15_00"); //You're pulling such a long face.
-	AI_Output			(self, other, "DIA_Keroloth_KAP4_HELLO_07_01"); //(agitated) Damn it to hell. I tell you, you have to watch like a hawk.
+	AI_Output			(self, other, "DIA_Keroloth_KAP4_HELLO_07_01"); //Damn it to hell. I tell you, you have to watch like a hawk.
 	AI_Output			(self, other, "DIA_Keroloth_KAP4_HELLO_07_02"); //If you turn your back for a moment, all your stuff is gone. Dirty scum!
 
 	Info_AddChoice	(DIA_Keroloth_KAP4_HELLO, DIALOG_BACK, DIA_Keroloth_KAP4_HELLO_ende );
@@ -409,7 +409,7 @@ func void DIA_Keroloth_KAP4_HELLO_pack ()
 			AI_Output			(self, other, "DIA_Keroloth_KAP4_HELLO_pack_07_02"); //Those dragon hunting riff-raff, of course. Who did you think I was talking about?
 		};
 		
-	AI_Output			(self, other, "DIA_Keroloth_KAP4_HELLO_pack_07_03"); //(to himself) You've got to watch out, I tell you.
+	AI_Output			(self, other, "DIA_Keroloth_KAP4_HELLO_pack_07_03"); //You've got to watch out, I tell you.
 };
 
 func void DIA_Keroloth_KAP4_HELLO_ruhig ()
@@ -500,11 +500,11 @@ func void DIA_Keroloth_KAP4_GELDGEFUNDEN_DJG ()
 {
 	AI_Output			(other, self, "DIA_Keroloth_KAP4_GELDGEFUNDEN_DJG_15_00"); //I suspect one of the dragon hunters.
 		
-	AI_Output			(self, other, "DIA_Keroloth_KAP4_GELDGEFUNDEN_DJG_07_01"); //(angry) I knew it.
+	AI_Output			(self, other, "DIA_Keroloth_KAP4_GELDGEFUNDEN_DJG_07_01"); //I knew it.
 	
 	if (hero.guild == GIL_DJG)
 		{
-			AI_Output			(self, other, "DIA_Keroloth_KAP4_GELDGEFUNDEN_DJG_07_02"); //(bellows) They never should have let you into the castle.
+			AI_Output			(self, other, "DIA_Keroloth_KAP4_GELDGEFUNDEN_DJG_07_02"); //They never should have let you into the castle.
 		}
 		else
 		{

@@ -239,7 +239,7 @@ FUNC VOID DIA_Onar_WegenSekob_Info()
 	};
 	AI_Output (other, self, "DIA_Onar_WegenSekob_15_04"); //But Sekob has no money. I even beat him up.
 	AI_Output (other, self, "DIA_Onar_WegenSekob_15_05"); //He said it was because of the poor harvest...
-	AI_Output (self, other, "DIA_Onar_WegenSekob_14_06"); //(yelling) You nitwit! Did you think he just carries that money around? He's hidden it somewhere!
+	AI_Output (self, other, "DIA_Onar_WegenSekob_14_06"); //You nitwit! Did you think he just carries that money around? He's hidden it somewhere!
 	AI_Output (self, other, "DIA_Onar_WegenSekob_14_07"); //Do you know how much rain we have here? Bad harvest my ass.
 	AI_Output (self, other, "DIA_Onar_WegenSekob_14_08"); //Go and beat that money out of him somehow.
 	Onar_WegenSekob = TRUE;
@@ -454,7 +454,7 @@ FUNC VOID DIA_Onar_CollectGold_Info()
 	{
 		if (other.exp > Onar_SOLD_XP + 200)
 		{
-			AI_Output (self, other, "DIA_Onar_CollectGold_14_13"); //(contritely) Oh well. Here's your pay.
+			AI_Output (self, other, "DIA_Onar_CollectGold_14_13"); //Oh well. Here's your pay.
 			
 			//patch m.F. 
 			B_GiveInvItems (self, other, itmi_gold, SOLD);
@@ -496,7 +496,7 @@ FUNC VOID DIA_Onar_MariaGold_Info()
 	AI_Output (other, self, "DIA_Onar_MariaGold_15_00"); //Maria thinks that I'm not getting enough.
 	AI_Output (self, other, "DIA_Onar_MariaGold_14_01"); //What?
 	AI_Output (other, self, "DIA_Onar_MariaGold_15_02"); //She said you should pay me better.
-	AI_Output (self, other, "DIA_Onar_MariaGold_14_03"); //(griping) That woman has to stick her nose into everything.
+	AI_Output (self, other, "DIA_Onar_MariaGold_14_03"); //That woman has to stick her nose into everything.
 	AI_Output (self, other, "DIA_Onar_MariaGold_14_04"); //Did she say how much?
 	AI_Output (other, self, "DIA_Onar_MariaGold_15_05"); //No.
 	AI_Output (self, other, "DIA_Onar_MariaGold_14_06"); //All right, beginning with your next pay you'll get an extra 10 gold pieces.

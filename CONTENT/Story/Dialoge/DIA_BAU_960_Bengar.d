@@ -451,7 +451,7 @@ func void DIA_Bengar_BALTHASARDARFAUFWEIDE_Info ()
 {
 	AI_Output			(other, self, "DIA_Bengar_BALTHASARDARFAUFWEIDE_15_00"); //The militia are gone, and Balthasar can use your land again.
 	AI_Output			(self, other, "DIA_Bengar_BALTHASARDARFAUFWEIDE_10_01"); //Why?
-	AI_Output			(other, self, "DIA_Bengar_BALTHASARDARFAUFWEIDE_15_02"); //(threatening) Because I said so.
+	AI_Output			(other, self, "DIA_Bengar_BALTHASARDARFAUFWEIDE_15_02"); //Because I said so.
 	AI_Output			(self, other, "DIA_Bengar_BALTHASARDARFAUFWEIDE_10_03"); //Mmh. All right, whatever you say.
 	AI_Output			(self, other, "DIA_Bengar_BALTHASARDARFAUFWEIDE_10_04"); //Let him find a place for his beasts somewhere behind the field.
 

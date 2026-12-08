@@ -22,7 +22,7 @@ FUNC VOID DIA_Gestath_EXIT_Info()
 	
 	if (Hlp_IsItem (heroArmor, ITAR_REVIVED_CRAWLER) == TRUE)
 	{
-		AI_Output			(self, other, "DIA_Gestath_EXIT_09_00"); //(dryly) Cool armor!
+		AI_Output			(self, other, "DIA_Gestath_EXIT_09_00"); //Cool armor!
 	};
 	AI_StopProcessInfos (self);
 };
@@ -48,7 +48,7 @@ func int DIA_Gestath_HALLO_Condition ()
 func void DIA_Gestath_HALLO_Info ()
 {
 	AI_Output			(other, self, "DIA_Gestath_HALLO_15_00"); //How's it going?
-	AI_Output			(self, other, "DIA_Gestath_HALLO_09_01"); //(dryly) Brave of you to come here. You got lost, huh?
+	AI_Output			(self, other, "DIA_Gestath_HALLO_09_01"); //Brave of you to come here. You got lost, huh?
 	Gestath_TeachAnimalTrophy = TRUE;
 	Info_ClearChoices	(DIA_Gestath_HALLO);
 	Info_AddChoice	(DIA_Gestath_HALLO, "What is there to see here?", DIA_Gestath_HALLO_waszusehen );
@@ -121,7 +121,7 @@ func void DIA_Gestath_Drachen_Info ()
 	AI_Output			(other, self, "DIA_Gestath_Drachen_15_00"); //Can you gut dragons, too?
 	if (Kapitel < 4)
 	{
-		AI_Output			(self, other, "DIA_Gestath_Drachen_09_01"); //(laughs) Ask me again later, when you're ready for something like that, okay?
+		AI_Output			(self, other, "DIA_Gestath_Drachen_09_01"); //Ask me again later, when you're ready for something like that, okay?
 	}
 	else
 	{	

@@ -90,7 +90,7 @@ func void DIA_Hodges_TellAboutFarm_Info ()
 	AI_Output (self ,other,"DIA_Hodges_TellAboutFarm_03_01"); //This is Onar's farm.
 	AI_Output (self ,other,"DIA_Hodges_TellAboutFarm_03_02"); //That big building is his house. He vacated a wing for the mercenaries.
 	AI_Output (self ,other,"DIA_Hodges_TellAboutFarm_03_03"); //We farmers have had to bunk in the barn ever since.
-	AI_Output (self ,other,"DIA_Hodges_TellAboutFarm_03_04"); //(hastily) But it's all right with me, it's good that we have people who guard the farm.
+	AI_Output (self ,other,"DIA_Hodges_TellAboutFarm_03_04"); //But it's all right with me, it's good that we have people who guard the farm.
 	
 	if (Npc_GetDistToWP (self, "NW_BIGFARM_PATH_04_1B") < 500)
 	{

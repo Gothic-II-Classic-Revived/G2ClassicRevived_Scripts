@@ -385,7 +385,7 @@ func void DIA_Orlan_MieteFaellig_Info ()
 {
 	if ((hero.guild == GIL_PAL) || (hero.guild == GIL_KDF))
 	{
-		AI_Output	(self, other, "DIA_Orlan_MieteFaellig_05_00"); //(slimily) I am delighted with your distinguished visit. Stay as long as you like. It is an honor.
+		AI_Output	(self, other, "DIA_Orlan_MieteFaellig_05_00"); //I am delighted with your distinguished visit. Stay as long as you like. It is an honor.
 		DIA_Orlan_MieteFaellig_NoMore = TRUE;
 	}
 	else

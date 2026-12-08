@@ -225,7 +225,7 @@ func int DIA_Mil_305_Torwache_Ausnahme_Condition ()
 func void DIA_Mil_305_Torwache_Ausnahme_Info ()
 {
 	AI_Output (other, self, "DIA_Mil_305_Torwache_Ausnahme_15_00"); //Couldn't we make an exception?
-	AI_Output (self, other, "DIA_Mil_305_Torwache_Ausnahme_03_01"); //(ranting) What?! There are rules in this town! Rules that apply to everyone without exception!
+	AI_Output (self, other, "DIA_Mil_305_Torwache_Ausnahme_03_01"); //What?! There are rules in this town! Rules that apply to everyone without exception!
 	AI_Output (self, other, "DIA_Mil_305_Torwache_Ausnahme_03_02"); //If we let you break those rules, it would be unfair towards all those who obey them.
 };	
 

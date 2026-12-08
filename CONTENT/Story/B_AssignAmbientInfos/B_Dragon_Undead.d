@@ -61,7 +61,7 @@ FUNC VOID DIA_Dragon_Undead_Hello_Info()
 {	
 	AI_Output (self, other, "DIA_Dragon_Undead_Hello_20_00"); //So now you have managed to find me. I have waited all too long for your arrival.
 	AI_Output (other, self, "DIA_Dragon_Undead_Hello_15_01"); //Come on. Stop pretending you planned it that way.
-	AI_Output (self, other, "DIA_Dragon_Undead_Hello_20_02"); //(laughs loudly) What do you know of my intentions?
+	AI_Output (self, other, "DIA_Dragon_Undead_Hello_20_02"); //What do you know of my intentions?
 	AI_Output (self, other, "DIA_Dragon_Undead_Hello_20_03"); //Have I not sent you the Seekers to lure you onto my trail?
 	AI_Output (self, other, "DIA_Dragon_Undead_Hello_20_04"); //Have I not left the signs of my existence so clearly that you absolutely could not miss me?
 
@@ -93,7 +93,7 @@ FUNC VOID DIA_Dragon_Undead_Hello_Info()
 func void DIA_Dragon_Undead_Hello_wer ()
 {
 	AI_Output			(other, self, "DIA_Dragon_Undead_Hello_wer_15_00"); //Who are you?
-	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_01"); //(laughs) You still have to ask that? Search within yourself, you fool. You know who I am.
+	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_01"); //You still have to ask that? Search within yourself, you fool. You know who I am.
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_02"); //I bear no name. Just as you bear no name.
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_03"); //I am given the divine power from my creator. Just as you bear the power of your god in you.
 
@@ -115,7 +115,7 @@ func void DIA_Dragon_Undead_Hello_wer ()
 		};
 
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_08"); //Do you not feel the bond that ties us together? Yes. You know who I am.
-	AI_Output			(other, self, "DIA_Dragon_Undead_Hello_wer_15_09"); //(confused) No. That cannot be. Xardas always said ...
+	AI_Output			(other, self, "DIA_Dragon_Undead_Hello_wer_15_09"); //No. That cannot be. Xardas always said ...
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_10"); //Xardas is weak and no threat to me. You alone are worthy of facing me.
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_11"); //So it is written. The time has come to accept your fate.
 	
@@ -144,7 +144,7 @@ func void DIA_Dragon_Undead_Hello_attack ()
 	Wld_PlayEffect("spellFX_MasterOfDisaster",  self, self, 0, 0, 0, FALSE );
 
 	AI_Output			(other, self, "DIA_Dragon_Undead_Hello_attack_15_00"); //Enough said. I shall chase you back under the rock from whence you crept, you monster.
-	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_attack_20_01"); //(laughs) You are not yet ready to defeat me. Only one brief moment and I shall have reached my goal.
+	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_attack_20_01"); //You are not yet ready to defeat me. Only one brief moment and I shall have reached my goal.
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_attack_20_02"); //Your bones will serve me to let the ill winds of death blow across the world.
 		
 	Npc_RemoveInvItems (other,ITAM_REVIVED_INNOSEYE,1);

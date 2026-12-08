@@ -151,7 +151,7 @@ FUNC VOID DIA_Wambo_Ramirez_Info()
 	AI_Output (self ,other,"DIA_Wambo_Ramirez_03_01"); //Oh? That Ramirez is a little rat. And he's no friend of mine. Never mind. Did you bring me anything?
 	AI_Output (other,self ,"DIA_Wambo_Ramirez_15_02"); //That depends on what it is you want.
 	AI_PlayAni (self, "T_SEARCH");
-	AI_Output (self ,other,"DIA_Wambo_Ramirez_03_03"); //(quietly) Okay, I'll tell you how it works. You pay 250 gold pieces. Then I won't be here at night.
+	AI_Output (self ,other,"DIA_Wambo_Ramirez_03_03"); //Okay, I'll tell you how it works. You pay 250 gold pieces. Then I won't be here at night.
 	AI_Output (self ,other,"DIA_Wambo_Ramirez_03_04"); //If you're too conspicuous anyway and I happen to be in the area, the deal is off.
 };
 //*************************************************************

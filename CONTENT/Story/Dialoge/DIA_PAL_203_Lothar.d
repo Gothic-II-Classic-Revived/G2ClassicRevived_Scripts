@@ -269,7 +269,7 @@ func void DIA_Lothar_WhoDragons_Info ()
 
 	if ((hero.guild != GIL_PAL)	&&	(hero.guild != GIL_KDF))
 	{
-		AI_Output (self, other, "DIA_Lothar_WhoDragons_01_02"); //(threatens) I warned him - just like you! But the lunatic just wouldn't stop getting on my nerves!
+		AI_Output (self, other, "DIA_Lothar_WhoDragons_01_02"); //I warned him - just like you! But the lunatic just wouldn't stop getting on my nerves!
 	};
 };	
 
@@ -291,7 +291,7 @@ func int DIA_Lothar_Regeln_Condition ()
 };
 func void DIA_Lothar_Regeln_Info ()
 {
-	AI_Output (other, self, "DIA_Lothar_Regeln_15_00"); //(little sigh) All right - explain the rules of the city to me!
+	AI_Output (other, self, "DIA_Lothar_Regeln_15_00"); //All right - explain the rules of the city to me!
 	AI_Output (self, other, "DIA_Lothar_Regeln_01_01"); //First: The honorable paladin Lord Hagen resides in the upper quarter, along with his troops.
 	AI_Output (self, other, "DIA_Lothar_Regeln_01_02"); //That is why access to the upper quarter is allowed only to honorable citizens.
 	AI_Output (self ,other, "DIA_Lothar_Add_01_04"); //Second: The town hall in the upper quarter is now the command post of the paladins. Only the paladins themselves and members of the militia have access to it.
@@ -449,7 +449,7 @@ func void DIA_Lothar_ToPaladins_Info ()
 	AI_Output (other, self, "DIA_Lothar_Add_15_30"); //What do I have to do to get armor like yours?
 	if (other.guild != GIL_MIL)
 	{
-		AI_Output (self ,other, "DIA_Lothar_Add_01_31"); //(ranting) What? You aren't even a member of the militia!
+		AI_Output (self ,other, "DIA_Lothar_Add_01_31"); //What? You aren't even a member of the militia!
 	};
 	if (Player_IsApprentice == APP_NONE)
 	{
@@ -457,7 +457,7 @@ func void DIA_Lothar_ToPaladins_Info ()
 	};
 	AI_Output (self ,other, "DIA_Lothar_Add_01_33"); //How can you even think of being allowed to wear the armor of a PALADIN?
 	AI_Output (self ,other, "DIA_Lothar_Add_01_34"); //Only a few militia soldiers, those who have performed extraordinary deeds, have been granted that honor so far.
-	AI_Output (self ,other, "DIA_Lothar_Add_01_35"); //(strictly) If you want to be a paladin, you have a long road ahead of you, my boy!
+	AI_Output (self ,other, "DIA_Lothar_Add_01_35"); //If you want to be a paladin, you have a long road ahead of you, my boy!
 };	
 
 // ***************************************************************
@@ -704,7 +704,7 @@ func void DIA_Lothar_OWRunning_Info ()
 	AI_Output (other, self, "DIA_Lothar_Add_15_55"); //Yes, I did...
 	AI_Output (self ,other, "DIA_Lothar_Add_01_56"); //Tell me this isn't true...
 	AI_Output (other, self, "DIA_Lothar_Add_15_57"); //He sent me to get him some proof...
-	AI_Output (self ,other, "DIA_Lothar_Add_01_58"); //Well then, good luck. (to himself) What a lunatic...
+	AI_Output (self ,other, "DIA_Lothar_Add_01_58"); //Well then, good luck. What a lunatic...
 	
 	AI_StopProcessInfos (self);
 };

@@ -286,7 +286,7 @@ func void DIA_Peck_WEAPON2_Info ()
 	else
 	{
 		AI_Output (self ,other,"DIA_Peck_Add_12_03"); //Good thing you asked. We got a few pretty good blades from Onar's mercenaries.
-		AI_Output (self ,other,"DIA_Peck_Add_12_04"); //They had no further use for them. (laughs dirty)
+		AI_Output (self ,other,"DIA_Peck_Add_12_04"); //They had no further use for them.
 		AI_Output (self ,other,"DIA_Peck_Add_12_05"); //Here, take it.
 		B_GiveInvItems (self, other, ItMw_Rubinklinge, 1); //50
 		

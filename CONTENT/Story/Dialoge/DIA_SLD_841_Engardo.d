@@ -63,7 +63,7 @@ func void DIA_Engardo_HALLO_Info ()
 	}
 	else if (Chance == 2)
 	{
-		AI_Output (self, other, "DIA_Engardo_HALLO_13_03"); //Is there anything wrong with your ears, or do you have a death wish? (callously) Well - it's too late now.
+		AI_Output (self, other, "DIA_Engardo_HALLO_13_03"); //Is there anything wrong with your ears, or do you have a death wish? Well - it's too late now.
 
 		AI_StopProcessInfos (self);
 		B_Attack (self, other, AR_KILL, 1);	

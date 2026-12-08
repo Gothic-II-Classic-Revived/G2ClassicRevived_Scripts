@@ -78,7 +78,7 @@ func void DIA_AmbientDementor_Info ()
 		{
 			if (Hlp_GetInstanceID(self) == Hlp_GetInstanceID(DragonIsle_Keymaster))
 				{
-						AI_Output			(self ,other, "DIA_AmbientDementor_19_01"); //(laughs) You came in order to challenge me and my work? You are doomed to fail.
+						AI_Output			(self ,other, "DIA_AmbientDementor_19_01"); //You came in order to challenge me and my work? You are doomed to fail.
 						AI_Output			(self ,other, "DIA_AmbientDementor_19_02"); //No one has ever succeeded in getting past my crypt. Turn back, for you too shall never reach the sacred Halls of Irdorath.
 				}
 				else

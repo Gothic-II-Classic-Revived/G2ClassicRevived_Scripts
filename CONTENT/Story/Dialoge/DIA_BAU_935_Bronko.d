@@ -40,7 +40,7 @@ func int DIA_Bronko_HALLO_Condition ()
 
 func void DIA_Bronko_HALLO_Info ()
 {
-	AI_Output			(self, other, "DIA_Bronko_HALLO_06_00"); //(fatherly) So, where are we headed, then?
+	AI_Output			(self, other, "DIA_Bronko_HALLO_06_00"); //So, where are we headed, then?
 	AI_Output			(other, self, "DIA_Bronko_HALLO_15_01"); //Are you the foreman here?
 
 	if (hero.guild == GIL_NONE)
@@ -74,7 +74,7 @@ func void DIA_Bronko_HALLO_hiergeld ()
 		{
 			B_GiveInvItems (other, self, ItMi_Gold, 5);						
 
-			AI_Output			(self, other, "DIA_Bronko_HALLO_hiergeld_06_01"); //(mischievously) Thank you. And have a nice day.
+			AI_Output			(self, other, "DIA_Bronko_HALLO_hiergeld_06_01"); //Thank you. And have a nice day.
 		
 			AI_StopProcessInfos (self);	 
 		}
@@ -263,7 +263,7 @@ func void DIA_Bronko_FLEISSIG_Info ()
 		}
 	else if (MIS_Sekob_Bronko_eingeschuechtert == LOG_SUCCESS)
 		{
-			AI_Output			(self, other, "DIA_Bronko_FLEISSIG_06_03"); //(fearfully) You won't go fetch those mercenaries, huh?
+			AI_Output			(self, other, "DIA_Bronko_FLEISSIG_06_03"); //You won't go fetch those mercenaries, huh?
 		};
 
 	if 	(

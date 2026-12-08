@@ -217,7 +217,7 @@ func int DIA_OUT_1033_FLUECHTLING_Tip2_Condition ()
 };
 func void DIA_OUT_1033_FLUECHTLING_Tip2_Info ()
 {
-	AI_Output			(self, other, "DIA_OUT_1033_FLUECHTLING_Tip2_07_00"); //(scared) What do you want from me?
+	AI_Output			(self, other, "DIA_OUT_1033_FLUECHTLING_Tip2_07_00"); //What do you want from me?
 	B_GivePlayerXP (XP_AmbientKap3);
 	
 	if (SCFoundMorgahard == FALSE)
@@ -231,14 +231,14 @@ func void DIA_OUT_1033_FLUECHTLING_Tip2_Info ()
 func void DIA_OUT_1033_FLUECHTLING_Tip2_Morgahard ()
 {
 	AI_Output			(other, self, "DIA_OUT_1033_FLUECHTLING_Tip2_Morgahard_15_00"); //Where is Morgahard, your leader?
-	AI_Output			(self, other, "DIA_OUT_1033_FLUECHTLING_Tip2_Morgahard_07_01"); //(scared) I don't want any trouble. Go to the landowner. He wanted to hide himself with the mercenaries. And now leave me alone.
+	AI_Output			(self, other, "DIA_OUT_1033_FLUECHTLING_Tip2_Morgahard_07_01"); //I don't want any trouble. Go to the landowner. He wanted to hide himself with the mercenaries. And now leave me alone.
 	AI_StopProcessInfos (self);
 };
 
 func void DIA_OUT_1033_FLUECHTLING_Tip2_Knast ()
 {
 	AI_Output			(other, self, "DIA_OUT_1033_FLUECHTLING_Tip2_Knast_15_00"); //The judge has sent me to bring you back.
-	AI_Output			(self, other, "DIA_OUT_1033_FLUECHTLING_Tip2_Knast_07_01"); //(screams) NO.
+	AI_Output			(self, other, "DIA_OUT_1033_FLUECHTLING_Tip2_Knast_07_01"); //NO.
 	AI_StopProcessInfos (self);
 	B_Attack (self, other, AR_SuddenEnemyInferno , 1);
 };

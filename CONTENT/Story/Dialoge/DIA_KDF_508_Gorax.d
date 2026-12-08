@@ -126,7 +126,7 @@ func void DIA_Gorax_GOLD_Info ()
 	
 	if (Npc_HasItems (other, ItMi_Gold) >= Summe_Kloster)
 	{
-		AI_Output (self, other, "DIA_Gorax_GOLD_14_01"); //(with anticipation) Ah - you're bringing your offering for Innos. That's good of you, my son.
+		AI_Output (self, other, "DIA_Gorax_GOLD_14_01"); //Ah - you're bringing your offering for Innos. That's good of you, my son.
 		AI_Output (self, other, "DIA_Gorax_GOLD_14_02"); //I shall use your offering for the best of the monastery as it pleases Innos.
 	
 		DIA_Gorax_GOLD_perm = TRUE; //WICHTIG
@@ -178,7 +178,7 @@ func void DIA_Addon_Gorax_DaronsStatue_Info ()
 	{
 		if (other.guild == GIL_NOV)
 		{
-			AI_Output	(self, other, "DIA_Addon_Gorax_DaronsStatue_14_01"); //(sighs) It is truly embarrassing that such a valuable piece is brought to us by an aspiring novice.
+			AI_Output	(self, other, "DIA_Addon_Gorax_DaronsStatue_14_01"); //It is truly embarrassing that such a valuable piece is brought to us by an aspiring novice.
 			AI_Output	(self, other, "DIA_Addon_Gorax_DaronsStatue_14_02"); //Nevertheless, this confirms your commitment to serve Innos.
 		
 			AI_Output	(self, other, "DIA_Addon_Gorax_DaronsStatue_14_03"); //I am very obliged to you, young novice.
@@ -577,7 +577,7 @@ func void DIA_Gorax_KILLPEDRO_Info ()
 	AI_Output			(self, other, "DIA_Gorax_KILLPEDRO_14_00"); //Wait, mercenary. I need to talk to you.
 	AI_Output			(other, self, "DIA_Gorax_KILLPEDRO_15_01"); //What do you want?
 	AI_Output			(self, other, "DIA_Gorax_KILLPEDRO_14_02"); //The monastery is facing a very delicate situation.
-	AI_Output			(self, other, "DIA_Gorax_KILLPEDRO_14_03"); //At the moment, everyone seems to mistrust everybody else. And then, this thing with Pedro, that's extremely... (gulps)
+	AI_Output			(self, other, "DIA_Gorax_KILLPEDRO_14_03"); //At the moment, everyone seems to mistrust everybody else. And then, this thing with Pedro, that's extremely...
 	AI_Output			(self, other, "DIA_Gorax_KILLPEDRO_14_04"); //I have an assignment for you from the highest authorities. You are not a member of the Brotherhood of the Fire, and therefore the only one here who can settle this matter for us.
 	AI_Output			(self, other, "DIA_Gorax_KILLPEDRO_14_05"); //But I must warn you. If I give you this assignment, you'll be bound to fulfill it, too. Once you know what it's about, you'll have no choice. Do you understand?
 	

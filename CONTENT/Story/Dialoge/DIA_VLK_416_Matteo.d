@@ -187,7 +187,7 @@ func void DIA_Matteo_LEATHER_Info ()
 	
 	if B_GiveInvItems (other, self, ItMi_Gold, REV_Value_LEATHER_H)
 	{	
-		AI_Output (self, other, "DIA_Matteo_LEATHER_09_01"); //You'll love it. (grins)
+		AI_Output (self, other, "DIA_Matteo_LEATHER_09_01"); //You'll love it.
 
 		CreateInvItems (self, ITAR_REVIVED_LEATHER_H, 1);
 		B_GiveInvItems (self, other, ITAR_REVIVED_LEATHER_H, 1);
@@ -259,14 +259,14 @@ FUNC INT DIA_Matteo_HelpMeToOV_Condition()
 FUNC VOID DIA_Matteo_HelpMeToOV_Info()
 {	
 	AI_Output (other, self, "DIA_Matteo_HelpMeToOV_15_00"); //Can you help me get into the upper quarter?
-	AI_Output (self, other, "DIA_Matteo_HelpMeToOV_09_01"); //(stunned) What? What are you going to do THERE?
+	AI_Output (self, other, "DIA_Matteo_HelpMeToOV_09_01"); //What? What are you going to do THERE?
 	AI_Output (other, self, "DIA_Matteo_HelpMeToOV_15_02"); //I've got an important message...
 	AI_Output (self, other, "DIA_Matteo_HelpMeToOV_09_03"); //Well, well...Have you tried getting past the guards?
 
 	if (Torwache_305.aivar[AIV_TalkedToPlayer] == TRUE)
 	{
-		AI_Output (other, self, "DIA_Matteo_HelpMeToOV_15_04"); //(bitter laugh) Oh man, forget it!
-		AI_Output (self, other, "DIA_Matteo_HelpMeToOV_09_05"); //(laughs) That's TYPICAL of those beggars!
+		AI_Output (other, self, "DIA_Matteo_HelpMeToOV_15_04"); //Oh man, forget it!
+		AI_Output (self, other, "DIA_Matteo_HelpMeToOV_09_05"); //That's TYPICAL of those beggars!
 	}
 	else
 	{
@@ -286,7 +286,7 @@ FUNC VOID DIA_Matteo_HelpMeToOV_Info()
 func void B_Matteo_Preis()
 {
 	AI_Output (self, other, "DIA_Matteo_HelpMeNow_09_01"); //It seems to be really important to you.
-	AI_Output (self, other, "DIA_Matteo_HelpMeNow_09_02"); //(slyly) The question is: HOW important is it to you?
+	AI_Output (self, other, "DIA_Matteo_HelpMeNow_09_02"); //The question is: HOW important is it to you?
 	AI_Output (other, self, "DIA_Matteo_HelpMeNow_15_03"); //What are you getting at?
 	AI_Output (self, other, "DIA_Matteo_HelpMeNow_09_04"); //I can help you - after all, I am one of the most influential people here.
 	AI_Output (self, other, "DIA_Matteo_HelpMeNow_09_05"); //But it'll cost you.
@@ -712,6 +712,6 @@ FUNC INT DIA_Matteo_Minenanteil_Condition()
 FUNC VOID DIA_Matteo_Minenanteil_Info()
 {	
 	AI_Output (other, self, "DIA_Matteo_Minenanteil_15_00"); //You've got some mining shares among your wares. Who sold them to you?
-	AI_Output (self, other, "DIA_Matteo_Minenanteil_09_01"); //(nervously) Mining shares? Oops. Where did they come from? No idea where I got them. Honestly, your honor.
+	AI_Output (self, other, "DIA_Matteo_Minenanteil_09_01"); //Mining shares? Oops. Where did they come from? No idea where I got them. Honestly, your honor.
 	B_GivePlayerXP (XP_Ambient);
 };	

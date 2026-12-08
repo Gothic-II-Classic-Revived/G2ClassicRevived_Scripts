@@ -50,7 +50,7 @@ func void DIA_Schwarzmagier_HELLO_wer ()
 func void DIA_Schwarzmagier_HELLO_hinterTor ()
 {
 	AI_Output			(other, self, "DIA_Schwarzmagier_HELLO_hinterTor_15_00"); //What's hidden behind that huge portal over there?
-	AI_Output			(self, other, "DIA_Schwarzmagier_HELLO_hinterTor_09_01"); //(laughs) My lord's chambers remain inaccessible to you. I shall give you no opportunity to open the gate.
+	AI_Output			(self, other, "DIA_Schwarzmagier_HELLO_hinterTor_09_01"); //My lord's chambers remain inaccessible to you. I shall give you no opportunity to open the gate.
 
 };
 func void DIA_Schwarzmagier_HELLO_schlaefer ()
@@ -78,12 +78,12 @@ func void DIA_Schwarzmagier_HELLO_meister ()
 	Wld_PlayEffect("spellFX_INCOVATION_RED",  self, self, 0, 0, 0, FALSE );
 	Wld_PlayEffect("FX_EarthQuake",  self, self, 0, 0, 0, FALSE );
 	AI_PlayAni (self,"T_PRACTICEMAGIC5");	
-	AI_Output			(self, other, "DIA_Schwarzmagier_HELLO_meister_09_00"); //(threatening) Enough of this drivel! I shall destroy you.
+	AI_Output			(self, other, "DIA_Schwarzmagier_HELLO_meister_09_00"); //Enough of this drivel! I shall destroy you.
 	AI_Output			(self, other, "DIA_Schwarzmagier_HELLO_meister_09_01"); //Your sight will fade and your spirit will vanish into the darkness.
 
 	if (Npc_HasItems (other,ItAm_Prot_BlackEye_Mis))
 	{
-	AI_Output			(other, self, "DIA_Schwarzmagier_HELLO_meister_15_02"); //(to himself) Without that soul summoning amulet, I'd have a serious problem now.
+	AI_Output			(other, self, "DIA_Schwarzmagier_HELLO_meister_15_02"); //Without that soul summoning amulet, I'd have a serious problem now.
 	}
 	else
 	{

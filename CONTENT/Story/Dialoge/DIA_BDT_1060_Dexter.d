@@ -91,7 +91,7 @@ func int DIA_Addon_Dexter_Boss_Condition ()
 func void DIA_Addon_Dexter_Boss_Info ()
 {
 	AI_Output	(other, self, "DIA_Addon_Dexter_Boss_15_00"); //Your boss? Who's that supposed to be?
-	AI_Output	(self, other, "DIA_Addon_Dexter_Boss_09_01"); //(laughs) Wouldn't you just love to know that? Yes, I can imagine.
+	AI_Output	(self, other, "DIA_Addon_Dexter_Boss_09_01"); //Wouldn't you just love to know that? Yes, I can imagine.
 	//AI_Output	(self, other, "DIA_Addon_Dexter_Boss_09_02"); //(serious) I don't see any reason why I should tell you.
 		AI_Output (self, other, "DIA_Dexter_Hallo_09_04");//But it's true. I gave my boys the wanted posters. I didn't have any other choice.
 		AI_Output (self, other, "DIA_Dexter_Hallo_09_05");//When I tried to escape from the Valley of Mines, the soldiers discovered me and drove me into a trap.
@@ -191,7 +191,7 @@ FUNC VOID DIA_Dexter_Vor_Info()
 {
 	AI_Output (other, self, "DIA_Dexter_Vor_15_00");//And what do you intend to do now? Kill me?
 	AI_Output (self, other, "DIA_Dexter_Vor_09_01");//Yeah. But you set us all free. That's why I'm giving you another chance. Beat it - disappear, make yourself invisible. Go and don't cross my path again.
-	AI_Output (self, other, "DIA_Addon_Dexter_Vor_09_02");//(menacing) It's better for you if you leave now.
+	AI_Output (self, other, "DIA_Addon_Dexter_Vor_09_02");//It's better for you if you leave now.
 	AI_Output (self, other, "DIA_Dexter_Vor_09_02");//If I see you around here again, I won't hesitate to kill you.
 	Dexter_NoMoreSmallTalk = TRUE;
 	AI_StopProcessInfos (self);
@@ -221,7 +221,7 @@ FUNC VOID DIA_Dexter_Kill_Info()
 {
 	if (Knows_Dexter == TRUE)
 	{
-		AI_Output (self, other, "DIA_Addon_Dexter_Add_09_02"); //(attacking) You asked for this...
+		AI_Output (self, other, "DIA_Addon_Dexter_Add_09_02"); //You asked for this...
 	}
 	else
 	{
@@ -262,7 +262,7 @@ FUNC INT DIA_Dexter_Kopf_Condition()
 FUNC VOID DIA_Dexter_Kopf_Info()
 {
 	AI_Output (other, self, "DIA_Addon_Dexter_Add_15_00"); //You want my head? Come and get it, then!
-	AI_Output (self, other, "DIA_Addon_Dexter_Add_09_01"); //(attacking) If that's what you want...
+	AI_Output (self, other, "DIA_Addon_Dexter_Add_09_01"); //If that's what you want...
 
 	DIA_Dexter_Kill_ENDE();
 };

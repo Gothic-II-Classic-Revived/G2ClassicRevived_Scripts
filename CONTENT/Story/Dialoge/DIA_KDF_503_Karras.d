@@ -58,7 +58,7 @@ func void DIA_Karras_Hello_Info ()
 	}
 	else
 	{
-		AI_Output			(self, other, "DIA_Karras_Hello_10_04"); //(mistrustful) What are you doing here?
+		AI_Output			(self, other, "DIA_Karras_Hello_10_04"); //What are you doing here?
 	};
 	
 };

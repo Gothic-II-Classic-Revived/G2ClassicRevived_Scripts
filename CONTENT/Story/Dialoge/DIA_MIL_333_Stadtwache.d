@@ -78,7 +78,7 @@ func void DIA_Mil_333_Stadtwache_FirstWarn_Info()
 	// ------ PETZMASTER LIGHT ------
 	if (B_GetGreatestPetzCrime(self) >= CRIME_ATTACK)
 	{
-		AI_Output (other, self,"DIA_Mil_333_Stadtwache_FirstWarn_15_01"); //(sighs) What is it?
+		AI_Output (other, self,"DIA_Mil_333_Stadtwache_FirstWarn_15_01"); //What is it?
 		AI_Output (self, other,"DIA_Mil_333_Stadtwache_FirstWarn_06_02"); //You know that only too well!
 	
 		if (B_GetGreatestPetzCrime(self) == CRIME_MURDER)
@@ -121,13 +121,13 @@ func void DIA_Mil_333_Stadtwache_FirstWarn_Info()
 				AI_Output (other, self,"DIA_Mil_333_Stadtwache_FirstWarn_15_11"); //But I'm planning to join the city guard!
 				AI_Output (self, other,"DIA_Mil_333_Stadtwache_FirstWarn_06_12"); //Hah! Don't make me laugh! Go to the other gate and try to sell that story to THEM.
 				AI_Output (other, self,"DIA_Mil_333_Stadtwache_FirstWarn_15_13"); //I've already been there - they sent me to you.
-				AI_Output (self, other,"DIA_Mil_333_Stadtwache_FirstWarn_06_14"); //(dirty laugh) Oh man! They're always sending us the cream of the crop...
+				AI_Output (self, other,"DIA_Mil_333_Stadtwache_FirstWarn_06_14"); //Oh man! They're always sending us the cream of the crop...
 			};
 		}
  	 	// ------ alle anderen Rüstungen ------
 		else 
 		{
-			AI_Output (other, self,"DIA_Mil_333_Stadtwache_FirstWarn_15_15"); //(calmly) What?
+			AI_Output (other, self,"DIA_Mil_333_Stadtwache_FirstWarn_15_15"); //What?
 			AI_Output (self, other,"DIA_Mil_333_Stadtwache_FirstWarn_06_16"); //Just wanted to have a look at you. Oh well, you seem to have some money. Go on in.
 			
 			self.aivar[AIV_PASSGATE] = TRUE;
@@ -242,7 +242,7 @@ func void DIA_Mil_333_Stadtwache_Bribe_Info()
 	
 	if (B_GiveInvItems (other, self, itmi_gold, 100))
 	{
-		AI_Output (self, other,"DIA_Mil_333_Stadtwache_Bribe_06_01"); //(greedily) 100 pieces of gold sounds fine. In you go, then.
+		AI_Output (self, other,"DIA_Mil_333_Stadtwache_Bribe_06_01"); //100 pieces of gold sounds fine. In you go, then.
 		
 		if (B_GetGreatestPetzCrime(self) >= CRIME_ATTACK)
 		{

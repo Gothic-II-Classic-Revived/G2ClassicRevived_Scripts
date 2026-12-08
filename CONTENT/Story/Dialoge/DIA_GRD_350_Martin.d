@@ -177,7 +177,7 @@ func void DIA_Addon_Martin_Farim_Info ()
 	AI_Output	(other, self, "DIA_Addon_Martin_Farim_15_02"); //You have a certain amount of influence up here with the paladins.
 	AI_Output	(other, self, "DIA_Addon_Martin_Farim_15_03"); //Farim needs your protection. He's willing to give you a part of his catch for it.
 	AI_Output	(self, other, "DIA_Addon_Martin_Farim_07_04"); //I see what you mean.
-	AI_Output	(self, other, "DIA_Addon_Martin_Farim_07_05"); //(disparagingly) Fish! As if I didn't have enough crap to deal with.
+	AI_Output	(self, other, "DIA_Addon_Martin_Farim_07_05"); //Fish! As if I didn't have enough crap to deal with.
 	AI_Output	(self, other, "DIA_Addon_Martin_Farim_07_06"); //Tell your pal he should come to me and tell me exactly what is up with the militia.
 	AI_Output	(self, other, "DIA_Addon_Martin_Farim_07_07"); //I'll take care of it.
 	
@@ -254,7 +254,7 @@ func void DIA_Addon_Martin_FromVatras_Info ()
 	AI_Output (other, self, "DIA_Addon_Martin_FromVatras_15_02"); //Says Vatras.
 	AI_Output (self, other, "DIA_Addon_Martin_FromVatras_07_03"); //Oh. What do you know about it?
 	AI_Output (other, self, "DIA_Addon_Martin_FromVatras_15_04"); //Not much, but I could find out more.
-	AI_Output (self, other, "DIA_Addon_Martin_FromVatras_07_05"); //(catching on) Ah, is that so...
+	AI_Output (self, other, "DIA_Addon_Martin_FromVatras_07_05"); //Ah, is that so...
 };	
 ///////////////////////////////////////////////////////////////////////
 //	Tell Me

@@ -38,7 +38,7 @@ func int DIA_Pepe_Hallo_Condition ()
 func void DIA_Pepe_Hallo_Info ()
 {
 	AI_Output (other, self, "DIA_Pepe_Hallo_15_00"); //What are you doing here?
-	AI_Output (self, other, "DIA_Pepe_Hallo_03_01"); //(bored) Guarding sheep! (sighs) And if possible, staying out of trouble.
+	AI_Output (self, other, "DIA_Pepe_Hallo_03_01"); //Guarding sheep! And if possible, staying out of trouble.
 	
 	if ((hero.guild != GIL_SLD)&&(hero.guild != GIL_DJG))
 	{
@@ -99,7 +99,7 @@ func void DIA_Pepe_WhyNotSLD_Info ()
 	AI_Output (self, other, "DIA_Pepe_WhyNotSLD_03_01"); //Yeah, I know. I should have done that. But I didn't, damnit.
 	AI_Output (self, other, "DIA_Pepe_WhyNotSLD_03_02"); //And now, with so many sheep gone, I'm afraid to tell anyone about it at all.
 	AI_Output (other, self, "DIA_Pepe_WhyNotSLD_15_03"); //But you just told ME...
-	AI_Output (self, other, "DIA_Pepe_WhyNotSLD_03_04"); //(irritated) I'm already regretting that, too.
+	AI_Output (self, other, "DIA_Pepe_WhyNotSLD_03_04"); //I'm already regretting that, too.
 };
 
 // ************************************************************
@@ -124,10 +124,10 @@ func int DIA_Pepe_KillWolves_Condition ()
 func void DIA_Pepe_KillWolves_Info ()
 {
 	AI_Output (other, self, "DIA_Pepe_KillWolves_15_00"); //What if I kill those wolves?
-	AI_Output (self, other, "DIA_Pepe_KillWolves_03_01"); //(mocking) You, by yourself? Ha ha. I don't believe it. I'd sooner trust my bellwether to do that.
+	AI_Output (self, other, "DIA_Pepe_KillWolves_03_01"); //You, by yourself? Ha ha. I don't believe it. I'd sooner trust my bellwether to do that.
 	AI_Output (other, self, "DIA_Pepe_KillWolves_15_02"); //Forget it. It was just a suggestion. I'll go over to the boys and see what THEY say about it...
-	AI_Output (self, other, "DIA_Pepe_KillWolves_03_03"); //(scared) Wait a minute. Okay, okay! Ehm... you're the greatest and you can take on a hundred wolves at once. No problem!
-	AI_Output (self, other, "DIA_Pepe_KillWolves_03_04"); //Mostly they lurk between the trees near the pasture. (incidentally) I think there were only four...
+	AI_Output (self, other, "DIA_Pepe_KillWolves_03_03"); //Wait a minute. Okay, okay! Ehm... you're the greatest and you can take on a hundred wolves at once. No problem!
+	AI_Output (self, other, "DIA_Pepe_KillWolves_03_04"); //Mostly they lurk between the trees near the pasture. I think there were only four...
 	
 	AI_StopProcessInfos (self);
 	
@@ -171,9 +171,9 @@ func void DIA_Pepe_KilledWolves_Info ()
 	&& (Npc_IsDead(PEPES_WolfJuvenile3))
 	&& (Npc_IsDead(PEPES_WolfJuvenile4))
 	{
-		AI_Output (self, other, "DIA_Pepe_KilledWolves_03_01"); //(amazed) You did it! Thank Innos!
+		AI_Output (self, other, "DIA_Pepe_KilledWolves_03_01"); //You did it! Thank Innos!
 		AI_Output (self, other, "DIA_Pepe_KilledWolves_03_02"); //But now I still don't know how to tell Onar that all those sheep are gone.
-		AI_Output (self, other, "DIA_Pepe_KilledWolves_03_03"); //(to himself) It's all that damn Bullco's fault!
+		AI_Output (self, other, "DIA_Pepe_KilledWolves_03_03"); //It's all that damn Bullco's fault!
 
 		MIS_Pepe_KillWolves = LOG_SUCCESS;
 		B_GivePlayerXP (XP_PepeWolves);

@@ -139,7 +139,7 @@ FUNC VOID DIA_Milten_DI_Rat_Info()
 func void DIA_Milten_DI_Rat_nein ()
 {
 	AI_Output			(other, self, "DIA_Milten_DI_Rat_nein_15_00"); //No.
-	AI_Output			(self, other, "DIA_Milten_DI_Rat_nein_03_01"); //(indignant) You are so... What will you do then if you encounter dragons here on the island?
+	AI_Output			(self, other, "DIA_Milten_DI_Rat_nein_03_01"); //You are so... What will you do then if you encounter dragons here on the island?
 	AI_Output			(self, other, "DIA_Milten_DI_Rat_nein_03_02"); //Haven't you gotten any wiser by now? We even have an alchemist's bench here, so we can reload the stupid thing.
 	AI_Output			(self, other, "DIA_Milten_DI_Rat_nein_03_03"); //And what are you doing? I can only hope your sloppiness doesn't cost us our heads.
 	Info_ClearChoices	(DIA_Milten_DI_Rat);
@@ -178,7 +178,7 @@ func int DIA_Milten_DI_PEDROTOT_Condition ()
 func void DIA_Milten_DI_PEDROTOT_Info ()
 {
 	AI_Output			(other, self, "DIA_Milten_DI_PEDROTOT_15_00"); //I found Pedro.
-	AI_Output			(self, other, "DIA_Milten_DI_PEDROTOT_03_01"); //(surprised) What? Where? Here on the island? Damn, but he is absolutely unbelievable.
+	AI_Output			(self, other, "DIA_Milten_DI_PEDROTOT_03_01"); //What? Where? Here on the island? Damn, but he is absolutely unbelievable.
 	AI_Output			(self, other, "DIA_Milten_DI_PEDROTOT_03_02"); //I really had no idea he was such a tough bastard.
 	B_GivePlayerXP (XP_Ambient);
 
@@ -538,7 +538,7 @@ FUNC VOID DIA_Milten_DI_UndeadDragonDead_Info()
 		{
 			AI_Output (self ,other,"DIA_Milten_DI_UndeadDragonDead_03_01"); //How do you always pull it off, hm?
 			AI_Output (other,self ,"DIA_Milten_DI_UndeadDragonDead_15_02"); //Damned if I know.
-			AI_Output (self ,other,"DIA_Milten_DI_UndeadDragonDead_03_03"); //(laughs) Are we ever going to get any peace? We've certainly deserved it.
+			AI_Output (self ,other,"DIA_Milten_DI_UndeadDragonDead_03_03"); //Are we ever going to get any peace? We've certainly deserved it.
 			
 			if (hero.guild == GIL_KDF)
 				{
@@ -546,7 +546,7 @@ FUNC VOID DIA_Milten_DI_UndeadDragonDead_Info()
 					AI_Output (self ,other,"DIA_Milten_DI_UndeadDragonDead_03_05"); //I'm thinking about founding my own academy and preaching our faith. But it could turn out otherwise.
 					AI_Output (self ,other,"DIA_Milten_DI_UndeadDragonDead_03_06"); //I have never regretted becoming a Magician of Fire. How do you feel about it?
 					AI_Output (other,self ,"DIA_Milten_DI_UndeadDragonDead_15_07"); //I'm not so sure.
-					AI_Output (self ,other,"DIA_Milten_DI_UndeadDragonDead_03_08"); //(laughs) Dry, as always. Hey, man. You just saved the world. Isn't that a reason to rejoice?
+					AI_Output (self ,other,"DIA_Milten_DI_UndeadDragonDead_03_08"); //Dry, as always. Hey, man. You just saved the world. Isn't that a reason to rejoice?
 					AI_Output (other,self ,"DIA_Milten_DI_UndeadDragonDead_15_09"); //Mmh. Maybe.
 				};		
 

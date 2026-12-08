@@ -78,7 +78,7 @@ func void DIA_Mil_310_Stadtwache_FirstWarn_Info()
 	// ------ PETZMASTER LIGHT ------
 	if (B_GetGreatestPetzCrime(self) >= CRIME_ATTACK)
 	{
-		AI_Output (other, self,"DIA_Mil_310_Stadtwache_FirstWarn_15_01"); //(sighs) What is it?
+		AI_Output (other, self,"DIA_Mil_310_Stadtwache_FirstWarn_15_01"); //What is it?
 		AI_Output (self, other,"DIA_Mil_310_Stadtwache_FirstWarn_07_02"); //You know exactly what!
 	
 		if (B_GetGreatestPetzCrime(self) == CRIME_MURDER)
@@ -138,7 +138,7 @@ func void DIA_Mil_310_Stadtwache_FirstWarn_Info()
 		// ------ alle anderen Rüstungen ------
 		else 
 		{
-			AI_Output (other, self,"DIA_Mil_310_Stadtwache_FirstWarn_15_18"); //(calmly) What?
+			AI_Output (other, self,"DIA_Mil_310_Stadtwache_FirstWarn_15_18"); //What?
 			if (hero.guild == GIL_PAL)
 			|| (hero.guild == GIL_KDF)
 			{
@@ -264,7 +264,7 @@ func void DIA_Mil_310_Stadtwache_Bribe_Info()
 	
 	if (B_GiveInvItems (other, self, itmi_gold, 100))
 	{
-		AI_Output (self, other,"DIA_Mil_310_Stadtwache_Bribe_07_01"); //(greedy) 100 gold pieces sounds good. In you go then.
+		AI_Output (self, other,"DIA_Mil_310_Stadtwache_Bribe_07_01"); //100 gold pieces sounds good. In you go then.
 		
 		if (B_GetGreatestPetzCrime(self) >= CRIME_ATTACK)
 		{
@@ -366,7 +366,7 @@ FUNC VOID DIA_Mil_310_Stadtwache_ZumSchmied_Info()
 	
 	if (Mil_310_Scheisse_erzaehlt == TRUE)
 	{
-		AI_Output (self, other,"DIA_Mil_310_Stadtwache_ZumSchmied_07_01"); //(angry) Oh? And why didn't you say so right away?
+		AI_Output (self, other,"DIA_Mil_310_Stadtwache_ZumSchmied_07_01"); //Oh? And why didn't you say so right away?
 		AI_Output (other, self,"DIA_Mil_310_Stadtwache_ZumSchmied_15_02"); //I was just curious how you would react.
 		AI_Output (self, other,"DIA_Mil_310_Stadtwache_ZumSchmied_07_03"); //What?! Try something like that with me again and I'll show you how I react to that kind of thing, you stupid yokel!
 	}
@@ -375,7 +375,7 @@ FUNC VOID DIA_Mil_310_Stadtwache_ZumSchmied_Info()
 		AI_Output (self, other,"DIA_Mil_310_Stadtwache_ZumSchmied_07_04"); //Okay, fine, in you go then.
 	};
 	
-	AI_Output (self, other,"DIA_Mil_310_Stadtwache_ZumSchmied_07_05"); //And if you see Lobart, you can tell him he should feed his sheep well, we're coming back to him shortly! (dirty laugh)
+	AI_Output (self, other,"DIA_Mil_310_Stadtwache_ZumSchmied_07_05"); //And if you see Lobart, you can tell him he should feed his sheep well, we're coming back to him shortly!
 
 	self.aivar[AIV_PASSGATE] = TRUE;
 	Stadtwache_333.aivar[AIV_PASSGATE] = TRUE; 	//Wache vom anderen Stadttor
@@ -426,7 +426,7 @@ FUNC VOID DIA_Addon_Mil_310_Stadtwache_Constantino_Info()
 		|| (Npc_HasItems (other, ItPl_Perm_Herb) > 0)
 		|| (Npc_HasItems (other, ItPl_Beet) > 0))
 	{
-		AI_Output (self, other,"DIA_Addon_Mil_310_Stadtwache_Constantino_07_01"); //(slyly) Really? Then you won't mind showing me what you've brought.
+		AI_Output (self, other,"DIA_Addon_Mil_310_Stadtwache_Constantino_07_01"); //Really? Then you won't mind showing me what you've brought.
 		
 		if 	((Npc_HasItems (other, ItPl_Mana_Herb_01) >= MinimumPassagePlants)
 			|| (Npc_HasItems (other, ItPl_Mana_Herb_02) >= MinimumPassagePlants)
@@ -440,7 +440,7 @@ FUNC VOID DIA_Addon_Mil_310_Stadtwache_Constantino_Info()
 			|| (Npc_HasItems (other, ItPl_Temp_Herb) >= MinimumPassagePlants)
 			|| (Npc_HasItems (other, ItPl_Perm_Herb) >= MinimumPassagePlants))
 		{
-			AI_Output (self, other,"DIA_Addon_Mil_310_Stadtwache_Constantino_07_02"); //(approving) Mmh. Looks good. All right. In you go. But don't cause any trouble, understood?
+			AI_Output (self, other,"DIA_Addon_Mil_310_Stadtwache_Constantino_07_02"); //Mmh. Looks good. All right. In you go. But don't cause any trouble, understood?
 
 			self.aivar[AIV_PASSGATE] = TRUE;
 			Stadtwache_333.aivar[AIV_PASSGATE] = TRUE; 	//Wache vom anderen Stadttor
@@ -588,7 +588,7 @@ func void DIA_Mil_310_Stadtwache_Paladine_NoDragons() //+1
 func void DIA_Mil_310_Stadtwache_Paladine_NoSomeone() //+2 --> weiter
 {
 	AI_Output (other, self,"DIA_Mil_310_Stadtwache_Paladine_NoSomeone_15_00"); //No - but I've been sent by someone who saw them.
-	AI_Output (self, other,"DIA_Mil_310_Stadtwache_Paladine_NoSomeone_07_01"); //(distrustful) WHO sent you?
+	AI_Output (self, other,"DIA_Mil_310_Stadtwache_Paladine_NoSomeone_07_01"); //WHO sent you?
 	
 	Info_ClearChoices (DIA_Mil_310_Stadtwache_Paladine);
 	Info_AddChoice    (DIA_Mil_310_Stadtwache_Paladine,"I don't have permission to tell you that.",DIA_Mil_310_Stadtwache_Paladine_CantTellYou);

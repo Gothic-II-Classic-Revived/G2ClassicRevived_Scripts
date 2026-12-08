@@ -329,7 +329,7 @@ FUNC INT DIA_Kjorn_AllDragonsDead_Condition()
 FUNC VOID DIA_Kjorn_AllDragonsDead_Info()
 {
 	AI_Output	(other,self ,"DIA_Kjorn_AllDragonsDead_15_00"); //I killed all the dragons!
-	AI_Output 	(self ,other,"DIA_Kjorn_AllDragonsDead_06_01"); //(laughs) Sure, and I'm a paladin.
+	AI_Output 	(self ,other,"DIA_Kjorn_AllDragonsDead_06_01"); //Sure, and I'm a paladin.
 	AI_Output 	(self ,other,"DIA_Kjorn_AllDragonsDead_06_02"); //You might have killed ONE, but all of them? Go find somebody else who will believe you.
 };
 

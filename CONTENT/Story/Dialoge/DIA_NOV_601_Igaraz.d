@@ -233,7 +233,7 @@ func int DIA_Igaraz_IMTHEMAN_Condition ()
 };
 func void DIA_Igaraz_IMTHEMAN_Info ()
 {
-	AI_Output (self, other, "DIA_Igaraz_IMTHEMAN_13_00"); //(proudly) It has happened. Innos has chosen me and I shall take part in the test of magic.
+	AI_Output (self, other, "DIA_Igaraz_IMTHEMAN_13_00"); //It has happened. Innos has chosen me and I shall take part in the test of magic.
 };
 ///////////////////////////////////////////////////////////////////////
 //	Info METOO
@@ -318,7 +318,7 @@ func int DIA_Igaraz_ADD_Condition ()
 func void DIA_Igaraz_ADD_Info ()
 {
 	AI_Output (other, self, "DIA_Igaraz_Add_15_00"); //Do you know anything about a 'living rock'?
-	AI_Output (self, other, "DIA_Igaraz_Add_13_01"); //(cackling) No! Did Serpentes give you this test?
+	AI_Output (self, other, "DIA_Igaraz_Add_13_01"); //No! Did Serpentes give you this test?
 	AI_Output (other, self, "DIA_Igaraz_Add_15_02"); //Yes, why?
 	AI_Output (self, other, "DIA_Igaraz_Add_13_03"); //I think I can imagine what he means...
 	AI_Output (self, other, "DIA_Igaraz_Add_13_04"); //You wouldn't be the first person to fail this test...
@@ -326,8 +326,8 @@ func void DIA_Igaraz_ADD_Info ()
 	AI_Output (self, other, "DIA_Igaraz_Add_13_06"); //Just keep following this path. After quite a while, you'll come to a river.
 	AI_Output (self, other, "DIA_Igaraz_Add_13_07"); //Just continue to follow the path up the mountain. It's got to be up there someplace.
 	AI_Output (self, other, "DIA_Igaraz_Add_13_08"); //When you come to a bridge, you've gone too far.
-	AI_Output (self, other, "DIA_Igaraz_Add_13_09"); //(laughs) IF you get that far in the first place...
-	AI_Output (self, other, "DIA_Igaraz_Add_13_10"); //That's all I'm going to tell you... (sarcastic) It's supposed to be your TEST after all!
+	AI_Output (self, other, "DIA_Igaraz_Add_13_09"); //IF you get that far in the first place...
+	AI_Output (self, other, "DIA_Igaraz_Add_13_10"); //That's all I'm going to tell you... It's supposed to be your TEST after all!
 };
 ///////////////////////////////////////////////////////////////////////
 //	Info Perm Prüfung 
@@ -488,7 +488,7 @@ FUNC INT DIA_Igaraz_TalkAboutBabo_Condition()
 FUNC VOID DIA_Igaraz_TalkAboutBabo_Info()
 {
 	AI_Output (other,self ,"DIA_Igaranz_TalkAboutBabo_15_00"); //We need to talk about Babo.
-	AI_Output (self ,other,"DIA_Igaranz_TalkAboutBabo_13_01"); //(reserved) Yes, what's wrong?
+	AI_Output (self ,other,"DIA_Igaranz_TalkAboutBabo_13_01"); //Yes, what's wrong?
 };
 
 //**************************************************************************
@@ -515,7 +515,7 @@ FUNC VOID DIA_Igaraz_BabosBelongings_Info()
 	AI_Output (other,self ,"DIA_Igaranz_BabosBelongings_15_00"); //You've got something which belongs to Babo.
 	AI_Output (self ,other,"DIA_Igaranz_BabosBelongings_13_01"); //What might that be?
 	AI_Output (other,self ,"DIA_Igaranz_BabosBelongings_15_02"); //A few papers. Babo would like them back.
-	AI_Output (self ,other,"DIA_Igaranz_BabosBelongings_13_03"); //(mocking) He would, wouldn't he. I can imagine. Unfortunately, I prefer to keep them, which brings us to a bit of a dilemma.
+	AI_Output (self ,other,"DIA_Igaranz_BabosBelongings_13_03"); //He would, wouldn't he. I can imagine. Unfortunately, I prefer to keep them, which brings us to a bit of a dilemma.
 };
 
 //**************************************************************************
@@ -540,7 +540,7 @@ FUNC INT DIA_Igaraz_WhereDocs_Condition()
 FUNC VOID DIA_Igaraz_WhereDocs_Info()
 {
 	AI_Output (other,self ,"DIA_Igaranz_WhereDocs_15_00"); //Where have you got the papers?
-	AI_Output (self ,other,"DIA_Igaranz_WhereDocs_13_01"); //(smugly) Well, of course I don't have them on me. I'm afraid I can't help you further.
+	AI_Output (self ,other,"DIA_Igaranz_WhereDocs_13_01"); //Well, of course I don't have them on me. I'm afraid I can't help you further.
 	AI_Output (other,self ,"DIA_Igaranz_WhereDocs_15_02"); //Where are they?
 	AI_Output (self ,other,"DIA_Igaranz_WhereDocs_13_03"); //I have them safely locked up. And you will never get the key from me.
 };
@@ -595,7 +595,7 @@ FUNC INT DIA_Igaraz_Price_Condition()
 FUNC VOID DIA_Igaraz_Price_Info()
 {
 	AI_Output (other,self ,"DIA_Igaranz_Price_15_00"); //How much do you want for the papers?
-	AI_Output (self ,other,"DIA_Igaranz_Price_13_01"); //(laughs) Ha, actually they're almost priceless. You very rarely see something like that here.
+	AI_Output (self ,other,"DIA_Igaranz_Price_13_01"); //Ha, actually they're almost priceless. You very rarely see something like that here.
 	AI_Output (self ,other,"DIA_Igaranz_Price_13_02"); //But I have no desire to wager my future against a few gold pieces.
 	AI_Output (self ,other,"DIA_Igaranz_Price_13_03"); //300 gold pieces and you can do what you like with the papers.
 };

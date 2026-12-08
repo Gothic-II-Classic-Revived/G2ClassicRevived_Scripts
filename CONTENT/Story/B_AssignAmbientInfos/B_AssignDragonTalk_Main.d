@@ -33,7 +33,7 @@ FUNC VOID DIA_DragonTalk_Main_1_Info()
 func void DIA_DragonTalk_Main_1_verbannen ()
 {
 	AI_Output			(other, self, "DIA_DragonTalk_MAIN_1_verbannen_15_00"); //What in the name of Innos must I do to ban you once again from the realms of humankind?
-	AI_Output			(self, other, "DIA_DragonTalk_MAIN_1_verbannen_20_01"); //(laughs) Before you can act, you must first understand the meaning of our congress.
+	AI_Output			(self, other, "DIA_DragonTalk_MAIN_1_verbannen_20_01"); //Before you can act, you must first understand the meaning of our congress.
 	AI_Output			(self, other, "DIA_DragonTalk_MAIN_1_verbannen_20_02"); //However, no one will disclose that to you of his own free will.
 	AI_Output			(self, other, "DIA_DragonTalk_MAIN_1_verbannen_20_03"); //The Eye alone could loosen our tongues and reveal to you our true goals.
 	AI_Output			(self, other, "DIA_DragonTalk_MAIN_1_verbannen_20_04"); //In any case, it will be of no use to you when you are dead.

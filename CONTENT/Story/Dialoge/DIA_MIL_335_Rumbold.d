@@ -103,7 +103,7 @@ func void DIA_Rumbold_HALLO_verschwindet ()
 {
 	AI_Output (other, self, "DIA_Rumbold_HALLO_verschwindet_15_00"); //I want you to disappear from here.
 	AI_Output (self, other, "DIA_Rumbold_HALLO_verschwindet_10_01"); //Well, well. So you want us to disappear.
-	AI_Output (self, other, "DIA_Rumbold_HALLO_verschwindet_10_02"); //(threatening) What'll happen if we don't go, hey?
+	AI_Output (self, other, "DIA_Rumbold_HALLO_verschwindet_10_02"); //What'll happen if we don't go, hey?
 
 	Info_ClearChoices	(DIA_Rumbold_HALLO);
 
@@ -140,7 +140,7 @@ func void DIA_Rumbold_HALLO_geld_ok ()
 {
 	AI_Output (other, self, "DIA_Rumbold_HALLO_geld_ok_15_00"); //Here's your money, and now scram.
 	B_GiveInvItems (other, self, ItMi_Gold, 65);
-	AI_Output (self, other, "DIA_Rumbold_HALLO_geld_ok_10_01"); //I don't care who pays for Bengar. Have a nice day. (to himself) Moron!
+	AI_Output (self, other, "DIA_Rumbold_HALLO_geld_ok_10_01"); //I don't care who pays for Bengar. Have a nice day. Moron!
 	
 	AI_StopProcessInfos (self);
 

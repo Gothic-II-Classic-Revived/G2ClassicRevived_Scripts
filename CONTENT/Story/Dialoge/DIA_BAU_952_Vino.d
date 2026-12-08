@@ -99,7 +99,7 @@ func void DIA_Vino_SeekWork_Info ()
 			{
 				AI_Output (other, self, "DIA_Vino_SeekWork_15_05"); //He offered to sell me some clean clothes cheap if I help out on the farm.
 				AI_Output (self, other, "DIA_Vino_SeekWork_05_06"); //Hmm. I don't have anything for you to do, but you can bring me and the boys something to drink.
-				AI_Output (self, other, "DIA_Vino_SeekWork_05_07"); //Fetch me a bottle of wine and I'll tell Lobart that you were a real help to us (laughs mockingly).
+				AI_Output (self, other, "DIA_Vino_SeekWork_05_07"); //Fetch me a bottle of wine and I'll tell Lobart that you were a real help to us.
 				
 				MIS_Vino_Wein = LOG_RUNNING;
 				
@@ -146,7 +146,7 @@ func void DIA_Vino_BringWine_Info ()
 {
 	AI_Output (other, self, "DIA_Vino_BringWine_15_00"); //Here's your wine.
 	B_GiveInvItems (other,self, itfo_wine, 1);
-	AI_Output (self, other, "DIA_Vino_BringWine_05_01"); //I'd better not ask where you got it from, eh? (laughs) Who cares?
+	AI_Output (self, other, "DIA_Vino_BringWine_05_01"); //I'd better not ask where you got it from, eh? Who cares?
 	if (!Npc_IsDead (Lobart))
 	{
 		AI_Output (self, other, "DIA_Vino_BringWine_05_02"); //Thanks, anyway.
@@ -357,7 +357,7 @@ func void DIA_Vino_Obesessed_Info ()
 	else
 	{
 	AI_Output			(other, self, "DIA_Vino_Obesessed_15_00"); //What's wrong?
-	AI_Output			(self, other, "DIA_Vino_Obesessed_05_01"); //(bellows) Damn, beat it. Otherwise, they'll kill me.
+	AI_Output			(self, other, "DIA_Vino_Obesessed_05_01"); //Damn, beat it. Otherwise, they'll kill me.
 	AI_StopProcessInfos (self);
 	DMT_Vino1.aivar[AIV_EnemyOverride] = FALSE;
 	DMT_Vino2.aivar[AIV_EnemyOverride] = FALSE;

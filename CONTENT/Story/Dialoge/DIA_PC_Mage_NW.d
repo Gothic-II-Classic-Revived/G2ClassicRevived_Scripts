@@ -89,9 +89,9 @@ FUNC VOID DIA_MiltenNW_KAP3_Hello_Info()
 {	
 	if (hero.guild == GIL_PAL)
 	{
-		AI_Output (self ,other,"DIA_MiltenNW_KAP3_Hello_03_00"); //(disbelieving) I can hardly believe it. Are you really a paladin now?
+		AI_Output (self ,other,"DIA_MiltenNW_KAP3_Hello_03_00"); //I can hardly believe it. Are you really a paladin now?
 		AI_Output (other,self ,"DIA_MiltenNW_KAP3_Hello_15_01"); //Obviously.
-		AI_Output (self ,other,"DIA_MiltenNW_KAP3_Hello_03_02"); //(euphoric) If someone like you is with the paladins, then Beliar's thugs had better watch out.
+		AI_Output (self ,other,"DIA_MiltenNW_KAP3_Hello_03_02"); //If someone like you is with the paladins, then Beliar's thugs had better watch out.
 		AI_Output (self ,other,"DIA_MiltenNW_KAP3_Hello_03_03"); //If you did in the Sleeper, that handful of orcs shouldn't be a problem.
 		AI_Output (other,self ,"DIA_MiltenNW_KAP3_Hello_15_04"); //This is not only about the orcs.
 		AI_Output (self ,other,"DIA_MiltenNW_KAP3_Hello_03_05"); //I know, but it's still good to have you on our side.
@@ -264,7 +264,7 @@ FUNC VOID DIA_MiltenNW_KAP3_Entry_Permit ()
 	B_GiveInvItems (other,self,ItWr_PermissionToWearInnosEye_MIS,1);
 	B_UseFakeScroll ();	
 	
-	AI_Output (self ,other,"DIA_MiltenNW_KAP3_Entry_Permit_03_02"); //(hesitantly) All right. Here's the key to the monastery. Pyrokar is in the church.
+	AI_Output (self ,other,"DIA_MiltenNW_KAP3_Entry_Permit_03_02"); //All right. Here's the key to the monastery. Pyrokar is in the church.
 	
 	CreateInvItems (self,ItKe_Innos_Mis,1);
 	B_GiveInvItems (self,other,ItKe_Innos_Mis,1); 

@@ -31,7 +31,7 @@ var int Parlan_Hammer; //damit es nur EINMAL kommt
 
 func void B_Parlan_HAMMER()
 {
-	AI_Output (self, other, "DIA_Parlan_HAMMER_05_00"); //(severely) Wait a moment, my son.
+	AI_Output (self, other, "DIA_Parlan_HAMMER_05_00"); //Wait a moment, my son.
 	AI_Output (self, other, "DIA_Parlan_HAMMER_05_01"); //Rumor has it that a valuable artifact has 'disappeared' from the sanctuary.
 	AI_Output (self, other, "DIA_Parlan_HAMMER_05_02"); //I do not even want to know more about it - I expect that it will return to its place.
 	
@@ -349,7 +349,7 @@ func void DIA_Parlan_WELCOME_Info ()
 {
 	AI_Output (self, other, "DIA_Parlan_WELCOME_05_00"); //Welcome, new novice, I am Parlan.
 	AI_Output (other, self, "DIA_Parlan_WELCOME_15_01"); //I am...
-	AI_Output (self, other, "DIA_Parlan_WELCOME_05_02"); //(interrupts)... a NOVICE. It is not important who you were before. Now you are a servant of Innos. That is all that matters.
+	AI_Output (self, other, "DIA_Parlan_WELCOME_05_02"); //... a NOVICE. It is not important who you were before. Now you are a servant of Innos. That is all that matters.
 	AI_Output (self, other, "DIA_Parlan_WELCOME_05_03"); //And with the acceptance into the Brotherhood of Fire, all of your previous transgressions will be forgiven.
 	AI_Output (self, other, "DIA_Parlan_WELCOME_05_04"); //May Innos bless this man, who places his life in his service, and wash away his sins.
 	AI_Output (other, self, "DIA_Parlan_WELCOME_15_05"); //And now?
@@ -765,7 +765,7 @@ func int DIA_Parlan_KNOWSJUDGE_Condition ()
 func void DIA_Parlan_KNOWSJUDGE_Info ()
 {
 	AI_Output (other, self, "DIA_Parlan_KNOWSJUDGE_15_00"); //I want to undergo the Test of Fire.
-	AI_Output (self, other, "DIA_Parlan_KNOWSJUDGE_05_01"); //What...? Hm... (insistently) Are you really serious?
+	AI_Output (self, other, "DIA_Parlan_KNOWSJUDGE_05_01"); //What...? Hm... Are you really serious?
 	AI_Output (other, self, "DIA_Parlan_KNOWSJUDGE_15_02"); //I insist.
 	AI_Output (self, other, "DIA_Parlan_KNOWSJUDGE_05_03"); //You are an exceptional novice. All right, if you are serious, then speak to Master Pyrokar.
 	
@@ -1319,9 +1319,9 @@ FUNC INT DIA_Parlan_DontDisturb_Condition()
 };
 FUNC VOID DIA_Parlan_DontDisturb_Info()
 {
-	AI_Output (self ,other,"DIA_Parlan_DontDisturb_05_00"); //(threatening) I do not like to repeat my self. Leave the novices alone.
+	AI_Output (self ,other,"DIA_Parlan_DontDisturb_05_00"); //I do not like to repeat my self. Leave the novices alone.
 	AI_Output (self ,other,"DIA_Parlan_DontDisturb_05_01"); //They are supposed to purify their spirits with physical labor and prepare themselves for life in the monastery.
-	AI_Output (self ,other,"DIA_Parlan_DontDisturb_05_02"); //(energetic) I will not tolerate further distractions!
+	AI_Output (self ,other,"DIA_Parlan_DontDisturb_05_02"); //I will not tolerate further distractions!
 	
 	Parlan_DontTalkToNovice = LOG_RUNNING;
 };
@@ -1369,7 +1369,7 @@ FUNC VOID DIA_Parlan_Kap3U4U5_PERM_Church()
 	AI_Output (other,self ,"DIA_Parlan_Kap3U4U5_PERM_Church_15_00"); //... the church?
 	//AI_Output (self ,other,"DIA_Parlan_Kap3U4U5_PERM_Church_05_01"); //Die Kirche ist das größte Gebäude im Kloster. Du kannst sie gar nicht übersehen.
 	AI_Output (self, other, "DIA_Parlan_Add_05_00"); //Lord Almighty! Has Innos stricken you blind?
-	AI_Output (self, other, "DIA_Parlan_Add_05_01"); //(cynically) Where is the church? Oh my, where could it possibly be?
+	AI_Output (self, other, "DIA_Parlan_Add_05_01"); //Where is the church? Oh my, where could it possibly be?
 };
 
 FUNC VOID DIA_Parlan_Kap3U4U5_PERM_Library()

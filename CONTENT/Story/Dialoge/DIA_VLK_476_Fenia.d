@@ -204,7 +204,7 @@ func int DIA_Fenia_OV_Condition ()
 func void DIA_Fenia_OV_Info ()
 {
 	AI_Output			(other, self, "DIA_Fenia_Infos_oberesViertel_15_00"); //Do you know anyone from the upper quarter?
-	AI_Output			(self, other, "DIA_Fenia_Infos_oberesViertel_17_01"); //(laughs) If I knew anyone up there I wouldn't be standing here, my boy.
+	AI_Output			(self, other, "DIA_Fenia_Infos_oberesViertel_17_01"); //If I knew anyone up there I wouldn't be standing here, my boy.
 };
 
 ///////////////////////////////////////////////////////////////////////

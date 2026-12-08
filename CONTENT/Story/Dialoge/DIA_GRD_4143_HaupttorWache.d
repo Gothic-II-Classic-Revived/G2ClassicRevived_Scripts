@@ -85,7 +85,7 @@ func void DIA_Haupttorwache_TOROEFFNEN_sicherheit ()
 	AI_Output			(other, self, "DIA_Haupttorwache_TOROEFFNEN_sicherheit_15_00"); //I'm worried about the safety of the castle.
 	AI_Output			(self, other, "DIA_Haupttorwache_TOROEFFNEN_sicherheit_13_01"); //So am I, all the time, believe me.
 	AI_Output			(self, other, "DIA_Haupttorwache_TOROEFFNEN_sicherheit_13_02"); //And since I am such a faithful guardian, Garond has finally entrusted the key to the gate room to me.
-	AI_Output			(self, other, "DIA_Haupttorwache_TOROEFFNEN_sicherheit_13_03"); //(proudly) That's a great responsibility. I shall guard it well. I had to swear that to Garond.
+	AI_Output			(self, other, "DIA_Haupttorwache_TOROEFFNEN_sicherheit_13_03"); //That's a great responsibility. I shall guard it well. I had to swear that to Garond.
 	AI_Output			(self, other, "DIA_Haupttorwache_TOROEFFNEN_sicherheit_13_04"); //Yes. Just imagine someone coming and simply pulling the lever to open the gate, and that rusty, old steel grating getting jammed.
 	AI_Output			(self, other, "DIA_Haupttorwache_TOROEFFNEN_sicherheit_13_05"); //Nobody could close the gate then. I mustn't think about what would happen next. It's a good thing no one knows that I have the key.
 	AI_StopProcessInfos (self);

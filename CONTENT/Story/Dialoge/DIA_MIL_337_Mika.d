@@ -233,7 +233,7 @@ func void DIA_Mika_UEBERLEGT_Info ()
 		}
 		else
 		{
-			AI_Output			(self, other, "DIA_Mika_UEBERLEGT_12_02"); //(angry) Come back when you have the money.
+			AI_Output			(self, other, "DIA_Mika_UEBERLEGT_12_02"); //Come back when you have the money.
 			AI_StopProcessInfos (self);	
 		};
 };
@@ -284,7 +284,7 @@ func void DIA_Mika_HILFE_Info ()
 func void DIA_Mika_HILFE_Akil ()
 {
 	AI_Output			(other, self, "DIA_Mika_HILFE_Akil_15_00"); //The farmer Akil is under attack by mercenaries.
-	AI_Output			(self, other, "DIA_Mika_HILFE_Akil_12_01"); //(agitated) What? Those riff-raff are hanging around on Akil's farm? Then let's not waste any time. Follow me.
+	AI_Output			(self, other, "DIA_Mika_HILFE_Akil_12_01"); //What? Those riff-raff are hanging around on Akil's farm? Then let's not waste any time. Follow me.
 
 	AI_StopProcessInfos (self);
 	self.aivar[AIV_PARTYMEMBER] = TRUE;

@@ -79,7 +79,7 @@ FUNC INT DIA_Ramirez_Zeichen_Condition()
 FUNC VOID DIA_Ramirez_Zeichen_Info()
 {
 	AI_PlayAni (other, "T_YES");
-	AI_Output (self, other, "DIA_Ramirez_Zeichen_14_00");//Well, well, you know the sign. (yawns) I'm impressed.
+	AI_Output (self, other, "DIA_Ramirez_Zeichen_14_00");//Well, well, you know the sign. I'm impressed.
 };
 
 //////////////////////////////////////////////////////////////////////
@@ -111,7 +111,7 @@ FUNC VOID DIA_Ramirez_Hallo_Info()
 	&& (Join_Thiefs == FALSE) 
 	{
 		AI_Output (self, other, "DIA_Ramirez_Hallo_14_00");//Have you lost your way? I don't think this is the right place for you.
-		AI_Output (self, other, "DIA_Ramirez_Hallo_14_01");//If anything happens to you here, no one's going to help you. So be careful. (broad grin)
+		AI_Output (self, other, "DIA_Ramirez_Hallo_14_01");//If anything happens to you here, no one's going to help you. So be careful.
 	};
 	if  (Join_Thiefs == TRUE)  
 	{

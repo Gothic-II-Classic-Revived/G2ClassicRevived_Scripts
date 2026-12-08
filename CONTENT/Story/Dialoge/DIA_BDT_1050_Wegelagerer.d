@@ -56,12 +56,12 @@ func void DIA_Landstreicher_HALLO_wer ()
 	AI_Output			(self, other, "DIA_Landstreicher_HALLO_wo_09_01"); //He ran up that way like lightning.
 	AI_Output			(self, other, "DIA_Landstreicher_HALLO_wer_09_01"); //He looked like one of those brainy novices from the monastery back there.
 	AI_Output			(self, other, "DIA_Landstreicher_HALLO_wer_09_02"); //You can say what you like, but somehow those guys aren't quite right in the head.
-	AI_Output			(self, other, "DIA_Landstreicher_HALLO_wer_09_03"); //Just look at their silly clothes. I wouldn't want to be caught in the street at night in those. (laughs)
+	AI_Output			(self, other, "DIA_Landstreicher_HALLO_wer_09_03"); //Just look at their silly clothes. I wouldn't want to be caught in the street at night in those.
 
 	if (hero.guild == GIL_KDF)
 	{
 		AI_Output			(other, self, "DIA_Landstreicher_HALLO_wer_vorsicht_15_00"); //Be careful what you say. I used to be a novice in the monastery myself.
-		AI_Output			(self, other, "DIA_Landstreicher_HALLO_wer_vorsicht_09_01"); //(laughs) You poor swine. That certainly explains a few things.
+		AI_Output			(self, other, "DIA_Landstreicher_HALLO_wer_vorsicht_09_01"); //You poor swine. That certainly explains a few things.
 		AI_Output			(self, other, "DIA_Landstreicher_HALLO_wer_vorsicht_09_02"); //No offense. Be on your way. You're a busy man, don't let me keep you.
 	};
 	

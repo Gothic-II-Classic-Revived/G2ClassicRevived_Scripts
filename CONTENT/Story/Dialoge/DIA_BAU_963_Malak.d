@@ -422,7 +422,7 @@ func void DIA_Malak_Heilung_Info ()
 
 	if (DIA_Malak_Heilung_oneTime == FALSE)
 	{
-	AI_Output			(self, other, "DIA_Malak_Heilung_08_01"); //(weepy) I just want to go home. I'll go back to Bengar. I hope he's still alive.
+	AI_Output			(self, other, "DIA_Malak_Heilung_08_01"); //I just want to go home. I'll go back to Bengar. I hope he's still alive.
 
 		B_NpcClearObsessionByDMT (self);
 		Npc_ExchangeRoutine	(self,"Start");
@@ -515,7 +515,7 @@ func void DIA_Malak_BACKTOBENGAR_Info ()
 	AI_Output			(other, self, "DIA_Malak_BACKTOBENGAR_15_02"); //I've hired a mercenary. He will keep an eye on the farm.
 	AI_Output			(self, other, "DIA_Malak_BACKTOBENGAR_08_03"); //That's different, of course. But wait a minute. Who's paying the guy, then?
 	AI_Output			(other, self, "DIA_Malak_BACKTOBENGAR_15_04"); //That's my problem.
-	AI_Output			(self, other, "DIA_Malak_BACKTOBENGAR_08_05"); //(inquisitive) Mmh. No chance to say no, eh?
+	AI_Output			(self, other, "DIA_Malak_BACKTOBENGAR_08_05"); //Mmh. No chance to say no, eh?
 	
 	Info_AddChoice	(DIA_Malak_BACKTOBENGAR, "No.", DIA_Malak_BACKTOBENGAR_los );
 	};

@@ -184,7 +184,7 @@ func void DIA_Fester_Together_Join()
 {
 	AI_Output (other, self, "DIA_Fester_Together_Join_15_00"); //I want to join you!
 	AI_Output (self, other, "DIA_Fester_Together_Join_08_01"); //Oh, so that's the way it is. You want to prove how good you are ..
-	AI_Output (self, other, "DIA_Fester_Together_Join_08_02"); //(cunningly) All right, let's attack the beasts together.
+	AI_Output (self, other, "DIA_Fester_Together_Join_08_02"); //All right, let's attack the beasts together.
 	Fester_Choice = FC_Join;
 	Info_ClearChoices (DIA_Fester_Together);
 };
@@ -193,7 +193,7 @@ func void DIA_Fester_Together_Gold()
 {
 		
 	AI_Output (other, self, "DIA_Fester_Together_Gold_15_00"); //I want to see some gold!
-	AI_Output (self, other, "DIA_Fester_Together_Gold_08_01"); //(laughs) You bastard! You want to take advantage of my situation, huh?
+	AI_Output (self, other, "DIA_Fester_Together_Gold_08_01"); //You bastard! You want to take advantage of my situation, huh?
 	AI_Output (self, other, "DIA_Fester_Together_Gold_08_02"); //Either I pay you, or I bite the dust.
 	AI_Output (self, other, "DIA_Fester_Together_Gold_08_03"); //All right. I can pay you 50 gold pieces - that's all I have.
 	Fester_Choice = FC_Gold;

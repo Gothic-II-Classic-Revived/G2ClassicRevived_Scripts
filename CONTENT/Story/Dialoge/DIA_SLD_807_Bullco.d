@@ -200,13 +200,13 @@ func void DIA_Bullco_WontLeave_Info ()
 
 	if (self.aivar[AIV_DefeatedByPlayer] == FALSE)
 	{
-		AI_Output (self, other, "DIA_Bullco_WontLeave_06_01"); //(sighs) I guess we're going to have to discuss this again.
+		AI_Output (self, other, "DIA_Bullco_WontLeave_06_01"); //I guess we're going to have to discuss this again.
 		AI_StopProcessInfos (self);
 		B_Attack (self, other, AR_NONE, 1);		
 	}
 	else
 	{
-		AI_Output (self, other, "DIA_Bullco_WontLeave_06_02"); //(grouchy) Yeah, yeah, go tell it to someone who cares.
+		AI_Output (self, other, "DIA_Bullco_WontLeave_06_02"); //Yeah, yeah, go tell it to someone who cares.
 		Bullco_scharf = FALSE;
 		AI_StopProcessInfos (self);
 	};
@@ -247,9 +247,9 @@ func void DIA_Bullco_PepesSchafe_Info ()
 	AI_Output (self, other, "DIA_Bullco_PepesSchafe_06_05"); //What are you getting at?
 	AI_Output (other, self, "DIA_Bullco_PepesSchafe_15_06"); //If you keep getting on my nerves, I'll se to it that you are made to pay for the sheep.
 	AI_Output (other, self, "DIA_Bullco_PepesSchafe_15_07"); //So if you're at all interested in your pay, leave me alone from now on!
-	AI_Output (self, other, "DIA_Bullco_PepesSchafe_06_08"); //(furious) You, you...
-	AI_Output (other, self, "DIA_Bullco_PepesSchafe_15_09"); //(calmly) Yes?
-	AI_Output (self, other, "DIA_Bullco_PepesSchafe_06_10"); //(to himself) Wretched little lowlife...
+	AI_Output (self, other, "DIA_Bullco_PepesSchafe_06_08"); //You, you...
+	AI_Output (other, self, "DIA_Bullco_PepesSchafe_15_09"); //Yes?
+	AI_Output (self, other, "DIA_Bullco_PepesSchafe_06_10"); //Wretched little lowlife...
 	
 	Bullco_scharf = FALSE;
 	B_GivePlayerXP (XP_Ambient);

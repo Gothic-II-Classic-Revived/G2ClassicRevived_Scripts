@@ -116,7 +116,7 @@ FUNC VOID DIA_Alvares_ATTACK_Kerle()
 {
 	AI_Output (other, self, "DIA_Alvares_ATTACK_Kerle_15_00"); //Who are you guys - a pair of jokers?
 	AI_Output (self, other, "DIA_Alvares_ATTACK_Kerle_11_01"); //You got it. I'm still going to laugh when you're lying face down in the mud.
-	AI_Output (self, other, "DIA_Alvares_ATTACK_Kerle_11_02"); //(calls) Engardo, let's get started! You grab the farmer - I'm going to take care of this clown!
+	AI_Output (self, other, "DIA_Alvares_ATTACK_Kerle_11_02"); //Engardo, let's get started! You grab the farmer - I'm going to take care of this clown!
 	
 	AlvaresStartAttack();
 };
@@ -166,7 +166,7 @@ func int DIA_Alvares_Schluss_Condition ()
 func void DIA_Alvares_Schluss_Info ()
 {
 	AI_Output (self, other, "DIA_Alvares_Schluss_11_00"); //You had your chance. But you don't seem to want to listen to reason.
-	AI_Output (self, other, "DIA_Alvares_Schluss_11_01"); //All right - so I'm going to kill you now. (calls) Engardo, let's do them in!
+	AI_Output (self, other, "DIA_Alvares_Schluss_11_01"); //All right - so I'm going to kill you now. Engardo, let's do them in!
 
 	AlvaresStartAttack();
 };

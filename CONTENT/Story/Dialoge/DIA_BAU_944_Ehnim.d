@@ -388,7 +388,7 @@ func void DIA_Ehnim_MoleRatFett_was_Fett_habenwill_ja ()
 				
 				if (Npc_IsDead(Vino) == FALSE)
 					{
-						AI_Output			(self, other, "DIA_Ehnim_MoleRatFett_was_Fett_habenwill_ja_12_02"); //(to himself) Oh dear. Vino's going to kill me.
+						AI_Output			(self, other, "DIA_Ehnim_MoleRatFett_was_Fett_habenwill_ja_12_02"); //Oh dear. Vino's going to kill me.
 					};					
 			}
 			else
@@ -426,7 +426,7 @@ func void DIA_Ehnim_MoleRatFett_was_Fett_habenwill_zuviel ()
 func void DIA_Ehnim_MoleRatFett_was_Fett_habenwill_zuviel_immernoch ()
 {
 	AI_Output			(other, self, "DIA_Ehnim_MoleRatFett_was_immernoch_15_00"); //That's still too much.
-	AI_Output			(self, other, "DIA_Ehnim_MoleRatFett_was_immernoch_12_01"); //(angry) Then forget about it. Have a nice day.
+	AI_Output			(self, other, "DIA_Ehnim_MoleRatFett_was_immernoch_12_01"); //Then forget about it. Have a nice day.
 	AI_StopProcessInfos (self);
 };
 

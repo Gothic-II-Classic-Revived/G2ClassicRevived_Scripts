@@ -63,7 +63,7 @@ func void DIA_Dar_Hallo_Ja()
 	AI_Output (other, self, "DIA_Dar_Hallo_Ja_15_02"); //Where did you get the stuff?
 	CreateInvItem (self, ITMI_REVIVED_JOINT_REGULAR);
 	B_UseItem (self, ITMI_REVIVED_JOINT_REGULAR);
-	AI_Output (self, other, "DIA_Dar_Hallo_Ja_03_03"); //(grins) I have my sources.
+	AI_Output (self, other, "DIA_Dar_Hallo_Ja_03_03"); //I have my sources.
 	Info_ClearChoices (DIA_Dar_Hallo);	
 };
 
@@ -103,7 +103,7 @@ FUNC VOID DIA_Dar_PERM_Info()
 	if (Dar_LostAgainstCipher == TRUE)
 	&& (Dar_einmal == FALSE)
 	{
-		AI_Output (self, other, "DIA_Dar_PERM_03_01"); //(sarcastic) Sometimes I let some vengeful swampweed junkies beat me up..
+		AI_Output (self, other, "DIA_Dar_PERM_03_01"); //Sometimes I let some vengeful swampweed junkies beat me up..
 		Dar_einmal = TRUE;
 	}
 		else //DEFAULT
@@ -168,9 +168,9 @@ FUNC INT DIA_Dar_DuDieb_Condition()
 FUNC VOID DIA_Dar_DuDieb_Info()
 {
 	AI_Output (other, self, "DIA_Dar_DuDieb_15_00"); //Cipher told me that someone stole a package of swampweed from him...
-	AI_Output (self, other, "DIA_Dar_DuDieb_03_01"); //(laughs subdued and moronically)
+	AI_Output (self, other, "DIA_Dar_DuDieb_03_01"); //
 	AI_Output (other, self, "DIA_Dar_DuDieb_15_02"); //Would you know anything about that?
-	AI_Output (self, other, "DIA_Dar_DuDieb_03_03"); //(very short) No.
+	AI_Output (self, other, "DIA_Dar_DuDieb_03_03"); //No.
 	
 	Dar_Verdacht = TRUE;
 };
@@ -201,7 +201,7 @@ FUNC INT DIA_Dar_WoPaket_Condition()
 
 FUNC VOID DIA_Dar_WoPaket_Info()
 {
-	AI_Output (other, self, "DIA_Dar_WoPaket_15_00"); //(threatens) Where's the package?
+	AI_Output (other, self, "DIA_Dar_WoPaket_15_00"); //Where's the package?
 		
 	if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_LOST)
 	{	
@@ -440,7 +440,7 @@ func void DIA_Dar_ORCRING_Info ()
 func void DIA_Dar_ORCRING_necken ()
 {
 	AI_Output			(other, self, "DIA_Dar_ORCRING_necken_15_00"); //Tough guy? You?
-	AI_Output			(self, other, "DIA_Dar_ORCRING_necken_03_01"); //(angry) Oh, come on, shut up. Who are you anyway?
+	AI_Output			(self, other, "DIA_Dar_ORCRING_necken_03_01"); //Oh, come on, shut up. Who are you anyway?
 	
 		if ((hero.guild == GIL_MIL) || (hero.guild == GIL_PAL))
 		{
@@ -506,7 +506,7 @@ func void DIA_Dar_ORCRING_wie ()
 func void DIA_Dar_ORCRING_no ()
 {
 	AI_Output			(other, self, "DIA_Dar_ORCRING_no_15_00"); //That doesn't concern me.
-	AI_Output			(self, other, "DIA_Dar_ORCRING_no_03_01"); //(angry) Of course not. I'd have been amazed.
+	AI_Output			(self, other, "DIA_Dar_ORCRING_no_03_01"); //Of course not. I'd have been amazed.
 	Info_ClearChoices	(DIA_Dar_ORCRING);
 };
 

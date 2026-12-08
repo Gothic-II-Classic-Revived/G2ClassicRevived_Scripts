@@ -119,7 +119,7 @@ FUNC VOID DIA_Jesper_Hallo_Willkommen()
 FUNC VOID DIA_Jesper_Hallo_Umgelegt()
 {
 	AI_Output (other, self,"DIA_Jesper_Hallo_Umgelegt_15_00");//I've done in Attila. He had the key to the sewers on him.
-	AI_Output (self, other,"DIA_Jesper_Hallo_Umgelegt_09_01");//(disbelieving) YOU killed Attila?! (scornfully) So what, he was a lousy dog anyway.
+	AI_Output (self, other,"DIA_Jesper_Hallo_Umgelegt_09_01");//YOU killed Attila?! So what, he was a lousy dog anyway.
 	AI_Output (self, other,"DIA_Jesper_Hallo_Umgelegt_09_02");//But I'll tell you something. If you attack me, I'll kill you.
 	
 	Info_ClearChoices (DIA_Jesper_Hallo);
@@ -129,12 +129,12 @@ FUNC VOID DIA_Jesper_Hallo_Umgelegt()
 FUNC VOID DIA_Jesper_Hallo_Was()
 {
 	AI_Output (other, self,"DIA_Jesper_Hallo_Was_15_00");//What are you doing here in this dark, dank hole?
-	AI_Output (self, other,"DIA_Jesper_Hallo_Was_09_01");//(growls) I live here. One more stupid question and I'll cut a design in your hide.
+	AI_Output (self, other,"DIA_Jesper_Hallo_Was_09_01");//I live here. One more stupid question and I'll cut a design in your hide.
 };
 FUNC VOID DIA_Jesper_Hallo_Anfuehrer()
 {
 	AI_Output (other, self,"DIA_Jesper_Hallo_Anfuehrer_15_00");//Take me to your leader.
-	AI_Output (self, other,"DIA_Jesper_Hallo_Anfuehrer_09_01");//(laughs dirtily) HA - my leader? I'm sure Cassia will want to talk to you.
+	AI_Output (self, other,"DIA_Jesper_Hallo_Anfuehrer_09_01");//HA - my leader? I'm sure Cassia will want to talk to you.
 	AI_Output (self, other,"DIA_Jesper_Hallo_Anfuehrer_09_02");//Go ahead - and don't try to fool me.
 	AI_StopProcessInfos (self);
 	Npc_ExchangeRoutine (self,"START");
@@ -309,7 +309,7 @@ FUNC VOID DIA_Jesper_Bogen_Info()
 	AI_Output (other, self, "DIA_Jesper_Bogen_15_00");//Say, would you know anything about Bosper's bow?
 	AI_Output (self, other, "DIA_Jesper_Bogen_09_01");//You mean the bow from the bowyer? Yeah, I've got it packed somewhere up front in a chest.
 	AI_Output (self, other, "DIA_Jesper_Bogen_09_02");//But there's rats scurrying around there. You can fetch it, if the critters don't bother you.
-	AI_Output (self, other, "DIA_Jesper_Bogen_09_03");//Oh, well of course the chest is locked. You just have to break into it. (grins) Hopefully, you still have lock picks.
+	AI_Output (self, other, "DIA_Jesper_Bogen_09_03");//Oh, well of course the chest is locked. You just have to break into it. Hopefully, you still have lock picks.
 	
 	Wld_InsertNpc (Giant_Rat, "NW_CITY_KANAL_ROOM_01_01");	
 	Wld_InsertNpc (Giant_Rat, "NW_CITY_KANAL_ROOM_01_02");	
@@ -339,7 +339,7 @@ FUNC INT DIA_Jesper_Tuer_Condition()
 FUNC VOID DIA_Jesper_Tuer_Info()
 {
 	AI_Output (other, self, "DIA_Jesper_Tuer_15_00");//What's behind that locked door?
-	AI_Output (self, other, "DIA_Jesper_Tuer_09_01");//(grins) Behind that is the chest - the chest of the master lock picker. Fingers.
+	AI_Output (self, other, "DIA_Jesper_Tuer_09_01");//Behind that is the chest - the chest of the master lock picker. Fingers.
 	AI_Output (self, other, "DIA_Jesper_Tuer_09_02");//He put such an unbelievably complicated lock on it that, till now, no one has been able to open it.
 	AI_Output (self, other, "DIA_Jesper_Tuer_09_03");//Unfortunately, he got nabbed - they tossed him through the Barrier, where he probably died.
 	AI_Output (self, other, "DIA_Jesper_Tuer_09_04");//But if you want to try opening the chest, here's the key to the room.

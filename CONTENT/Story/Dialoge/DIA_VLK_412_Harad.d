@@ -41,7 +41,7 @@ func int DIA_Harad_Hallo_Condition ()
 };
 func void DIA_Harad_Hallo_Info ()
 {
-	AI_Output (self, other, "DIA_Harad_Hallo_12_00"); //(grumpy) What do you want?
+	AI_Output (self, other, "DIA_Harad_Hallo_12_00"); //What do you want?
 };
 
 // *****************************************************
@@ -137,7 +137,7 @@ func int DIA_Harad_OrcRunning_Condition ()
 func void DIA_Harad_OrcRunning_Info ()
 {
 	AI_Output (other, self, "DIA_Harad_OrcRunning_15_00"); //Let's talk again about that orc thing...
-	AI_Output (self, other, "DIA_Harad_OrcRunning_12_01"); //(brusque) What?
+	AI_Output (self, other, "DIA_Harad_OrcRunning_12_01"); //What?
 	
 	Info_ClearChoices (DIA_Harad_OrcRunning);	
 	Info_AddChoice (DIA_Harad_OrcRunning, "Your orc is as good as dead!", DIA_Harad_OrcRunning_Done);
@@ -155,7 +155,7 @@ func void DIA_Harad_OrcRunning_TooHard()
 	};
 	AI_Output (self, other, "DIA_Harad_OrcRunning_TooHard_12_02"); //Nevertheless, you have to prove to me that you have the courage to fight.
 	AI_Output (other, self, "DIA_Harad_OrcRunning_TooHard_15_03"); //So couldn't it be something slightly smaller?
-	AI_Output (self, other, "DIA_Harad_OrcRunning_TooHard_12_04"); //Hm - (considering) Hakon, the weapons dealer in the marketplace, told me that he was attacked by bandits a few days ago.
+	AI_Output (self, other, "DIA_Harad_OrcRunning_TooHard_12_04"); //Hm - Hakon, the weapons dealer in the marketplace, told me that he was attacked by bandits a few days ago.
 	AI_Output (self, other, "DIA_Harad_OrcRunning_TooHard_12_05"); //The bastards are said to be roaming around somewhere outside the east gate.
 	AI_Output (self, other, "DIA_Harad_OrcRunning_TooHard_12_06"); //Those cowardly rogues shouldn't be terribly bright.
 	AI_Output (self, other, "DIA_Harad_OrcRunning_TooHard_12_07"); //Hunt the bastards down! Every single one of them. Then I'll know that we can use you here in the city.

@@ -140,7 +140,7 @@ FUNC VOID DIA_SLD_7_STANDARD_Info()
 			}
 			else
 			{
-				AI_Output (self,other,"DIA_SLD_7_STANDARD_07_02"); //Not much, here with us. But ask in the city, I think they're running out of grub. (laughs)
+				AI_Output (self,other,"DIA_SLD_7_STANDARD_07_02"); //Not much, here with us. But ask in the city, I think they're running out of grub.
 			};
 		}
 		else

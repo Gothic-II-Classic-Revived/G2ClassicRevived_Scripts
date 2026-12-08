@@ -74,7 +74,7 @@ func void DIA_Pedro_DI_YOU_Info ()
 func void DIA_Pedro_DI_YOU_grund ()
 {
 	AI_Output			(other, self, "DIA_Pedro_DI_YOU_grund_15_00"); //Give me just one reason why I should believe you.
-	AI_Output			(self, other, "DIA_Pedro_DI_YOU_grund_09_01"); //(pleading) Let me live. I can also give you information that will help you to get out of here again. You have to listen to me.
+	AI_Output			(self, other, "DIA_Pedro_DI_YOU_grund_09_01"); //Let me live. I can also give you information that will help you to get out of here again. You have to listen to me.
 
 };
 var int PedroDI_Flee;
@@ -93,7 +93,7 @@ func void DIA_Pedro_DI_YOU_tot ()
 func void DIA_Pedro_DI_YOU_Serpentes ()
 {
 	AI_Output			(other, self, "DIA_Pedro_DI_YOU_Serpentes_15_00"); //Serpentes gave me the order to kill you, and as a matter of principle, I do what I am told.
-	AI_Output			(self, other, "DIA_Pedro_DI_YOU_Serpentes_09_01"); //(pleading) Please, no. You can't do that. I could still be of great use to you. You have to see that.
+	AI_Output			(self, other, "DIA_Pedro_DI_YOU_Serpentes_09_01"); //Please, no. You can't do that. I could still be of great use to you. You have to see that.
 
 	B_GivePlayerXP (XP_Pedro_SerpentesMission);
 	MIS_Gorax_KillPedro = LOG_SUCCESS;	//Joly: bei erfolgreicher Mission in folgenden Dialogen muss heiﬂen; if ((Npc_IsDead(PedroDI)) && (MIS_Gorax_KillPedro == LOG_SUCCESS))
@@ -103,7 +103,7 @@ func void DIA_Pedro_DI_YOU_Serpentes ()
 func void DIA_Pedro_DI_YOU_verschon ()
 {
 	AI_Output			(other, self, "DIA_Pedro_DI_YOU_verschon_15_00"); //Tell me what you know, then.
-	AI_Output			(self, other, "DIA_Pedro_DI_YOU_verschon_09_01"); //(relieved) Yes, of course. I'll tell you everything you want to know. Under one condition. You have to get me off of this accursed island, do you hear?
+	AI_Output			(self, other, "DIA_Pedro_DI_YOU_verschon_09_01"); //Yes, of course. I'll tell you everything you want to know. Under one condition. You have to get me off of this accursed island, do you hear?
 	
 	Info_ClearChoices	(DIA_Pedro_DI_YOU);
 	Info_AddChoice	(DIA_Pedro_DI_YOU, "I don't have to do a thing. I'm going to kill you now.", DIA_Pedro_DI_YOU_tot );

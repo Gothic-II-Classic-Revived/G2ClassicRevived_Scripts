@@ -150,7 +150,7 @@ func void DIA_Hakon_Paladine_Info ()
 	AI_Output (self ,other,"DIA_Hakon_Add_12_08"); //Yes! Those guys are ruining my business!
 	AI_Output (self ,other,"DIA_Hakon_Add_12_09"); //All you can buy in this entire town is a short sword, at most.
 	AI_Output (self ,other,"DIA_Hakon_Add_12_10"); //They've helped themselves to anything that's longer than a foot and a half.
-	AI_Output (self ,other,"DIA_Hakon_Add_12_11"); //(sarcastically) In return, I now get to live in the hotel free of charge - ha!
+	AI_Output (self ,other,"DIA_Hakon_Add_12_11"); //In return, I now get to live in the hotel free of charge - ha!
 };
 
 // ********************************************************
@@ -212,7 +212,7 @@ func void DIA_Hakon_HaradBandits_Info ()
 	AI_Output (other, self,"DIA_Hakon_Add_15_18"); //Harad told me about the attack by bandits...
 	AI_Output (self ,other,"DIA_Hakon_Add_12_19"); //Oh? And?
 	AI_Output (other, self,"DIA_Hakon_Add_15_20"); //He'll give me his approval to be accepted as an apprentice if I hunt down the bandits.
-	AI_Output (self ,other,"DIA_Hakon_Add_12_21"); //(laughs) Good old Harad. That must be his way of saying he's sorry that he can't produce any weapons for me at the moment.
+	AI_Output (self ,other,"DIA_Hakon_Add_12_21"); //Good old Harad. That must be his way of saying he's sorry that he can't produce any weapons for me at the moment.
 };
 
 ///////////////////////////////////////////////////////////////////////
@@ -277,7 +277,7 @@ func void DIA_Hakon_Wieviel_Info ()
 	
 	if (Npc_KnowsInfo (other, DIA_Hakon_HaradBandits))
 	{
-		AI_Output (self ,other,"DIA_Hakon_Add_12_25"); //(slyly) You want to get in Harad's good books, don't you?
+		AI_Output (self ,other,"DIA_Hakon_Add_12_25"); //You want to get in Harad's good books, don't you?
 		AI_Output (self ,other,"DIA_Hakon_Add_12_26"); //I don't think I should have to pay you for this...
 	}
 	else
@@ -375,8 +375,8 @@ func void DIA_Hakon_Success_Info ()
 	
 	AI_Output (other, self, "DIA_Hakon_Success_15_00"); //I took care of the bandits.
 	AI_Output (self ,other,"DIA_Hakon_Add_12_27"); //Really? Anyone could say that. Do you have proof?
-	AI_Output (other, self,"DIA_Hakon_Add_15_28"); //(sighs) Should I go back and cut off their heads?
-	AI_Output (self ,other,"DIA_Hakon_Add_12_29"); //(hastily) No - I don't think that will be necessary. I believe you.
+	AI_Output (other, self,"DIA_Hakon_Add_15_28"); //Should I go back and cut off their heads?
+	AI_Output (self ,other,"DIA_Hakon_Add_12_29"); //No - I don't think that will be necessary. I believe you.
 	AI_Output (self, other, "DIA_Hakon_Success_12_01"); //You have done the merchants and the city a great service.
 	
 	if (Npc_KnowsInfo (other, DIA_Hakon_HaradBandits))

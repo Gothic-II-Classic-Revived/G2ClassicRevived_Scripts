@@ -149,7 +149,7 @@ FUNC VOID DIA_Gritta_WantsMoney_Continue03 ()
 FUNC VOID DIA_Gritta_WantsMoney_WhereMoney ()
 {
 	AI_Output (other,self ,"DIA_Gritta_WantsMoney_WhereMoney_15_00"); //Cut it out. Where's the gold?
-	AI_Output (self ,other,"DIA_Gritta_WantsMoney_WhereMoney_16_01"); //(defiantly) But I don't have the gold, I'm only a poor widow!
+	AI_Output (self ,other,"DIA_Gritta_WantsMoney_WhereMoney_16_01"); //But I don't have the gold, I'm only a poor widow!
 	
 	Info_ClearChoices (DIA_Gritta_WantsMoney);
 	Info_AddChoice (DIA_Gritta_WantsMoney,"Fork over the dough, or I'll slug you one!",DIA_Gritta_WantsMoney_BeatUp);
@@ -161,8 +161,8 @@ FUNC VOID DIA_Gritta_WantsMoney_EnoughStuff ()
 	AI_Output (other,self ,"DIA_Gritta_WantsMoney_EnoughStuff_15_00"); //Then we'll simply sell a few of your togs. I'm sure you've still got a bunch of stuff in your closet...
 	AI_Output (self ,other,"DIA_Gritta_WantsMoney_EnoughStuff_16_01"); //How dare you, uncouth lout! All right, here, take the gold.
 	B_GiveInvItems (self,other,ItMi_Gold, 100); 
-	AI_Output (other,self ,"DIA_Gritta_WantsMoney_EnoughStuff_15_02"); //(grins) See, that wasn't so hard.
-	AI_Output (self ,other,"DIA_Gritta_WantsMoney_EnoughStuff_16_03"); //(tartly) And now will you please leave my house.
+	AI_Output (other,self ,"DIA_Gritta_WantsMoney_EnoughStuff_15_02"); //See, that wasn't so hard.
+	AI_Output (self ,other,"DIA_Gritta_WantsMoney_EnoughStuff_16_03"); //And now will you please leave my house.
 	
 	Gritta_GoldGiven = TRUE;
 	
@@ -180,8 +180,8 @@ func VOID DIA_Gritta_WantsMoney_IWillPay ()
 };
 FUNC VOID DIA_Gritta_WantsMoney_BeatUp ()
 {
-	AI_Output (other,self ,"DIA_Gritta_WantsMoney_BeatUp_15_00"); //(menacing) Fork over the dough, or I'll slug you one!
-	AI_Output (self ,other,"DIA_Gritta_WantsMoney_BeatUp_16_01"); //(defiantly) You're nothing but a common thug. Go ahead, draw your weapon, and I'll call the guards!
+	AI_Output (other,self ,"DIA_Gritta_WantsMoney_BeatUp_15_00"); //Fork over the dough, or I'll slug you one!
+	AI_Output (self ,other,"DIA_Gritta_WantsMoney_BeatUp_16_01"); //You're nothing but a common thug. Go ahead, draw your weapon, and I'll call the guards!
 	
 	Gritta_Threatened = TRUE;
 	

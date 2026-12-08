@@ -96,7 +96,7 @@ FUNC VOID DIA_Canthar_PersonalCRIMES_Info()
 	// ------ ich habe Spieler besiegt ODER keiner wurde besiegt ------
 	else // FIGHT_WON oder FIGHT_CANCEL
 	{
-		AI_Output (self, other,"DIA_Canthar_PersonalCRIMES_09_01"); //(mocking) Did you think you could defeat me that easily?
+		AI_Output (self, other,"DIA_Canthar_PersonalCRIMES_09_01"); //Did you think you could defeat me that easily?
 	};
 	
 	AI_Output (self, other,"DIA_Canthar_PersonalCRIMES_09_02"); //Either you make amends for this, or I shall see to it that you bitterly regret your deed!
@@ -164,9 +164,9 @@ FUNC VOID DIA_Canthar_Hallo_Info()
 		AI_Output	(self, other,"DIA_Canthar_Hallo_09_00"); //Who do we have here then?
 		AI_Output	(self, other,"DIA_Canthar_Hallo_09_01"); //You are on your way to the city - am I not right?
 		AI_Output	(other, self,"DIA_Canthar_Hallo_15_02"); //Maybe.
-		AI_Output	(self, other,"DIA_Canthar_Hallo_09_03"); //Hm! (snorts) You look like a fugitive! All fugitives are headed for the city.
+		AI_Output	(self, other,"DIA_Canthar_Hallo_09_03"); //Hm! You look like a fugitive! All fugitives are headed for the city.
 		AI_Output	(self, other,"DIA_Canthar_Hallo_09_04"); //You could even be a former convict from the mining colony.
-		AI_Output	(self, other,"DIA_Canthar_Hallo_09_05"); //(hastily) I don't care where you come from. But I believe I have an interesting offer for you...
+		AI_Output	(self, other,"DIA_Canthar_Hallo_09_05"); //I don't care where you come from. But I believe I have an interesting offer for you...
 		
 		Canthar_GotMe = TRUE;
 	}
@@ -201,7 +201,7 @@ func void DIA_Canthar_Hallo_NoBauer()
 {
 	AI_Output	(other, self,"DIA_Canthar_Hallo_NoBauer_15_00"); //Do I look like a farmer?
 	AI_Output	(self, other,"DIA_Canthar_Hallo_NoBauer_09_01"); //Just like a farmer. But you don't talk like one!
-	AI_Output	(self, other,"DIA_Canthar_Hallo_NoBauer_09_02"); //(pondering) If I am not entirely mistaken, I have an interesting offer for you...
+	AI_Output	(self, other,"DIA_Canthar_Hallo_NoBauer_09_02"); //If I am not entirely mistaken, I have an interesting offer for you...
 	
 	Canthar_GotMe = TRUE;
 	
@@ -244,7 +244,7 @@ FUNC VOID DIA_Canthar_WhatOffer_Info()
 		}
 		else
 		{
-			AI_Output (self, other,"DIA_Canthar_WhatOffer_09_02"); //(ironic) If you are as 'convincing' with the guards at the gate as you are with me, they will never let you into the city.
+			AI_Output (self, other,"DIA_Canthar_WhatOffer_09_02"); //If you are as 'convincing' with the guards at the gate as you are with me, they will never let you into the city.
 		};
 		
 		AI_Output (self, other,"DIA_Canthar_WhatOffer_09_03"); //I can help you get into the city.
@@ -274,7 +274,7 @@ FUNC VOID DIA_Canthar_WhatOffer_Info()
 func void DIA_Canthar_WhatOffer_Strings()
 {
 	AI_Output (other, self,"DIA_Canthar_WhatOffer_Strings_15_00"); //There must be a catch to this...
-	AI_Output (self, other,"DIA_Canthar_WhatOffer_Strings_09_01"); //(exaggerated) No. No catch. You will merely owe me a favor.
+	AI_Output (self, other,"DIA_Canthar_WhatOffer_Strings_09_01"); //No. No catch. You will merely owe me a favor.
 };
 
 func void DIA_Canthar_WhatOffer_HowYouIn()
@@ -286,7 +286,7 @@ func void DIA_Canthar_WhatOffer_HowYouIn()
 func void DIA_Canthar_WhatOffer_Price()
 {
 	AI_Output (other, self,"DIA_Canthar_WhatOffer_Price_15_00"); //What do you want for your pass?
-	AI_Output (self, other,"DIA_Canthar_WhatOffer_Price_09_01"); //(pleased) I KNEW you were the right man!
+	AI_Output (self, other,"DIA_Canthar_WhatOffer_Price_09_01"); //I KNEW you were the right man!
 	AI_Output (self, other,"DIA_Canthar_WhatOffer_Price_09_02"); //Listen. You will get the pass from me - now.
 	AI_Output (other, self,"DIA_Canthar_WhatOffer_Price_15_03"); //Just like that?
 	AI_Output (self, other,"DIA_Canthar_WhatOffer_Price_09_04"); //Just so. BUT: If I meet you in the city, you owe me a favor.
@@ -678,7 +678,7 @@ FUNC VOID DIA_Canthar_Pay_Ja()
 {
 	AI_Output (other, self, "DIA_Canthar_Pay_Ja_15_00"); //All right, I'll pay up, you leave me no choice.
 	B_GiveInvItems (other, self, Itmi_Gold,Canthar_Gold);
-	AI_Output (self, other, "DIA_Canthar_Pay_Ja_09_01"); //(grins) Good. Then I shall see to it that your reputation with the merchants rises once again.
+	AI_Output (self, other, "DIA_Canthar_Pay_Ja_09_01"); //Good. Then I shall see to it that your reputation with the merchants rises once again.
 	
 	Canthar_Sperre = FALSE;
 	Canthar_Pay = TRUE; 

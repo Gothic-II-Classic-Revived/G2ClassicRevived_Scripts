@@ -44,7 +44,7 @@ func int DIA_Serpentes_NOTALK_Condition ()
 };
 func void DIA_Serpentes_NOTALK_Info ()
 {
-	AI_Output (self, other, "DIA_Serpentes_NOTALK_10_00"); //(scolding) You dare to address me, novice? Return to your work.
+	AI_Output (self, other, "DIA_Serpentes_NOTALK_10_00"); //You dare to address me, novice? Return to your work.
 	
 	Info_ClearChoices (DIA_Serpentes_NOTALK);
 	Info_AddChoice 	  (DIA_Serpentes_NOTALK,"I was just going (END)",DIA_Serpentes_NOTALK_EXIT);
@@ -53,7 +53,7 @@ func void DIA_Serpentes_NOTALK_Info ()
 FUNC VOID DIA_Serpentes_NOTALK_QUESTION()
 {
 	AI_Output (other, self, "DIA_Serpentes_NOTALK_QUESTION_15_00"); //I've got one more question...
-	AI_Output (self, other, "DIA_Serpentes_NOTALK_QUESTION_10_01"); //(furiously) You do not seem to want to understand. I decide when I see fit to talk to you. Who do you think you are?
+	AI_Output (self, other, "DIA_Serpentes_NOTALK_QUESTION_10_01"); //You do not seem to want to understand. I decide when I see fit to talk to you. Who do you think you are?
 	AI_Output (self, other, "DIA_Serpentes_NOTALK_QUESTION_10_02"); //And now get back to work!
 	
 	AI_StopProcessInfos (self);
@@ -114,8 +114,8 @@ func int DIA_Serpentes_YOURSTORY_Condition ()
 func void DIA_Serpentes_YOURSTORY_Info ()
 {
 	AI_Output (other, self, "DIA_Serpentes_YOURSTORY_15_00"); //I heard that you passed the Test of Fire.
-	AI_Output (self, other, "DIA_Serpentes_YOURSTORY_10_01"); //(smugly) In all humility, I can tell you this. Everyone else who has attempted this is dead.
-	AI_Output (self, other, "DIA_Serpentes_YOURSTORY_10_02"); //(condescendingly) You really should not attempt to take this test. Your spirit is weak. Better to serve in the monastery and perhaps you will be chosen in a few years.
+	AI_Output (self, other, "DIA_Serpentes_YOURSTORY_10_01"); //In all humility, I can tell you this. Everyone else who has attempted this is dead.
+	AI_Output (self, other, "DIA_Serpentes_YOURSTORY_10_02"); //You really should not attempt to take this test. Your spirit is weak. Better to serve in the monastery and perhaps you will be chosen in a few years.
 	AI_Output (other, self, "DIA_Serpentes_YOURSTORY_15_03"); //I am going to pass the test.
 	AI_Output (self, other, "DIA_Serpentes_YOURSTORY_10_04"); //If it is the will of Innos, then you shall. But if not - then you will fail.
 };
@@ -181,7 +181,7 @@ func int DIA_Serpentes_NOIDEA_Condition ()
 func void DIA_Serpentes_NOIDEA_Info ()
 {
 	AI_Output (other, self, "DIA_Serpentes_NOIDEA_15_00"); //Living rock...? What kind of a creature would that be?
-	AI_Output (self, other, "DIA_Serpentes_NOIDEA_10_01"); //I have told you everything. (mockingly) Or do you find this test too difficult?
+	AI_Output (self, other, "DIA_Serpentes_NOIDEA_10_01"); //I have told you everything. Or do you find this test too difficult?
 	AI_Output (self, other, "DIA_Serpentes_NOIDEA_10_02"); //Now you will learn what it means to take the Test of Fire - I will answer no more of your questions.
 	AI_StopProcessInfos (self);
 };
@@ -212,7 +212,7 @@ func int DIA_Serpentes_NOHELP_Condition ()
 };
 func void DIA_Serpentes_NOHELP_Info ()
 {
-	AI_Output (self, other, "DIA_Serpentes_NOHELP_10_00"); //(contemptibly) Go and carry out your task, novice!
+	AI_Output (self, other, "DIA_Serpentes_NOHELP_10_00"); //Go and carry out your task, novice!
 	AI_StopProcessInfos (self);
 };
 ///////////////////////////////////////////////////////////////////////
@@ -246,7 +246,7 @@ func void DIA_Serpentes_SUCCESS_Info ()
 	
 	if (Npc_IsDead (garwig))
 	{
-		AI_Output (self, other, "DIA_Serpentes_SUCCESS_10_02"); //(triumphantly) But now you have betrayed yourself! It was you who killed Garwig!
+		AI_Output (self, other, "DIA_Serpentes_SUCCESS_10_02"); //But now you have betrayed yourself! It was you who killed Garwig!
 		AI_Output (self, other, "DIA_Serpentes_SUCCESS_10_03"); //RECEIVE THE PUNISHMENT FOR THE MURDER OF A SERVANT OF INNOS!!!
 		
 		AI_StopProcessInfos (self);
@@ -254,7 +254,7 @@ func void DIA_Serpentes_SUCCESS_Info ()
 	}
 	else 
 	{
-		AI_Output (self, other, "DIA_Serpentes_SUCCESS_10_04"); //(regretfully) Nevertheless, I must admit that you have fulfilled the task I have given you.
+		AI_Output (self, other, "DIA_Serpentes_SUCCESS_10_04"); //Nevertheless, I must admit that you have fulfilled the task I have given you.
 	};
 	if (Npc_HasItems (other, ITMW_REVIVED_2H_HAMMER_HOLY) >= 1)
 	{
@@ -396,7 +396,7 @@ func void DIA_Serpentes_MinenAnteile_Info ()
 
 	if (hero.guild == GIL_KDF)
 	{
-		AI_Output			(other, self, "DIA_Serpentes_MinenAnteile_15_01"); //(sighs) And that is?
+		AI_Output			(other, self, "DIA_Serpentes_MinenAnteile_15_01"); //And that is?
 		AI_Output			(self, other, "DIA_Serpentes_MinenAnteile_10_02"); //Now that you belong to the Brotherhood of Fire, you must also fulfill the duties that come with being one of us.
 		AI_Output			(self, other, "DIA_Serpentes_MinenAnteile_10_03"); //The church is not only concerned with the affairs of magic - it is also the final authority in the administration of justice, as you know.
 		AI_Output			(self, other, "DIA_Serpentes_MinenAnteile_10_04"); //The latest case brought before opens up a bottomless abyss and must be dealt with once and for all.
@@ -425,7 +425,7 @@ func void DIA_Serpentes_MinenAnteile_miliz ()
 func void DIA_Serpentes_MinenAnteile_nein ()
 {
 	AI_Output			(other, self, "DIA_Serpentes_MinenAnteile_nein_15_00"); //I've got enough on my plate as it is. Go find somebody else.
-	AI_Output			(self, other, "DIA_Serpentes_MinenAnteile_nein_10_01"); //(angrily) That is outrageous. You will never reach the upper circles of magic if you are not willing to do the Brotherhood a service.
+	AI_Output			(self, other, "DIA_Serpentes_MinenAnteile_nein_10_01"); //That is outrageous. You will never reach the upper circles of magic if you are not willing to do the Brotherhood a service.
 	AI_Output			(self, other, "DIA_Serpentes_MinenAnteile_nein_10_02"); //I hereby reprimand you. I hope this will not happen again - else it will go badly with you.
 	AI_StopProcessInfos (self);
 };

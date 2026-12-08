@@ -75,7 +75,7 @@ func void DIA_Maleth_Hallo_Info ()
 			};
 		};
 
-	AI_Output (self, other, "DIA_Maleth_Hallo_08_07"); //(distrustful) What do you want here?
+	AI_Output (self, other, "DIA_Maleth_Hallo_08_07"); //What do you want here?
 };
 
 ///////////////////////////////////////////////////////////////////////
@@ -387,7 +387,7 @@ func void DIA_Maleth_PROBLEME_beidir ()
 func void DIA_Maleth_PROBLEME_schafe ()
 {
 	AI_Output			(other, self, "DIA_Maleth_PROBLEME_schafe_15_00"); //How are your sheep?
-	AI_Output			(self, other, "DIA_Maleth_PROBLEME_schafe_08_01"); //(angry) As if that would interest you at all. You have other problems.
+	AI_Output			(self, other, "DIA_Maleth_PROBLEME_schafe_08_01"); //As if that would interest you at all. You have other problems.
 	Info_AddChoice	(DIA_Maleth_PROBLEME, "My problems? What would you know about that?", DIA_Maleth_PROBLEME_schafe_probleme );
 
 };
@@ -398,12 +398,12 @@ func void DIA_Maleth_PROBLEME_schafe_probleme ()
 	
 		if ((hero.guild == GIL_MIL) || (hero.guild == GIL_PAL))
 		{
-			AI_Output			(self, other, "DIA_Maleth_PROBLEME_schafe_probleme_08_01"); //(brusque) Do you belong to the city guard or not? Then do something about these black-robed bastards.
+			AI_Output			(self, other, "DIA_Maleth_PROBLEME_schafe_probleme_08_01"); //Do you belong to the city guard or not? Then do something about these black-robed bastards.
 		};
 
 		if ((hero.guild == GIL_SLD) || (hero.guild == GIL_DJG))
 		{
-			AI_Output			(self, other, "DIA_Maleth_PROBLEME_schafe_probleme_08_02"); //(angry) You filthy mercenaries only think of one thing: how do I get other people's money into my pocket.
+			AI_Output			(self, other, "DIA_Maleth_PROBLEME_schafe_probleme_08_02"); //You filthy mercenaries only think of one thing: how do I get other people's money into my pocket.
 		};
 
 		if (hero.guild == GIL_KDF)
@@ -534,7 +534,7 @@ func int DIA_Maleth_PERM3_Condition ()
 func void DIA_Maleth_PERM3_Info ()
 {
 	AI_Output			(other, self, "DIA_Maleth_PERM3_15_00"); //Don't get all worked up.
-	AI_Output			(self, other, "DIA_Maleth_PERM3_08_01"); //(irritated) Beat it.
+	AI_Output			(self, other, "DIA_Maleth_PERM3_08_01"); //Beat it.
 	AI_StopProcessInfos (self);
 };
 

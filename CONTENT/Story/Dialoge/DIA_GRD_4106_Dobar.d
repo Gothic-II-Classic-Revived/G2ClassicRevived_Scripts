@@ -42,7 +42,7 @@ func int DIA_Dobar_HALLO_Condition ()
 func void DIA_Dobar_HALLO_Info ()
 {
 	
-	AI_Output (self, other, "DIA_Dobar_HALLO_08_00"); //(grumpily) What do you want?
+	AI_Output (self, other, "DIA_Dobar_HALLO_08_00"); //What do you want?
 };
 ///////////////////////////////////////////////////////////////////////
 //	Info Ich verstehe mich auf's schmieden.
@@ -209,7 +209,7 @@ func void DIA_Dobar_NEWS_Info ()
 		if ((Npc_IsDead(Parlaf)) == FALSE)
 		{
 			B_TurnToNpc (self, Parlaf);
-			AI_Output (self, other, "DIA_Dobar_NEWS_08_03"); //(calls) Hey, Parlaf - make those blades nice and sharp - orcs are damn tough creatures!
+			AI_Output (self, other, "DIA_Dobar_NEWS_08_03"); //Hey, Parlaf - make those blades nice and sharp - orcs are damn tough creatures!
 			B_TurnToNpc (self, other); 
 		};
 		Dobar_einmalig = TRUE;

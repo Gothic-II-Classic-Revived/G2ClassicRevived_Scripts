@@ -31,7 +31,7 @@ FUNC VOID DIA_Xardas_FirstEXIT_Info()
 	AI_Output	(self, other,"DIA_Xardas_KdfSecret_14_01");	//I used to be a high member of the Circle. Even then I suspected that demon magic might be the key to the magic barrier.
 	AI_Output	(self, other,"DIA_Xardas_KdfSecret_14_02"); //But I could never have convinced the other members of the Circle to follow this path.
 	AI_Output	(self, other,"DIA_Xardas_KdfSecret_14_03"); //So I left the Circle in order to study the Black Arts.
-	AI_Output	(self, other,"DIA_Xardas_KdfSecret_14_04"); //That is a crime for which the Fire Magicians, (snidely) the 'Ordained of Innos', the ever 'Good' and 'Virtuous' will accept no excuse.
+	AI_Output	(self, other,"DIA_Xardas_KdfSecret_14_04"); //That is a crime for which the Fire Magicians, the 'Ordained of Innos', the ever 'Good' and 'Virtuous' will accept no excuse.
 	AI_Output	(self, other,"DIA_Xardas_KdfSecret_14_05"); //They are certain that I am still alive, but they have no idea where to find me - and that's a good thing, too.
 	
 	AI_StopProcessInfos	(self);
@@ -87,7 +87,7 @@ FUNC INT DIA_Xardas_Hello_Condition()
 };
 FUNC VOID DIA_Xardas_Hello_Info()
 {	
-	AI_Output (self ,other, "DIA_Addon_Xardas_Hello_14_00"); //There you are again! (smiling) I never thought the two of us would meet again.
+	AI_Output (self ,other, "DIA_Addon_Xardas_Hello_14_00"); //There you are again! I never thought the two of us would meet again.
 	AI_Output (other, self, "DIA_Addon_Xardas_Hello_15_01"); //I feel like I spent three weeks lying under a load of rocks.
 	AI_Output (self ,other, "DIA_Addon_Xardas_Hello_14_02"); //Well, so you did. Only the magic within your armor kept you alive. 
 	AI_Output (self ,other, "DIA_Addon_Xardas_Hello_14_03"); //I had feared I might not be able to rescue you from the debris of the temple.
@@ -101,12 +101,12 @@ FUNC VOID DIA_Xardas_Hello_Info()
 	AI_Output (self ,other,"DIA_Xardas_Hello_14_07"); //With his final, furious scream, the Sleeper has set into movement the armies of darkness.
 	AI_Output (self ,other,"DIA_Xardas_Hello_14_08"); //It was an order to all evil creatures. A word of power that they were all bound to obey.
  	AI_Output (self ,other,"DIA_Xardas_Hello_14_09"); //His last order was: COME! And they came. All of them. Even the dragons.
- 	AI_Output (other,self ,"DIA_Xardas_Hello_15_10"); //(amazed)... Dragons!
+ 	AI_Output (other,self ,"DIA_Xardas_Hello_15_10"); //... Dragons!
 	AI_Output (self ,other,"DIA_Xardas_Hello_14_11"); //They are creatures of ancient power. I can sense their presence - even here.
 	AI_Output (self ,other,"DIA_Xardas_Hello_14_12"); //And they have gathered an entire army of lowly servant creatures around them.
 	AI_Output (other,self ,"DIA_Xardas_Hello_15_13"); //Where's this army now?
 	AI_Output (self ,other,"DIA_Xardas_Hello_14_14"); //The army's camp is not far from here, in the Valley of Mines near Khorinis, and they are getting ready to attack.	
-	AI_Output (self ,other,"DIA_Xardas_Hello_14_15"); //(pensively) We do not have much time left.
+	AI_Output (self ,other,"DIA_Xardas_Hello_14_15"); //We do not have much time left.
 
 	AI_Output (other, self, "DIA_Xardas_AWAY_15_00"); //Then let's hurry to get out of here!
 	AI_Output (self, other, "DIA_Xardas_AWAY_14_01"); //If we flee now, then it's only to face the dragons later.
@@ -591,7 +591,7 @@ func void DIA_Xardas_RITUALREQUEST_Info ()
 	AI_Output			(other, self, "DIA_Xardas_RITUALREQUEST_15_00"); //Vatras sent me to you.
 	AI_Output			(self, other, "DIA_Xardas_RITUALREQUEST_14_01"); //That's good. What did he say?
 	AI_Output			(other, self, "DIA_Xardas_RITUALREQUEST_15_02"); //He said something about a reversal ritual at the Circle of the Sun.
-	AI_Output			(self, other, "DIA_Xardas_RITUALREQUEST_14_03"); //(laughs) That old devil. I think I know what he's up to. You have come to summon me to him.
+	AI_Output			(self, other, "DIA_Xardas_RITUALREQUEST_14_03"); //That old devil. I think I know what he's up to. You have come to summon me to him.
 	AI_Output			(other, self, "DIA_Xardas_RITUALREQUEST_15_04"); //Looks like it. When will you set out?
 
 	if (hero.guild == GIL_KDF)
@@ -642,7 +642,7 @@ func void DIA_Xardas_WARUMNICHTJETZT_Info ()
 {
 	AI_Output			(other, self, "DIA_Xardas_WARUMNICHTJETZT_15_00"); //Why don't you go see Vatras RIGHT AWAY?
 	AI_Output			(other, self, "DIA_Xardas_WARUMNICHTJETZT_15_01"); //Sometimes I just don't understand you.
-	AI_Output			(self, other, "DIA_Xardas_WARUMNICHTJETZT_14_02"); //(irritated) Do not talk to me in that tone. If it weren't for ME, your wretched body would still be rotting in that temple.
+	AI_Output			(self, other, "DIA_Xardas_WARUMNICHTJETZT_14_02"); //Do not talk to me in that tone. If it weren't for ME, your wretched body would still be rotting in that temple.
 
 	Info_AddChoice	(DIA_Xardas_WARUMNICHTJETZT, "Never mind. Just tell me what I need to do.", DIA_Xardas_WARUMNICHTJETZT_wastun );
 	Info_AddChoice	(DIA_Xardas_WARUMNICHTJETZT, "Then, at least, explain to me why you hesitate.", DIA_Xardas_WARUMNICHTJETZT_grund );

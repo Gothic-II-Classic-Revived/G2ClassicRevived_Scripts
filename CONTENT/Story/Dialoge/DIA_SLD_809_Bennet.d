@@ -131,7 +131,7 @@ func void DIA_Bennet_WhichWeapons_Info ()
 	AI_Output (other, self, "DIA_Bennet_WhichWeapons_15_00"); //What kinds of weapons do you make?
 	AI_Output (self, other, "DIA_Bennet_WhichWeapons_06_01"); //Plain swords at the moment, not much else.
 	AI_Output (self, other, "DIA_Bennet_WhichWeapons_06_02"); //But if I had some magic ore I could forge weapons that are better than all comparable weapons made from regular old steel.
-	AI_Output (self, other, "DIA_Bennet_WhichWeapons_06_03"); //You wouldn't happen to know where to find some around here? (laughs) Besides in the Valley of Mines, I mean.
+	AI_Output (self, other, "DIA_Bennet_WhichWeapons_06_03"); //You wouldn't happen to know where to find some around here? Besides in the Valley of Mines, I mean.
 	AI_Output (other, self, "DIA_Bennet_WhichWeapons_15_04"); //No.
 	AI_Output (self, other, "DIA_Bennet_WhichWeapons_06_05"); //Of course not.
 };
@@ -506,7 +506,7 @@ func void DIA_Bennet_WannaSmithORE_Info ()
 		AI_Output (self, other, "DIA_Bennet_WannaSmithORE_06_05"); //And that's a good thing, too. Otherwise, those boozers of the city guard would all be wielding magic swords next.
 		if (other.guild == GIL_MIL)
 		{	
-			AI_Output (self, other, "DIA_Bennet_WannaSmithORE_06_06"); //Nothing against you. (grins) You seem to be OK.
+			AI_Output (self, other, "DIA_Bennet_WannaSmithORE_06_06"); //Nothing against you. You seem to be OK.
 		};
 	}
 	else if (MIS_Bennet_BringOre != LOG_SUCCESS)
@@ -589,7 +589,7 @@ func int DIA_Bennet_BringOre_Condition ()
 func void DIA_Bennet_BringOre_Info ()
 {
 	AI_Output (other, self, "DIA_Bennet_BringOre_15_00"); //Here you are - 5 ore nuggets.
-	AI_Output (self, other, "DIA_Bennet_BringOre_06_01"); //(laughs) Show me!
+	AI_Output (self, other, "DIA_Bennet_BringOre_06_01"); //Show me!
 	B_GiveInvItems (other, self, itmi_nugget, 5);
 	AI_Output (self, other, "DIA_Bennet_BringOre_06_02"); //Really! Knock me down with a feather!
 	AI_Output (self, other, "DIA_Bennet_BringOre_06_03"); //You can keep two of these things. You'll need them in order to forge your own weapon.
@@ -661,7 +661,7 @@ func void DIA_Bennet_TeachSmith_Info ()
 	&& (Bennet_Kap5Smith == FALSE)
 	{
 		AI_Output (self, other, "DIA_Bennet_TeachSmith_06_04"); //Listen. I think I just had an ingenious inspiration. Magic ore weapons, coated with dragon blood. And I know exactly how I'll go about it!
-		AI_Output (self, other, "DIA_Bennet_TeachSmith_06_05"); //(grins) Do you want to know?
+		AI_Output (self, other, "DIA_Bennet_TeachSmith_06_05"); //Do you want to know?
 		Bennet_Kap5Smith = TRUE;
 	}
 	else
@@ -1021,10 +1021,10 @@ func void DIA_Bennet_ThankYou_Info ()
 	AI_Output	(self ,other,"DIA_Bennet_ThankYou_06_00"); //Man, and here I was thinking they'd really hang me!
 	AI_Output	(other,self ,"DIA_Bennet_ThankYou_15_01"); //Well, it worked out all right in the end.
 	AI_Output 	(self ,other,"DIA_Bennet_ThankYou_06_02"); //You can say that again. You should have seen the face of the soldier when he had to let me out!
-	AI_Output 	(self ,other,"DIA_Bennet_ThankYou_06_03"); //(laughs) He was so scared he almost did it in his pants.
+	AI_Output 	(self ,other,"DIA_Bennet_ThankYou_06_03"); //He was so scared he almost did it in his pants.
 	AI_Output 	(self ,other,"DIA_Bennet_ThankYou_06_04"); //Which reminds me, I've got something for you.
 	AI_Output	(other,self ,"DIA_Bennet_ThankYou_15_05"); //What do you mean?
-	AI_Output 	(self ,other,"DIA_Bennet_ThankYou_06_06"); //(grins) A present.
+	AI_Output 	(self ,other,"DIA_Bennet_ThankYou_06_06"); //A present.
 	
 };
 
@@ -1062,9 +1062,9 @@ func void DIA_Bennet_Present_Info ()
 	{
 			
 		AI_Output 	(self ,other,"DIA_Bennet_Present_06_04"); //At any rate, some of the boys have decided to go into the valley as well.
-		AI_Output 	(self ,other,"DIA_Bennet_Present_06_05"); //(grins) They are planning to tidy up in there.
+		AI_Output 	(self ,other,"DIA_Bennet_Present_06_05"); //They are planning to tidy up in there.
 		AI_Output	(other,self ,"DIA_Bennet_Present_15_06"); //What's that got to do with me?
-		AI_Output 	(self ,other,"DIA_Bennet_Present_06_07"); //(proudly) I have developed a new type of armor. Dragon hunter's armor!
+		AI_Output 	(self ,other,"DIA_Bennet_Present_06_07"); //I have developed a new type of armor. Dragon hunter's armor!
 		AI_Output 	(self ,other,"DIA_Bennet_Present_06_08"); //It is sturdier and lighter than traditional armor.
 		AI_Output 	(self ,other,"DIA_Bennet_Present_06_09"); //Since you're the one who saved me, I want you to have the first piece. It's a gift!
 			
@@ -1214,9 +1214,9 @@ func int DIA_Bennet_BetterArmor_Condition ()
 func void DIA_Bennet_BetterArmor_Info ()
 {	
 	AI_Output	(other,self ,"DIA_Bennet_BetterArmor_15_00"); //I know how the armor can be improved even further.
-	AI_Output 	(self ,other,"DIA_Bennet_BetterArmor_06_01"); //(smiling to himself) Tell me, then.
+	AI_Output 	(self ,other,"DIA_Bennet_BetterArmor_06_01"); //Tell me, then.
 	AI_Output	(other,self ,"DIA_Bennet_BetterArmor_15_02"); //You could coat the dragon scales with magic ore.
-	AI_Output 	(self ,other,"DIA_Bennet_BetterArmor_06_03"); //(laughs) That thought has already occurred to me, too. And you're right.
+	AI_Output 	(self ,other,"DIA_Bennet_BetterArmor_06_03"); //That thought has already occurred to me, too. And you're right.
 	AI_Output 	(self ,other,"DIA_Bennet_BetterArmor_06_04"); //My newest armor beats everything you've ever seen. It is lightweight yet sturdy.
 	AI_Output 	(self ,other,"DIA_Bennet_BetterArmor_06_05"); //It is PERFECT.
 	AI_Output 	(self ,other,"DIA_Bennet_BetterArmor_06_06"); //You can buy it if you want. I don't make this offer to just anybody, and the price only just covers the manufacturing costs.
@@ -1584,7 +1584,7 @@ func void DIA_Bennet_DRACHENEIER_ok ()
 func void DIA_Bennet_DRACHENEIER_mehr ()
 {
 	AI_Output			(other, self, "DIA_Bennet_DRACHENEIER_mehr_15_00"); //These are dragon eggs, not paltry chicken eggs.
-	AI_Output			(self, other, "DIA_Bennet_DRACHENEIER_mehr_06_01"); //(exasperated) All right. 350 it is. But I can't give you more than that - or it just won't pay for me.
+	AI_Output			(self, other, "DIA_Bennet_DRACHENEIER_mehr_06_01"); //All right. 350 it is. But I can't give you more than that - or it just won't pay for me.
 	BennetsDragonEggOffer =	350;
 };
 
@@ -1852,7 +1852,7 @@ func int DIA_Bennet_StillNeedYou_Condition ()
 func void DIA_Bennet_StillNeedYou_Info ()
 {
 	AI_Output	(other, self, "DIA_Bennet_StillNeedYou_15_00"); //Come back. I can't find another smith.
-	AI_Output	(self, other, "DIA_Bennet_StillNeedYou_06_01"); //(irritated) Right! It's only me, so who cares. See you later at the dock.
+	AI_Output	(self, other, "DIA_Bennet_StillNeedYou_06_01"); //Right! It's only me, so who cares. See you later at the dock.
 		
 	self.flags 		 = NPC_FLAG_IMMORTAL;
 	Bennet_IsOnBoard	 = LOG_SUCCESS;

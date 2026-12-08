@@ -51,12 +51,12 @@ FUNC INT DIA_Cornelius_SeeMurder_Condition()
 FUNC VOID DIA_Cornelius_SeeMurder_Info()
 {
 	AI_Output (other,self ,"DIA_Cornelius_SeeMurder_15_00"); //You saw the murder of Lothar, didn't you?
-	AI_Output (self ,other,"DIA_Cornelius_SeeMurder_13_01"); //(nervously) I need not answer any questions about a current investigation.
+	AI_Output (self ,other,"DIA_Cornelius_SeeMurder_13_01"); //I need not answer any questions about a current investigation.
 	AI_Output (self ,other,"DIA_Cornelius_SeeMurder_13_02"); //Lord Hagen already has everything I know on record.
 
 	AI_Output (other,self ,"DIA_Cornelius_WhatYouSee_15_00"); //What was it you saw?
-	AI_Output (self ,other,"DIA_Cornelius_WhatYouSee_13_01"); //(hectically) Really, I haven't got any time now.
-	AI_Output (self ,other,"DIA_Cornelius_WhatYouSee_13_02"); //(hectically) You need to go now, the office is closing.
+	AI_Output (self ,other,"DIA_Cornelius_WhatYouSee_13_01"); //Really, I haven't got any time now.
+	AI_Output (self ,other,"DIA_Cornelius_WhatYouSee_13_02"); //You need to go now, the office is closing.
 	
 	B_LogEntry (TOPIC_RESCUEBENNET,"Cornelius is refusing to speak to me."); 
 	
@@ -87,11 +87,11 @@ FUNC INT DIA_Cornelius_Enough_Condition()
 FUNC VOID DIA_Cornelius_Enough_Info()
 {
 	AI_Output (other,self ,"DIA_Cornelius_Enough_15_00"); //Enough of that! What did you see?
-	AI_Output (self ,other,"DIA_Cornelius_Enough_13_01"); //(nervously) I... I saw how the mercenary struck down the paladin from behind.
-	AI_Output (self ,other,"DIA_Cornelius_Enough_13_02"); //(nervously) And then he took his sword and rammed it through his chest.
+	AI_Output (self ,other,"DIA_Cornelius_Enough_13_01"); //I... I saw how the mercenary struck down the paladin from behind.
+	AI_Output (self ,other,"DIA_Cornelius_Enough_13_02"); //And then he took his sword and rammed it through his chest.
 	AI_Output (other,self ,"DIA_Cornelius_Enough_15_03"); //Are you completely sure?
-	AI_Output (self ,other,"DIA_Cornelius_Enough_13_04"); //(scared) Yes, of course. I saw it with my own eyes.
-	AI_Output (self ,other,"DIA_Cornelius_Enough_13_05"); //(scared) But I really haven't got any time now, there's a huge pile of paperwork I need to do.
+	AI_Output (self ,other,"DIA_Cornelius_Enough_13_04"); //Yes, of course. I saw it with my own eyes.
+	AI_Output (self ,other,"DIA_Cornelius_Enough_13_05"); //But I really haven't got any time now, there's a huge pile of paperwork I need to do.
 
 	AI_StopProcessInfos (self);
 };
@@ -121,7 +121,7 @@ FUNC INT DIA_Cornelius_DontBelieveYou_Condition()
 FUNC VOID DIA_Cornelius_DontBelieveYou_Info()
 {
 	AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_15_00"); //I don't believe you.
-	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_13_01"); //(with fake confidence) So what, what are you going to do about it?
+	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_13_01"); //So what, what are you going to do about it?
 
 	Info_ClearChoices (DIA_Cornelius_DontBelieveYou);
 
@@ -132,7 +132,7 @@ FUNC VOID DIA_Cornelius_DontBelieveYou_Info()
 FUNC VOID DIA_Cornelius_DontBelieveYou_WhatYouWant ()
 {
 	AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_WhatYouWant_15_00"); //What is it you want?
-	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_WhatYouWant_13_01"); //(arrogantly) You don't even have enough gold to pay me.
+	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_WhatYouWant_13_01"); //You don't even have enough gold to pay me.
 	AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_WhatYouWant_15_02"); //How much?
 	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_WhatYouWant_13_03"); //2000 gold pieces. Well, that could make me rethink the matter.
 	
@@ -145,14 +145,14 @@ FUNC VOID DIA_Cornelius_DontBelieveYou_WhatYouWant ()
 FUNC VOID DIA_Cornelius_DontBelieveYou_WantSurvive ()
 {
 	AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_WantSurvive_15_00"); //You hold your life dear, don't you?
-	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_WantSurvive_13_01"); //(scared) If you attack me, they'll hang you.
+	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_WantSurvive_13_01"); //If you attack me, they'll hang you.
 	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_WantSurvive_13_02"); //I have powerful friends. So don't you dare lay a finger on me.
 	AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_WantSurvive_13_03"); //Now get out of here! Or I'll call the guards!
 	
 	if (hero.guild == GIL_KDF)
 	{
 		AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_Monastery_15_00"); //They could make you talk in the monastery.
-		AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_Monastery_13_01"); //(white as chalk) What do you mean by that?
+		AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_Monastery_13_01"); //What do you mean by that?
 		AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_Monastery_15_02"); //Well, we have ways to bring out the truth. Painful ways.
 		AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_Monastery_13_03"); //No, please don't. I'll tell you everything you want.
 		
@@ -162,7 +162,7 @@ FUNC VOID DIA_Cornelius_DontBelieveYou_WantSurvive ()
 	if (hero.guild == GIL_SLD)
 	{
 		AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_KnowYourHome_15_00"); //I could tell the mercenaries where you live.
-		AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_KnowYourHome_13_01"); //(white as chalk) What is that supposed to mean?
+		AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_KnowYourHome_13_01"); //What is that supposed to mean?
 		AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_KnowYourHome_15_02"); //I bet they're dying to make your acquaintance. They are not very happy at all.
 		AI_Output (self ,other,"DIA_Cornelius_DontBelieveYou_KnowYourHome_13_03"); //You can't do that, they would kill me.
 		AI_Output (other,self ,"DIA_Cornelius_DontBelieveYou_KnowYourHome_15_04"); //That is very well possible.

@@ -221,7 +221,7 @@ FUNC VOID DIA_Lee_PETZMASTER_Info()
 	// ------ SC hat mit Lee noch nicht gesprochen ------
 	if (self.aivar[AIV_TalkedToPlayer] == FALSE)
 	{
-		AI_Output (self, other, "DIA_Lee_PETZMASTER_04_00"); //Who the devil let YOU in here - (surprised) - YOU are the new fellow who has been causing trouble?
+		AI_Output (self, other, "DIA_Lee_PETZMASTER_04_00"); //Who the devil let YOU in here - - YOU are the new fellow who has been causing trouble?
 		AI_Output (self, other, "DIA_Lee_PETZMASTER_04_01"); //I had heard from Gorn that you were still alive, but that you would come here... anyway...
 	};
 	
@@ -346,7 +346,7 @@ FUNC INT DIA_Lee_Hallo_Condition()
 };
 FUNC VOID DIA_Lee_Hallo_Info()
 {
-	AI_Output (self, other, "DIA_Lee_Hallo_04_00"); //Who the devil let YOU in here - (surprised) - What are you doing here? I thought you were dead!
+	AI_Output (self, other, "DIA_Lee_Hallo_04_00"); //Who the devil let YOU in here - - What are you doing here? I thought you were dead!
 	AI_Output (other, self, "DIA_Lee_Hallo_15_01"); //What makes you think that?
 	AI_Output (self, other, "DIA_Lee_Hallo_04_02"); //Gorn told me that it was you who brought down the Barrier.
 	AI_Output (other, self, "DIA_Lee_Hallo_15_03"); //Yes, that was me all right.
@@ -375,10 +375,10 @@ FUNC INT DIA_Lee_Paladine_Condition()
 FUNC VOID DIA_Lee_Paladine_Info()
 {
 	AI_Output (other, self, "DIA_Lee_Paladine_15_00"); //I absolutely must talk to the paladins in town. Can you help me get to them?
-	AI_Output (self, other, "DIA_Lee_Paladine_04_01"); //(distrustful) What's your business with the paladins?
+	AI_Output (self, other, "DIA_Lee_Paladine_04_01"); //What's your business with the paladins?
 	AI_Output (other, self, "DIA_Lee_Paladine_15_02"); //That's a long story...
 	AI_Output (self, other, "DIA_Lee_Paladine_04_03"); //I've got time.
-	AI_Output (other, self, "DIA_Lee_Paladine_15_04"); //(sighs) Xardas sent me on a mission. He wants me to obtain  a powerful amulet, the Eye of Innos.
+	AI_Output (other, self, "DIA_Lee_Paladine_15_04"); //Xardas sent me on a mission. He wants me to obtain  a powerful amulet, the Eye of Innos.
 	AI_Output (self, other, "DIA_Lee_Paladine_04_05"); //So you're still allied with that necromancer. I see. And the paladins have this amulet?
 	AI_Output (other, self, "DIA_Lee_Paladine_15_06"); //As far as I know - yes.
 	AI_Output (self, other, "DIA_Lee_Paladine_04_07"); //I can help you get to the paladins. But first you need to become one of us.
@@ -671,7 +671,7 @@ FUNC VOID DIA_Lee_KeinSld_Info()
 	
 	if (other.guild == GIL_NOV) || (other.guild == GIL_KDF)
 	{
-		AI_Output (self, other, "DIA_Lee_KeinSld_04_01"); //You entered the monastery? (laughs) I'd have expected anything but that.
+		AI_Output (self, other, "DIA_Lee_KeinSld_04_01"); //You entered the monastery? I'd have expected anything but that.
 	};
 	
 	AI_Output (self, other, "DIA_Lee_KeinSld_04_02"); //Well, you can't become a mercenary any more now.
@@ -775,8 +775,8 @@ FUNC VOID DIA_Lee_Background_Info()
 	AI_Output (self ,other, "DIA_Lee_Add_04_13"); //They tossed me into the mining colony, and the King allowed it.
 	AI_Output (self ,other, "DIA_Lee_Add_04_14"); //I've had a lot of time to think about it.
 	AI_Output (self ,other, "DIA_Lee_Add_04_15"); //I shall avenge myself.
-	AI_Output (other, self, "DIA_Lee_Add_15_16"); //(astonished) On the King?
-	AI_Output (self ,other, "DIA_Lee_Add_04_17"); //(determined) On the King! And on all his sycophants. They will all bitterly regret what they did to me...
+	AI_Output (other, self, "DIA_Lee_Add_15_16"); //On the King?
+	AI_Output (self ,other, "DIA_Lee_Add_04_17"); //On the King! And on all his sycophants. They will all bitterly regret what they did to me...
 };
 
 // ************************************************************
@@ -956,7 +956,7 @@ FUNC VOID DIA_Lee_Report_Info()
 	if (other.guild == GIL_SLD)
 	{
 		AI_Output (self ,other, "DIA_Lee_Add_04_22"); //Good! Maybe now Lord Hagen will think again about my offer...
-		AI_Output (self ,other, "DIA_Lee_Add_04_23"); //And if not... (hard) Then we'll find another way to get out of here...
+		AI_Output (self ,other, "DIA_Lee_Add_04_23"); //And if not... Then we'll find another way to get out of here...
 	}
 	else
 	{
@@ -1483,7 +1483,7 @@ func void DIA_Lee_SYLVIO_Info ()
 	AI_Output			(self, other, "DIA_Lee_SYLVIO_04_02"); //He's tried to convince the boys to follow him to the Valley of Mines. He's promised them fame, honor, gold and all sorts of things.
 	AI_Output			(self, other, "DIA_Lee_SYLVIO_04_03"); //A lot of them have no interest in getting killed for Sylvio, but there were quite a few idiots who fell for his drivel.
 	AI_Output			(self, other, "DIA_Lee_SYLVIO_04_04"); //The end of the story is that they got outfitted by Bennet and then set off.
-	AI_Output			(self, other, "DIA_Lee_SYLVIO_04_05"); //(dismissively) Ah. Basically, I'm glad that Sylvio is finally gone from the farm.
+	AI_Output			(self, other, "DIA_Lee_SYLVIO_04_05"); //Ah. Basically, I'm glad that Sylvio is finally gone from the farm.
 };
 
 //#####################################################################
@@ -1984,7 +1984,7 @@ FUNC VOID DIA_Lee_KnowWhereEnemy_No ()
 {
 	AI_Output (other,self ,"DIA_Lee_KnowWhereEnemy_No_15_00"); //I'll let you know if I can use you.
 	AI_Output (self ,other,"DIA_Lee_KnowWhereEnemy_No_04_01"); //You must know what you want. But you can never have enough good fighters around.
-	AI_Output (self ,other,"DIA_Lee_KnowWhereEnemy_No_04_02"); //(grins) Unless they're utter morons like Sylvio.
+	AI_Output (self ,other,"DIA_Lee_KnowWhereEnemy_No_04_02"); //Unless they're utter morons like Sylvio.
 
 	Lee_IsOnBoard	 = LOG_OBSOLETE;
 	Info_ClearChoices (DIA_Lee_KnowWhereEnemy);

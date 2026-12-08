@@ -43,7 +43,7 @@ FUNC INT DIA_Dyrian_Hello_Condition()
 };
 FUNC VOID DIA_Dyrian_Hello_Info()
 {
-	AI_Output (self ,other,"DIA_Dyrian_Hello_13_00"); //(sadly) What do you want?
+	AI_Output (self ,other,"DIA_Dyrian_Hello_13_00"); //What do you want?
 };
 // *************************************************************************
 // 							Wurst verteilen
@@ -295,9 +295,9 @@ FUNC INT DIA_Dyrian_HelloAgain_Condition()
 };
 FUNC VOID DIA_Dyrian_HelloAgain_Info()
 {
-	AI_Output (self ,other,"DIA_Dyrian_HelloAgain_13_00"); //(joyful) Thanks, you saved me!
-	AI_Output (self ,other,"DIA_Dyrian_HelloAgain_13_01"); //(frightened) Oh - forgive me Master - I didn't mean to impose.
-	AI_Output (self ,other,"DIA_Dyrian_HelloAgain_13_02"); //(respectfully) I thank you for being allowed to stay in the monastery. My life will be different from now on...
+	AI_Output (self ,other,"DIA_Dyrian_HelloAgain_13_00"); //Thanks, you saved me!
+	AI_Output (self ,other,"DIA_Dyrian_HelloAgain_13_01"); //Oh - forgive me Master - I didn't mean to impose.
+	AI_Output (self ,other,"DIA_Dyrian_HelloAgain_13_02"); //I thank you for being allowed to stay in the monastery. My life will be different from now on...
 	
 	B_GivePlayerXP (XP_Ambient); 	
 	AI_StopProcessInfos (self); 
@@ -427,7 +427,7 @@ FUNC VOID DIA_Dyrian_Kneipe_Info()
 FUNC VOID DIA_Dyrian_Kneipe_Gold ()
 {
 	AI_Output	(other,self ,"DIA_Dyrian_Kneipe_Gold_15_00"); //Here, 5 gold pieces for you.
-	AI_Output 	(self ,other,"DIA_Dyrian_Kneipe_Gold_13_01"); //(nervously) 5 gold? You're giving me 5 gold to make up for destroying my life?
+	AI_Output 	(self ,other,"DIA_Dyrian_Kneipe_Gold_13_01"); //5 gold? You're giving me 5 gold to make up for destroying my life?
 	AI_Output 	(self ,other,"DIA_Dyrian_Kneipe_Gold_13_02"); //I'll take all your gold!
 	
 	AI_StopProcessInfos (self);

@@ -99,7 +99,7 @@ func void DIA_Jora_GREET_Info ()
 	AI_Output (self, other, "DIA_Jora_GREET_08_00"); //Innos be with you, stranger. If you are looking for a good selection for the traveler, then you're in the right place.
 	AI_Output (self, other, "DIA_Jora_GREET_08_01"); //But I'm warning you: if you're planning on helping yourself without paying, I'll call the city guard!
 	AI_Output (other, self, "DIA_Jora_GREET_15_02"); //Just a moment, do I look like a thief?
-	AI_Output (self, other, "DIA_Jora_GREET_08_03"); //(scornful) Bah! You wouldn't be the first one to make off with my things today.
+	AI_Output (self, other, "DIA_Jora_GREET_08_03"); //Bah! You wouldn't be the first one to make off with my things today.
 
 	Log_CreateTopic (Topic_CityTrader,LOG_NOTE);
 	B_LogEntry (Topic_CityTrader,"Jora trades in traveler supplies of all kinds at the marketplace.");
@@ -166,7 +166,7 @@ func int DIA_Jora_HolDeinGold_Condition ()
 func void DIA_Jora_HolDeinGold_Info ()
 {
 	AI_Output (other, self, "DIA_Jora_HolDeinGold_15_00"); //I could get your gold back for you.
-	AI_Output (self, other, "DIA_Jora_HolDeinGold_08_01"); //(distrustful) Oh? And why would you do that?
+	AI_Output (self, other, "DIA_Jora_HolDeinGold_08_01"); //Oh? And why would you do that?
 
 	Info_ClearChoices (DIA_Jora_HolDeinGold);
 	Info_AddChoice 		(DIA_Jora_HolDeinGold,"I want part of the gold as a reward!",DIA_Jora_HolDeinGold_WillBelohnung);
@@ -184,7 +184,7 @@ func void DIA_Jora_HolDeinGold_Info ()
 func void DIA_Jora_HolDeinGold_ToOV()
 {
 	AI_Output (other, self,"DIA_Jora_Add_15_00"); //That depends - can you help me get into the upper quarter?
-	AI_Output (self, other, "DIA_Jora_HolDeinGold_08_03"); //(laughs) You've got the wrong man. I'm from out of town - like most of the merchants in the marketplace.
+	AI_Output (self, other, "DIA_Jora_HolDeinGold_08_03"); //You've got the wrong man. I'm from out of town - like most of the merchants in the marketplace.
 	AI_Output (self ,other,"DIA_Jora_Add_08_01"); //If you want to get into the upper quarter, go talk to the resident merchants in the lower part of town.
 };
 
@@ -488,7 +488,7 @@ func void DIA_Jora_AlriksSchwert_Info ()
 	}
 	else
 	{
-		AI_Output (self, other, "DIA_Jora_AlriksSchwert_08_08"); //(grumpy) I don't have it any more! The devil only knows where the thing is now.
+		AI_Output (self, other, "DIA_Jora_AlriksSchwert_08_08"); //I don't have it any more! The devil only knows where the thing is now.
 	};
 };
 
@@ -527,7 +527,7 @@ func void DIA_Jora_BUYAlriksSchwert_Info ()
 		//}
 		//else
 		//{
-			AI_Output (self, other, "DIA_Jora_BUYAlriksSchwert_08_04"); //Here you go - (cunning) that was a good deal.
+			AI_Output (self, other, "DIA_Jora_BUYAlriksSchwert_08_04"); //Here you go - that was a good deal.
 			B_GiveInvItems (self, other, ITMW_REVIVED_1H_SWORD_ALRIK, 1);
 		//};
 	}

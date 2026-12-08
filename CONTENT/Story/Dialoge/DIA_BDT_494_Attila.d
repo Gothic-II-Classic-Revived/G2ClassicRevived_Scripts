@@ -77,7 +77,7 @@ func int DIA_Attila_Hallo_Condition ()
 };
 func void DIA_Attila_Hallo_Info ()
 {
-	AI_Output (self, other, "DIA_Attila_Hallo_09_00"); //(quietly) Ah - finally. I've been waiting for you, stranger.
+	AI_Output (self, other, "DIA_Attila_Hallo_09_00"); //Ah - finally. I've been waiting for you, stranger.
 	
 	Info_ClearChoices 	(DIA_Attila_Hallo);
 	Info_AddChoice		(DIA_Attila_Hallo,"What do you want from me?",DIA_Attila_Hallo_Was);
@@ -89,7 +89,7 @@ FUNC VOID DIA_Attila_Hallo_Wer()
 {
 	AI_Output (other, self, "DIA_Attila_Hallo_Wer_15_00"); //Who are you?
 	AI_Output (self, other, "DIA_Attila_Hallo_Wer_09_01"); //I'm called Attila... but is my name important? Our names are meaningless.
-	AI_Output (self, other, "DIA_Attila_Hallo_Wer_09_02"); //You should know that best, stranger. (laughs quietly)
+	AI_Output (self, other, "DIA_Attila_Hallo_Wer_09_02"); //You should know that best, stranger.
 	
 	Knows_Attila_Wer = TRUE;
 	
@@ -223,7 +223,7 @@ func void DIA_Attila_Willkommen_Info ()
 	AI_Output (self, other, "DIA_Attila_Willkommen_09_02"); //That isn't important. What is important is what you've done. You have remained loyal - even if you weren't aware of it.
 	AI_Output (self, other, "DIA_Attila_Willkommen_09_03"); //Some benefactors have become aware of your loyalty. And they are offering you a chance. So use it.
 	AI_Output (other, self, "DIA_Attila_Willkommen_15_04"); //Hey, just tell me why you're here.
-	AI_Output (self, other, "DIA_Attila_Willkommen_09_05"); //I have a gift for you. Everything else is up to you, stranger. (laughs quietly)
+	AI_Output (self, other, "DIA_Attila_Willkommen_09_05"); //I have a gift for you. Everything else is up to you, stranger.
 	
 	B_GiveInvItems (self,other,ItKe_ThiefGuildKey_MIS,1);
 	Attila_Key = TRUE;
@@ -283,7 +283,7 @@ func void DIA_Attila_Wer_Info ()
 {
 	AI_Output (other, self, "DIA_Attila_Hallo_Wer_15_00"); //Who are you?
 	AI_Output (self, other, "DIA_Attila_Hallo_Wer_09_01"); //I'm called Attila... but is my name important? Our names are meaningless.
-	AI_Output (self, other, "DIA_Attila_Hallo_Wer_09_02"); //You should know that best, stranger. (laughs quietly)
+	AI_Output (self, other, "DIA_Attila_Hallo_Wer_09_02"); //You should know that best, stranger.
 	
 	AI_StopProcessInfos (self);
 };

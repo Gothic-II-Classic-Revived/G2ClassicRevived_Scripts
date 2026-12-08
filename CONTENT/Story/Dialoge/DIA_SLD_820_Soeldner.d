@@ -84,7 +84,7 @@ func void DIA_Sld_820_Halt_WannaJoin()
 func void DIA_Sld_820_Halt_KenneLee()
 {
 	AI_Output (other, self, "DIA_Sld_820_Halt_KenneLee_15_00"); //He and I go way back...
-	AI_Output (self, other, "DIA_Sld_820_Halt_KenneLee_07_01"); //YOU'RE a pal of Lee's? I don't believe a word! But go on in, if he doesn't recognize you, you'll know it... (laughs)
+	AI_Output (self, other, "DIA_Sld_820_Halt_KenneLee_07_01"); //YOU'RE a pal of Lee's? I don't believe a word! But go on in, if he doesn't recognize you, you'll know it...
 	B_Sld_820_LeeIsRight();
 	AI_StopProcessInfos	(self);
 };

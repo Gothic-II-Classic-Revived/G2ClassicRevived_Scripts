@@ -100,7 +100,7 @@ FUNC VOID DIA_OCVLK_6_STANDARD_Info()
 	if (Kapitel <= 3)
 	{
 		AI_Output (self,other,"DIA_OCVLK_6_STANDARD_06_01"); //Join the army and live the good life, they said. And now look at this.
-		AI_Output (self,other,"DIA_OCVLK_6_STANDARD_06_02"); //It is now prohibited under penalty of death to even go near the food supplies. Garond seems to be afraid that we might raid the vittles and hit the road. (bitter laugh)
+		AI_Output (self,other,"DIA_OCVLK_6_STANDARD_06_02"); //It is now prohibited under penalty of death to even go near the food supplies. Garond seems to be afraid that we might raid the vittles and hit the road.
 		AI_Output (self,other,"DIA_OCVLK_6_STANDARD_06_03"); //We're all going to starve here if those blasted dragons don't kill us first!
 	};
 	

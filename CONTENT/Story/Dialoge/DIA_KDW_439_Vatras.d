@@ -257,7 +257,7 @@ FUNC VOID DIA_Vatras_INFLUENCE_FIRST_TRUTH()
 	}
 	else
 	{
-		AI_Output (self, other, "DIA_Vatras_INFLUENCE_FIRST_TRUTH_05_02"); //(considering) Dragons? You speak of beings which, until now, have only been mentioned in legends. How do you know this?
+		AI_Output (self, other, "DIA_Vatras_INFLUENCE_FIRST_TRUTH_05_02"); //Dragons? You speak of beings which, until now, have only been mentioned in legends. How do you know this?
 	};
 	Info_ClearChoices   (DIA_Vatras_INFLUENCE);
 	Info_AddChoice 		(DIA_Vatras_INFLUENCE,"Oh, I heard rumors somewhere...",DIA_Vatras_INFLUENCE_SECOND_LIE);
@@ -271,7 +271,7 @@ FUNC VOID DIA_Vatras_INFLUENCE_FIRST_LIE()
 	
 	if (Vatras_First == 2)
 	{
-		AI_Output (self, other, "DIA_Vatras_INFLUENCE_FIRST_LIE_05_01"); //(angry) Aha. And who has told you this?
+		AI_Output (self, other, "DIA_Vatras_INFLUENCE_FIRST_LIE_05_01"); //Aha. And who has told you this?
 	}
 	else 
  	{
@@ -293,7 +293,7 @@ FUNC VOID DIA_Vatras_INFLUENCE_SECOND_TRUTH()
 	}
 	else
 	{
-		AI_Output (self, other, "DIA_Vatras_INFLUENCE_SECOND_TRUTH_05_02"); //The necromancer... So he lives... (considers) and he sent you? Who are you really?
+		AI_Output (self, other, "DIA_Vatras_INFLUENCE_SECOND_TRUTH_05_02"); //The necromancer... So he lives... and he sent you? Who are you really?
 	};
 	Info_ClearChoices   (DIA_Vatras_INFLUENCE);
 	Info_AddChoice 		(DIA_Vatras_INFLUENCE,"I'm just an adventurer from down south...",DIA_Vatras_INFLUENCE_THIRD_LIE);
@@ -307,7 +307,7 @@ FUNC VOID DIA_Vatras_INFLUENCE_SECOND_LIE()
 	
 	if (Vatras_Second == 2)
 	{
-		AI_Output (self, other, "DIA_Vatras_INFLUENCE_SECOND_LIE_05_01"); //(annoyed) Do you at least remember where you come from?
+		AI_Output (self, other, "DIA_Vatras_INFLUENCE_SECOND_LIE_05_01"); //Do you at least remember where you come from?
 	}
 	else
 	{
@@ -474,7 +474,7 @@ func void DIA_Addon_Vatras_TellMe_Info ()
 	AI_Output (self, other, "DIA_Addon_Vatras_TellMe_Philo_05_02"); //If one of the two sides should gain the upper hand, it will mean either total loss of freedom, or deadly chaos.
 	AI_Output (self, other, "DIA_Addon_Vatras_TellMe_Philo_05_03"); //Therefore, we guard the balance between the two. That's what makes life in this world possible at all.
 
-	AI_Output (other, self, "DIA_Addon_Vatras_TellMe_Konkret_15_00"); //(frowning) And what does that mean in concrete terms?
+	AI_Output (other, self, "DIA_Addon_Vatras_TellMe_Konkret_15_00"); //And what does that mean in concrete terms?
 	AI_Output (self, other, "DIA_Addon_Vatras_TellMe_Konkret_05_01"); //The fall of the barrier has evoked numerous threats.
 	AI_Output (self, other, "DIA_Addon_Vatras_TellMe_Konkret_05_02"); //The bandits are probably the most obvious one.
 	AI_Output (self, other, "DIA_Addon_Vatras_TellMe_Konkret_05_03"); //Not only has it become all but impossible to travel the island without being attacked...
@@ -815,7 +815,7 @@ FUNC VOID DIA_Vatras_GODS_BACK()
 FUNC VOID DIA_Vatras_GODS_INNOS()
 {
 	AI_Output			(other, self, "DIA_Vatras_GODS_INNOS_15_00"); //Tell me about Innos.
-	AI_Output			(self, other, "DIA_Vatras_GODS_INNOS_05_01"); //Very well. (preaches) Innos is the first and highest god. He created the sun and the world.
+	AI_Output			(self, other, "DIA_Vatras_GODS_INNOS_05_01"); //Very well. Innos is the first and highest god. He created the sun and the world.
 	AI_Output			(self, other, "DIA_Vatras_GODS_INNOS_05_02"); //He commands light and fire, his gifts to humanity. He is law and justice.
 	AI_Output			(self, other, "DIA_Vatras_GODS_INNOS_05_03"); //His priests are the Magicians of Fire, the paladins are his warriors.
 	
@@ -878,7 +878,7 @@ func int DIA_Vatras_HEAL_Condition ()
 func void DIA_Vatras_HEAL_Info ()
 {
 	AI_Output			(other, self, "DIA_Vatras_HEAL_15_00"); //Can you heal me?
-	AI_Output			(self, other, "DIA_Vatras_HEAL_05_01"); //(devout) Adanos bless this body. Free it of its wounds and strengthen it with new life.
+	AI_Output			(self, other, "DIA_Vatras_HEAL_05_01"); //Adanos bless this body. Free it of its wounds and strengthen it with new life.
 		hero.attribute [ATR_HITPOINTS] = hero.attribute[ATR_HITPOINTS_MAX];
 		PrintScreen (PRINT_FullyHealed, - 1, - 1, FONT_Screen, 2);   
 };

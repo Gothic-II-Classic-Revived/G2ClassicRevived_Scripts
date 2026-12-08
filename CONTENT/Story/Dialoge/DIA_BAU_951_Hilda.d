@@ -168,7 +168,7 @@ func void DIA_Hilda_BringBeet_Info ()
 	{
 		B_GiveInvItems (other, self, ItPl_Beet, Npc_HasItems (other,ItPl_Beet));
 		
-		AI_Output (self, other, "DIA_Hilda_BringBeet_17_01"); //Great! (laughs) That should be enough to fatten those guys up!
+		AI_Output (self, other, "DIA_Hilda_BringBeet_17_01"); //Great! That should be enough to fatten those guys up!
 		AI_Output (self, other, "DIA_Hilda_BringBeet_17_02"); //Since you're here anyway - I saw a traveling trader pass by here a few minutes ago.
 		AI_Output (self, other, "DIA_Hilda_BringBeet_17_03"); //I think he stopped on his way to town. Go to him and see whether he's got a decent frying pan for me.
 				

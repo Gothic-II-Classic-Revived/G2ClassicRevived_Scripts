@@ -45,7 +45,7 @@ func int DIA_Urshak_HALLO_Condition ()
 
 func void DIA_Urshak_HALLO_Info ()
 {
-	AI_Output			(self, other, "DIA_Urshak_HALLO_18_00"); //(aggressively) KHROTOK JABARTH!!!
+	AI_Output			(self, other, "DIA_Urshak_HALLO_18_00"); //KHROTOK JABARTH!!!
 	AI_Output			(self, other, "DIA_Urshak_HALLO_18_01"); //Wait! Me know you. You friend human with soft voice.
 	AI_Output			(self, other, "DIA_Urshak_HALLO_18_02"); //Friend kill evil demon KRUSHAK.
 	
@@ -326,7 +326,7 @@ func int DIA_Urshak_HOSHPAKRACHE_Condition ()
 
 func void DIA_Urshak_HOSHPAKRACHE_Info ()
 {
-	AI_Output			(self, other, "DIA_Urshak_HOSHPAKRACHE_18_00"); //(aggressively) KHROTOK ! I learn you there when Hosh-Pak killed. You make big mistake, stranger.
+	AI_Output			(self, other, "DIA_Urshak_HOSHPAKRACHE_18_00"); //KHROTOK! I learn you there when Hosh-Pak killed. You make big mistake, stranger.
 	AI_Output			(other, self, "DIA_Urshak_HOSHPAKRACHE_15_01"); //I see you have taken his place here. You've been stringing me along.
 	AI_Output			(other, self, "DIA_Urshak_HOSHPAKRACHE_15_02"); //Your position with your people is higher than you wanted to admit. Now you're nothing but a tool of evil yourself.
 	AI_Output			(self, other, "DIA_Urshak_HOSHPAKRACHE_18_03"); //Stranger right. Ur-Shak filled only with hate and vengeance now.

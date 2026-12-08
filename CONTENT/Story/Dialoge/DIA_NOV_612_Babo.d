@@ -45,7 +45,7 @@ FUNC VOID DIA_Babo_Hello_Info()
 {
 	
 	
-	AI_Output (self ,other,"DIA_Babo_Hello_03_00"); //(shyly) Hello, you're also new here, aren't you?
+	AI_Output (self ,other,"DIA_Babo_Hello_03_00"); //Hello, you're also new here, aren't you?
 	AI_Output (other,self ,"DIA_Babo_Hello_15_01"); //Yes. How long have you been here?
 	AI_Output (self ,other,"DIA_Babo_Hello_03_02"); //I've been here for four weeks. Have you already been given a fighting staff?
 	AI_Output (other,self ,"DIA_Babo_Hello_15_03"); //Not so far.
@@ -535,7 +535,7 @@ FUNC VOID DIA_Babo_HowIsIt_Info()
 	
 	if (MIS_HelpBabo == LOG_SUCCESS)
 	{
-		AI_Output (self ,other,"DIA_Babo_HowIsIt_03_01"); //(humbly) I thank the magicians for my task.
+		AI_Output (self ,other,"DIA_Babo_HowIsIt_03_01"); //I thank the magicians for my task.
 		AI_Output (self ,other,"DIA_Babo_HowIsIt_03_02"); //I enjoy working in the garden and hope that the magicians are satisfied with me, Master.
 		
 		if (Babo_XPgiven == FALSE)
@@ -546,7 +546,7 @@ FUNC VOID DIA_Babo_HowIsIt_Info()
 	}
 	else
 	{
-		AI_Output (self ,other,"DIA_Babo_HowIsIt_03_03"); //(startled) F.. f.. fine, Master.
+		AI_Output (self ,other,"DIA_Babo_HowIsIt_03_03"); //F.. f.. fine, Master.
 		AI_Output (self ,other,"DIA_Babo_HowIsIt_03_04"); //I, I work hard and try not to disappoint the magicians.
 	};
 	
@@ -635,7 +635,7 @@ FUNC VOID DIA_Babo_Kap3_Hello_Info()
 
 	if (hero.guild == GIL_KDF)
 	{
-		AI_Output (self ,other,"DIA_Babo_Kap3_Hello_03_01"); //(sheepish) I try to accomplish the tasks given to me to the satisfaction of the monastery.
+		AI_Output (self ,other,"DIA_Babo_Kap3_Hello_03_01"); //I try to accomplish the tasks given to me to the satisfaction of the monastery.
 	}	
 	else
 	{
@@ -668,7 +668,7 @@ FUNC INT DIA_Babo_Kap3_KeepTheFaith_Condition()
 FUNC VOID DIA_Babo_Kap3_KeepTheFaith_Info()
 {
 	AI_Output (other,self ,"DIA_Babo_Kap3_KeepTheFaith_15_00"); //You must never lose faith.
-	AI_Output (self ,other,"DIA_Babo_Kap3_KeepTheFaith_03_01"); //(caught in the act) No,... I mean, I would never do such a thing. Honest!
+	AI_Output (self ,other,"DIA_Babo_Kap3_KeepTheFaith_03_01"); //No,... I mean, I would never do such a thing. Honest!
 	AI_Output (other,self ,"DIA_Babo_Kap3_KeepTheFaith_15_02"); //We all are often put through severe tests.
 	AI_Output (self ,other,"DIA_Babo_Kap3_KeepTheFaith_03_03"); //Yes, Master. I will always remember that. Thank you.
 	
@@ -700,7 +700,7 @@ FUNC INT DIA_Babo_Kap3_Unhappy_Condition()
 FUNC VOID DIA_Babo_Kap3_Unhappy_Info()
 {
 	AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_15_00"); //That doesn't sound terribly happy.
-	AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_03_01"); //(caught in the act) Well... I mean, everything is just fine, really.
+	AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_03_01"); //Well... I mean, everything is just fine, really.
 	AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_03_02"); //Only... Oh, I don't want to complain.
 
 	Info_ClearChoices	(DIA_Babo_Kap3_Unhappy);
@@ -711,7 +711,7 @@ FUNC VOID DIA_Babo_Kap3_Unhappy_Info()
 	FUNC VOID DIA_Babo_Kap3_Unhappy_Lament ()
 	{
 		AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_Lament_15_00"); //Stop whining then.
-		AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Lament_03_01"); //(afraid) I... I... please don't tell the magicians.
+		AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Lament_03_01"); //I... I... please don't tell the magicians.
 		AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Lament_03_02"); //I don't want to be punished again.
 		AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_Lament_15_03"); //I'll think about it.
 		
@@ -761,7 +761,7 @@ FUNC VOID DIA_Babo_Kap3_Unhappy_Info()
 		FUNC VOID DIA_Babo_Kap3_Unhappy_Documents ()
 		{
 			AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_Documents_15_00"); //What kind of documents are those?
-			AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Documents_03_01"); //(unsure) That's nobody's business. It's entirely my affair.
+			AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Documents_03_01"); //That's nobody's business. It's entirely my affair.
 			AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_Documents_15_02"); //Come on, tell me.
 			AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Documents_03_03"); //They are, eh... entirely normal documents. Nothing special.
 			AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_Documents_15_04"); //I won't ask any further.
@@ -772,7 +772,7 @@ FUNC VOID DIA_Babo_Kap3_Unhappy_Info()
 			AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_CanHelpYou_15_00"); //Maybe I can help you?
 			AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_CanHelpYou_03_01"); //You would do that?
 			AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_CanHelpYou_15_02"); //That depends, of course.
-			AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_CanHelpYou_03_03"); //(hastily) Naturally, I'd pay you for that.
+			AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_CanHelpYou_03_03"); //Naturally, I'd pay you for that.
 			AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_CanHelpYou_15_04"); //How much?
 			AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_CanHelpYou_03_05"); //Of course, I don't have much money, but I could give you a spell scroll. I have a healing spell.
 			
@@ -792,7 +792,7 @@ FUNC VOID DIA_Babo_Kap3_Unhappy_Info()
 			FUNC VOID DIA_Babo_Kap3_Unhappy_Yes ()
 			{
 				AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_Yes_15_00"); //I'll see what I can do.
-				AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Yes_03_01"); //(happily) Honestly, it just has to work. It has to!
+				AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Yes_03_01"); //Honestly, it just has to work. It has to!
 				AI_Output (self ,other,"DIA_Babo_Kap3_Unhappy_Yes_03_02"); //So, you only need to find out where Igaraz keeps the stuff. Then you swipe it from him and everything will be just fine.
 				AI_Output (other,self ,"DIA_Babo_Kap3_Unhappy_Yes_15_03"); //Relax. You just continue for now. I'll see to the rest.
 				
@@ -827,7 +827,7 @@ FUNC VOID DIA_Babo_Kap3_HaveYourDocs_Info()
 	AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_15_00"); //I've got your documents.
 	AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_03_01"); //Really? Thanks, you've saved me. I don't know how to thank you.
 	AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_15_02"); //Yeah, yeah, just calm down.
-	AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_03_03"); //(nervously) Are they really mine? Are you sure? Show me.
+	AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_03_03"); //Are they really mine? Are you sure? Show me.
 	
 	Info_ClearChoices (DIA_Babo_Kap3_HaveYourDocs);
 	Info_AddChoice (DIA_Babo_Kap3_HaveYourDocs,"I'm going to keep them a little while longer.",DIA_Babo_Kap3_HaveYourDocs_KeepThem);
@@ -843,7 +843,7 @@ FUNC VOID DIA_Babo_Kap3_HaveYourDocs_Info()
 FUNC VOID DIA_Babo_Kap3_HaveYourDocs_KeepThem()
 {
 	AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_15_00"); //I'm going to keep them a little while longer.
-	AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_03_01"); //(stunned) What!? What is that supposed to mean? What are you planning?
+	AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_03_01"); //What!? What is that supposed to mean? What are you planning?
 	
 	Info_ClearChoices (DIA_Babo_Kap3_HaveYourDocs);
 	Info_AddChoice (DIA_Babo_Kap3_HaveYourDocs,"Just kidding.",DIA_Babo_Kap3_HaveYourDocs_KeepThem_JustJoke);
@@ -858,7 +858,7 @@ FUNC VOID DIA_Babo_Kap3_HaveYourDocs_KeepThem()
 	FUNC VOID DIA_Babo_Kap3_HaveYourDocs_KeepThem_JustJoke()
 	{
 		AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_JustJoke_15_00"); //Just kidding.
-		AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_JustJoke_03_01"); //(tartly) Ha ha, I can't laugh about it. So where are they?
+		AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_JustJoke_03_01"); //Ha ha, I can't laugh about it. So where are they?
 		AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_JustJoke_15_02"); //Here.
 		
 		if (Npc_HasItems (other,ItWr_BabosDocs_MIS) >= 1)
@@ -894,7 +894,7 @@ FUNC VOID DIA_Babo_Kap3_HaveYourDocs_KeepThem()
 	FUNC VOID DIA_Babo_Kap3_HaveYourDocs_KeepThem_Partner()
 	{
 		AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_Partner_15_00"); //Igaraz and I are partners now.
-		AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_Partner_03_01"); //(stunned) What? You can't do that.
+		AI_Output (self ,other,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_Partner_03_01"); //What? You can't do that.
 		AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_Partner_15_02"); //Looks like I can. I shall keep those papers, and everything stays the way it is.
 		AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_Partner_15_03"); //I shall settle the financial part with Igaraz.
 		AI_Output (other,self ,"DIA_Babo_Kap3_HaveYourDocs_KeepThem_Partner_15_04"); //Well, then, take good care of the plants.
@@ -1018,10 +1018,10 @@ FUNC VOID DIA_Babo_Kap3_Perm_Info()
 	AI_Output (other,self ,"DIA_Babo_Kap3_Perm_15_00"); //Are you satisfied with your task?
 	if (hero.guild == GIL_KDF)
 	{
-		AI_Output (self ,other,"DIA_Babo_Kap3_Perm_03_01"); //(less than convincing) Yes, of course. My faith in the wisdom and power of Innos gives me strength.
-		AI_Output (self ,other,"DIA_Babo_Kap3_Perm_03_02"); //(wriggling out) I don't mean to seem disrespectful, but I have a lot to do today.
+		AI_Output (self ,other,"DIA_Babo_Kap3_Perm_03_01"); //Yes, of course. My faith in the wisdom and power of Innos gives me strength.
+		AI_Output (self ,other,"DIA_Babo_Kap3_Perm_03_02"); //I don't mean to seem disrespectful, but I have a lot to do today.
 		AI_Output (other,self ,"DIA_Babo_Kap3_Perm_15_03"); //You may carry on.
-		AI_Output (self ,other,"DIA_Babo_Kap3_Perm_03_04"); //(relieved) Thanks.
+		AI_Output (self ,other,"DIA_Babo_Kap3_Perm_03_04"); //Thanks.
 	}
 	else
 	{

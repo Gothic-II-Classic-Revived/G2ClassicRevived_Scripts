@@ -102,7 +102,7 @@ func void DIA_Thekla_Hunger_Info ()
 	if (other.guild == GIL_NONE)
 	{
 		AI_Output (self, other, "DIA_Thekla_Hunger_17_01"); //I don't dish out food to tramps. I only feed people who work.
-		AI_Output (self, other, "DIA_Thekla_Hunger_17_02"); //(contemptuously) And that mercenary riffraff, of course.
+		AI_Output (self, other, "DIA_Thekla_Hunger_17_02"); //And that mercenary riffraff, of course.
 	}
 	else if (other.guild == GIL_SLD)
 	|| 		(other.guild == GIL_DJG)

@@ -367,7 +367,7 @@ FUNC VOID DIA_PC_Thief_DI_UndeadDragonDead_Info()
 		AI_Output (self ,other,"DIA_PC_Thief_DI_UndeadDragonDead_11_01"); //Now will you look at this. I've never seen such a construction all my life.
 		AI_Output (self ,other,"DIA_PC_Thief_DI_UndeadDragonDead_11_02"); //How in earth did you manage to get past that thing?
 		AI_Output (other,self ,"DIA_PC_Thief_DI_UndeadDragonDead_15_03"); //I was lucky, I suppose.
-		AI_Output (self ,other,"DIA_PC_Thief_DI_UndeadDragonDead_11_04"); //(laughs) If you say so.
+		AI_Output (self ,other,"DIA_PC_Thief_DI_UndeadDragonDead_11_04"); //If you say so.
 	}
 	else
 	{

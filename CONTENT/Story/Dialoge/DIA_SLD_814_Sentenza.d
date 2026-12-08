@@ -62,7 +62,7 @@ FUNC VOID DIA_Sentenza_Hello_Info()
 func void DIA_Sentenza_Hello_JustLooking()
 {
 	AI_Output (other, self,"DIA_Sentenza_Hello_JustLooking_15_00"); //I wanted to have a look around, that's all.
-	AI_Output (self ,other,"DIA_Sentenza_Hello_JustLooking_09_01"); //(laughs) There's a heap of trouble here for men like you! Are you telling me you just want to look around?
+	AI_Output (self ,other,"DIA_Sentenza_Hello_JustLooking_09_01"); //There's a heap of trouble here for men like you! Are you telling me you just want to look around?
 	AI_Output (self ,other,"DIA_Sentenza_Hello_JustLooking_09_02"); //Ha! You're headed for the court! Why else would you have trudged all the way here, hm?
 	AI_Output (self ,other,"DIA_Sentenza_Hello_JustLooking_09_03"); //So don't give me any of that bullshit and let me search you, and you can go on your way.
 	
@@ -74,7 +74,7 @@ func void DIA_Sentenza_Hello_JustLooking()
 func void DIA_Sentenza_Hello_NotYourBusiness()
 {
 	AI_Output (other, self,"DIA_Sentenza_Hello_NotYourBusiness_15_00"); //How would that be any concern of yours?
-	AI_Output (self ,other,"DIA_Sentenza_Hello_NotYourBusiness_09_01"); //(sighs) Then I'll have to explain it to you carefully.
+	AI_Output (self ,other,"DIA_Sentenza_Hello_NotYourBusiness_09_01"); //Then I'll have to explain it to you carefully.
 	
 	AI_StopProcessInfos (self);
 	
@@ -122,7 +122,7 @@ func void DIA_Sentenza_Hello_SearchMe()
 func void DIA_Sentenza_Hello_HandsOff()
 {
 	AI_Output (other, self,"DIA_Sentenza_Hello_HandsOff_15_00"); //Just keep your fingers to yourself!
-	AI_Output (self ,other,"DIA_Sentenza_Hello_HandsOff_09_01"); //(threatening) Or what?
+	AI_Output (self ,other,"DIA_Sentenza_Hello_HandsOff_09_01"); //Or what?
 	
 	Info_ClearChoices	(DIA_Sentenza_Hello);
 	Info_AddChoice		(DIA_Sentenza_Hello, "Or nothing. Search me, then!"						,DIA_Sentenza_Hello_SearchMe);
@@ -188,7 +188,7 @@ func void DIA_Sentenza_Vzwei_SearchMe()
 func void DIA_Sentenza_Vzwei_HandsOff()
 {
 	AI_Output (other, self,"DIA_Sentenza_Vzwei_HandsOff_15_00"); //Take your grubby paws off of me!
-	AI_Output (self ,other,"DIA_Sentenza_Vzwei_HandsOff_09_01"); //(menacing) So? Apparently you've got a bit more on you this time!
+	AI_Output (self ,other,"DIA_Sentenza_Vzwei_HandsOff_09_01"); //So? Apparently you've got a bit more on you this time!
 	
 	AI_StopProcessInfos(self);
 	B_Attack(self, other, AR_NONE, 1);
@@ -220,7 +220,7 @@ FUNC VOID DIA_Sentenza_WannaJoin_Info()
 {	
 	AI_Output (other, self, "DIA_Sentenza_WannaJoin_15_00"); //I have come to join you!
 	AI_Output (self, other, "DIA_Sentenza_WannaJoin_09_01"); //Nice for you.
-	AI_Output (self, other, "DIA_Sentenza_WannaJoin_09_02"); //(casual) Do you understand that the mercenaries are going to vote whether you get to join them or not?
+	AI_Output (self, other, "DIA_Sentenza_WannaJoin_09_02"); //Do you understand that the mercenaries are going to vote whether you get to join them or not?
 };
 
 // ************************************************************
@@ -252,7 +252,7 @@ FUNC VOID DIA_Sentenza_Vote_Info()
 	
 	if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_LOST)
 	{
-		AI_Output (self, other, "DIA_Sentenza_Vote_09_01"); //Just because you beat me? (laughs) No.
+		AI_Output (self, other, "DIA_Sentenza_Vote_09_01"); //Just because you beat me? No.
 	}
 	else if (Npc_HasItems (self, itmi_gold) >= 50)
 	&& 		( (Sentenza_GoldTaken == TRUE) ||	(Sentenza_GoldGiven == TRUE) )
@@ -390,7 +390,7 @@ FUNC INT DIA_Sentenza_AufsMaul_Condition()
 FUNC VOID DIA_Sentenza_AufsMaul_Info()
 {	
 	AI_Output (other, self, "DIA_Sentenza_AufsMaul_15_00"); //Say, is that a face you have at the front of your head, or is it a butt?
-	AI_Output (self, other, "DIA_Sentenza_AufsMaul_09_01"); //(laughs angrily) Okay, that's the way you want it...
+	AI_Output (self, other, "DIA_Sentenza_AufsMaul_09_01"); //Okay, that's the way you want it...
 	
 	AI_StopProcessInfos(self);
 	B_Attack(self, other, AR_NONE, 1);
@@ -457,7 +457,7 @@ FUNC VOID DIA_Sentenza_PERM_Info()
 	AI_Output (self, other, "DIA_Sentenza_PERM_09_01"); //Not many people come this way, but up to now every one of them has paid my toll.
 	if (Npc_HasItems (self, itmi_gold) < 50)
 	{
-		AI_Output (self, other, "DIA_Sentenza_PERM_09_02"); //Except you. (grins)
+		AI_Output (self, other, "DIA_Sentenza_PERM_09_02"); //Except you.
 	};
 };
 

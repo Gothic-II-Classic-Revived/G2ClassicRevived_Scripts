@@ -67,7 +67,7 @@ FUNC INT DIA_VLK_1_PEOPLE_Condition()
 FUNC VOID DIA_VLK_1_PEOPLE_Info()
 {	
 	AI_Output (other, self, "DIA_VLK_1_PEOPLE_15_00"); //Who are the important figures around here?
-	AI_Output (self, other, "DIA_VLK_1_PEOPLE_01_01"); //(laughs) Up until recently, it was the governor and the judge. But then the paladins came and took over the city.
+	AI_Output (self, other, "DIA_VLK_1_PEOPLE_01_01"); //Up until recently, it was the governor and the judge. But then the paladins came and took over the city.
 	AI_Output (self, other, "DIA_VLK_1_PEOPLE_01_02"); //Lord Hagen is their leader. He's the new governor, more or less.
 	AI_Output (self, other, "DIA_VLK_1_PEOPLE_01_03"); //Lord Andre is his right hand man. He leads the city guard and acts a judge as well.
 	AI_Output (self, other, "DIA_VLK_1_PEOPLE_01_04"); //Everyone in the city who is guilty of something has to answer to him.

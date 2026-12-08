@@ -268,7 +268,7 @@ func int DIA_Wolf_Stadt_Condition ()
 func void DIA_Wolf_Stadt_Info ()
 {
 	AI_Output (other, self, "DIA_Wolf_Stadt_15_00"); //Have you tried finding a job in town?
-	AI_Output (self, other, "DIA_Wolf_Stadt_08_01"); //In the city? (laughs) Wild horses couldn't drag me there.
+	AI_Output (self, other, "DIA_Wolf_Stadt_08_01"); //In the city? Wild horses couldn't drag me there.
 	AI_Output (self, other, "DIA_Wolf_Stadt_08_02"); //Or do you think I would want to work there as a militia soldier? I can just imagine myself in that courtier's uniform.
 	AI_Output (self, other, "DIA_Wolf_Stadt_08_03"); //And then that obsession with obedience. Nah, forget it - there may not be anything to do here on the farm, but at least I can do what I want.
 };
@@ -761,7 +761,7 @@ func void DIA_Wolf_KnowWhereEnemy_Info ()
 	if (crewmember_count >= Max_Crew)
 	{
 		AI_Output			(other,self , "DIA_Wolf_KnowWhereEnemy_15_02"); //I just remembered that I've actually got enough people already.
-		AI_Output			(self, other, "DIA_Wolf_KnowWhereEnemy_08_03"); //(angry) So THAT'S the way it is. First you wave a red flag at me and then nothing comes of it, eh?
+		AI_Output			(self, other, "DIA_Wolf_KnowWhereEnemy_08_03"); //So THAT'S the way it is. First you wave a red flag at me and then nothing comes of it, eh?
 		AI_Output			(self, other, "DIA_Wolf_KnowWhereEnemy_08_04"); //Screw you. I hope your tub sinks.
 		AI_StopProcessInfos (self);
 	}

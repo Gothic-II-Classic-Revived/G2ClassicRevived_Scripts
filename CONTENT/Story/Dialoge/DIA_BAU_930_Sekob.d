@@ -200,7 +200,7 @@ func void DIA_Sekob_Defeated_Info ()
 	AI_Output (other, self, "DIA_Sekob_Defeated_15_00"); //Where do you have the money!?!
 	AI_Output (self, other, "DIA_Sekob_Defeated_01_01"); //Don't hit me again, please. I'll do whatever you say.
 	AI_Output (other, self, "DIA_Sekob_Defeated_15_02"); //Pay your rent, then.
-	AI_Output (self, other, "DIA_Sekob_Defeated_01_03"); //(whining) But sir, I don't have anything. I'm just a poor wretch, and half-starved.
+	AI_Output (self, other, "DIA_Sekob_Defeated_01_03"); //But sir, I don't have anything. I'm just a poor wretch, and half-starved.
 	AI_Output (self, other, "DIA_Sekob_Defeated_01_04"); //My last harvest dried up completely. I WANT to pay my rent, but I just don't HAVE anything. Have pity.
 
 	Info_ClearChoices	(DIA_Sekob_Defeated);
@@ -220,10 +220,10 @@ func void DIA_Sekob_Defeated_Weich()
 			func void B_Sekob_Kassieren()
 			{
 				AI_Output (other, self, "DIA_Sekob_Kassieren_15_00"); //Cut out that piffle. It rains here all the time, and your larders are full. Pay your rent, now, or I'll kill you.
-				AI_Output (self, other, "DIA_Sekob_Kassieren_01_01"); //(obsequious) No, please, here take the gold. I'll even add a bonus if you let me live.
+				AI_Output (self, other, "DIA_Sekob_Kassieren_01_01"); //No, please, here take the gold. I'll even add a bonus if you let me live.
 				B_GiveInvItems (self, other, ItMi_Gold, 60);
 				AI_Output (other, self, "DIA_Sekob_Kassieren_15_02"); //See, that wasn't so hard.
-				AI_Output (self ,other, "DIA_Sekob_Kassieren_01_03"); //(despairing) I'm ruined.
+				AI_Output (self ,other, "DIA_Sekob_Kassieren_01_03"); //I'm ruined.
 				Sekob_Pachtbezahlt = TRUE;
 			
 				AI_StopProcessInfos (self);	
@@ -327,7 +327,7 @@ func int DIA_Sekob_PERMKAP1_Condition ()
 func void DIA_Sekob_PERMKAP1_Info ()
 {
 	AI_Output (other, self, "DIA_Sekob_PERMKAP1_15_00"); //The next time you'll pay on time, understand?
-	AI_Output (self, other, "DIA_Sekob_PERMKAP1_01_01"); //(to himself) What did I do to deserve this...
+	AI_Output (self, other, "DIA_Sekob_PERMKAP1_01_01"); //What did I do to deserve this...
 	AI_StopProcessInfos (self);
 };
 
@@ -700,7 +700,7 @@ func void DIA_Sekob_Heilung_Info ()
 	if (DIA_Sekob_Heilung_oneTime == FALSE)
 	{
 		AI_Output			(self, other, "DIA_Sekob_Heilung_01_01"); //Yeah, that's right. YOU are my problem, filthy magician. Just go away, otherwise I'll skin you alive.
-		AI_Output			(other, self, "DIA_Sekob_Heilung_15_02"); //(to himself) A difficult case.
+		AI_Output			(other, self, "DIA_Sekob_Heilung_15_02"); //A difficult case.
 	
 		B_NpcClearObsessionByDMT (self);
 		DIA_Sekob_Heilung_oneTime = TRUE;
@@ -708,7 +708,7 @@ func void DIA_Sekob_Heilung_Info ()
 	else
 	{
 		AI_Output			(self, other, "DIA_Sekob_Heilung_01_03"); //You just won't listen, will you?
-		AI_Output			(other, self, "DIA_Sekob_Heilung_15_04"); //(to himself) A hopeless case.
+		AI_Output			(other, self, "DIA_Sekob_Heilung_15_04"); //A hopeless case.
 		B_NpcClearObsessionByDMT (self);
 		B_Attack (self, other, AR_NONE, 1);
 	};

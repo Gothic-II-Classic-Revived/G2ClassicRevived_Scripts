@@ -120,7 +120,7 @@ FUNC INT DIA_Constantino_Heilung_Condition()
 FUNC VOID DIA_Constantino_Heilung_Info()
 {
 	AI_Output (other, self,"DIA_Constantino_Heilung_15_00"); //I'm in need of healing.
-	AI_Output (self, other,"DIA_Constantino_Heilung_10_01"); //(curtly) Why, are you injured?
+	AI_Output (self, other,"DIA_Constantino_Heilung_10_01"); //Why, are you injured?
 	
 	Info_ClearChoices (DIA_Constantino_Heilung);
 	Info_AddChoice 	  (DIA_Constantino_Heilung,"Not really.",DIA_Constantino_Heilung_Nein);
@@ -309,10 +309,10 @@ FUNC INT DIA_Constantino_BringHerbs_Condition()
 FUNC VOID DIA_Constantino_BringHerbs_Info()
 {
 	AI_Output (other, self,"DIA_Constantino_BringHerbs_15_00"); //What will I have to do to become YOUR apprentice?
-	AI_Output (self, other,"DIA_Constantino_BringHerbs_10_01"); //(sighs) I couldn't bear yet ANOTHER dilettante on my conscience.
+	AI_Output (self, other,"DIA_Constantino_BringHerbs_10_01"); //I couldn't bear yet ANOTHER dilettante on my conscience.
 	AI_Output (self, other,"DIA_Constantino_BringHerbs_10_02"); //There is a multitude of herbs out there. Used in different variations, they develop the most diverse effects.
 	AI_Output (self, other,"DIA_Constantino_BringHerbs_10_03"); //You probably don't even know half of them.
-	AI_Output (self, other,"DIA_Constantino_BringHerbs_10_04"); //(sighs) Here - this is a list of the most important plants.
+	AI_Output (self, other,"DIA_Constantino_BringHerbs_10_04"); //Here - this is a list of the most important plants.
 	B_GiveInvItems (self, other, ItWr_Kraeuterliste, 1);
 	AI_Output (self, other,"DIA_Constantino_BringHerbs_10_05"); //Bring me a plant of each kind, and I might reconsider taking you in as an apprentice.
 	
@@ -563,7 +563,7 @@ FUNC VOID DIA_Constantino_LEHRLING_Info()
 	}
 	else //CITY CRIME > 0
 	{
-		AI_Output (self, other,"DIA_Constantino_LEHRLING_10_25"); //(irritated) No way! I have heard rumors that you stand accused as a criminal here in Khorinis!
+		AI_Output (self, other,"DIA_Constantino_LEHRLING_10_25"); //No way! I have heard rumors that you stand accused as a criminal here in Khorinis!
 		AI_Output (self, other,"DIA_Constantino_LEHRLING_10_26"); //I shall not take you on as an apprentice until you have settled this matter with the commander of the city guard.
 	};
 };
@@ -571,7 +571,7 @@ FUNC VOID DIA_Constantino_LEHRLING_Info()
 func void DIA_Constantino_LEHRLING_Yes()
 {
 	AI_Output (other, self,"DIA_Constantino_LEHRLING_Yes_15_00"); //Yes, Master.
-	AI_Output (self, other,"DIA_Constantino_LEHRLING_Yes_10_01"); //(sighs) All right then! I hope I'm not going to regret this decision.
+	AI_Output (self, other,"DIA_Constantino_LEHRLING_Yes_10_01"); //All right then! I hope I'm not going to regret this decision.
 	AI_Output (self, other,"DIA_Constantino_LEHRLING_Yes_10_02"); //From this moment, you may consider yourself my apprentice.
 	Player_IsApprentice = APP_Constantino;
 	Npc_ExchangeRoutine (Lothar, "START");
@@ -625,7 +625,7 @@ FUNC VOID DIA_Constantino_AlsLehrling_Info()
 {
 	if (B_GetGreatestPetzCrime (self) > CRIME_NONE)
 	{
-		AI_Output (self, other,"DIA_Constantino_AlsLehrling_10_00"); //(irritated) I refuse to instruct you any further as long as you are accused of a crime in town.
+		AI_Output (self, other,"DIA_Constantino_AlsLehrling_10_00"); //I refuse to instruct you any further as long as you are accused of a crime in town.
 		AI_Output (self, other,"DIA_Constantino_AlsLehrling_10_01"); //Go to Lord Andre and set matters right again.
 		Constantino_Lehrling_Day = Wld_GetDay();
 		AI_StopProcessInfos(self);
@@ -814,14 +814,14 @@ func void DIA_Constantino_MushroomsRunning_Why()
 		AI_Output (self, other,"DIA_Constantino_MushroomsRunning_Why_10_03"); //Murky mushrooms are full of magic energy. And every time you eat one, a little bit of this energy will accumulate in your body.
 		AI_Output (self, other,"DIA_Constantino_MushroomsRunning_Why_10_04"); //Once you have eaten a sufficient amount of these mushrooms, your magic energy will increase...
 		AI_Output (self, other,"DIA_Constantino_MushroomsRunning_Why_10_05"); //If I had told you that earlier, you would have gobbled up all the mushrooms yourself, wouldn't you?
-		AI_Output (other, self,"DIA_Constantino_MushroomsRunning_Why_15_06"); //(sighs) Oh, man!
+		AI_Output (other, self,"DIA_Constantino_MushroomsRunning_Why_15_06"); //Oh, man!
 		
 		Player_KnowsDunkelpilzBonus = TRUE;
 		Info_ClearChoices (DIA_Constantino_MushroomsRunning);
 	}
 	else // 1 - 49
 	{
-		AI_Output (self, other,"DIA_Constantino_MushroomsRunning_Why_10_07"); //You have already asked me that. (mischievously) Who knows, maybe some day I'll actually tell you...
+		AI_Output (self, other,"DIA_Constantino_MushroomsRunning_Why_10_07"); //You have already asked me that. Who knows, maybe some day I'll actually tell you...
 	};
 };
 

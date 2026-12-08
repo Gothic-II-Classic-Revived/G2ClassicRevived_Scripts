@@ -74,7 +74,7 @@ func void DIA_Sylvio_Thekla_Info ()
 	AI_Output (other, self, "DIA_Sylvio_Thekla_15_00"); //Thekla has a problem with you.
 	AI_Output (self, other, "DIA_Sylvio_Thekla_09_01"); //So? What is the dear lady's problem? And why doesn't she come herself?
 	AI_Output (other, self, "DIA_Sylvio_Thekla_15_02"); //You know that damn well...
-	AI_Output (self, other, "DIA_Sylvio_Thekla_09_03"); //(cynically friendly) Why don't you go discuss that with my friend Bullco for a while?
+	AI_Output (self, other, "DIA_Sylvio_Thekla_09_03"); //Why don't you go discuss that with my friend Bullco for a while?
 
 	Sylvio_angequatscht = Sylvio_angequatscht + 1;
 	AI_StopProcessInfos (self);
@@ -128,8 +128,8 @@ func int DIA_Sylvio_AboutLee_Condition ()
 func void DIA_Sylvio_AboutLee_Info ()
 {
 	AI_Output (other, self, "DIA_Sylvio_AboutLee_15_00"); //What do you think of Lee?
-	AI_Output (self, other, "DIA_Sylvio_AboutLee_09_01"); //(lightly ironic) Oh, he's a good fighter. I wouldn't ever want to pick a fight with him.
-	AI_Output (self, other, "DIA_Sylvio_AboutLee_09_02"); //(cold) Unless, of course, it couldn't be avoided.
+	AI_Output (self, other, "DIA_Sylvio_AboutLee_09_01"); //Oh, he's a good fighter. I wouldn't ever want to pick a fight with him.
+	AI_Output (self, other, "DIA_Sylvio_AboutLee_09_02"); //Unless, of course, it couldn't be avoided.
 	
 	Sylvio_angequatscht = Sylvio_angequatscht + 1;
 	AI_StopProcessInfos (self);

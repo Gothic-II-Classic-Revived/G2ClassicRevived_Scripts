@@ -153,7 +153,7 @@ func int DIA_Valentino_WASNUETZLICHES_Condition ()
 
 func void DIA_Valentino_WASNUETZLICHES_Info ()
 {
-	AI_Output (other, self, "DIA_Valentino_Add_15_03"); //(calmly) Do you have anything else to tell me?
+	AI_Output (other, self, "DIA_Valentino_Add_15_03"); //Do you have anything else to tell me?
 	//AI_Output			(other, self, "DIA_Valentino_WASNUETZLICHES_15_00"); //Kannst du mir was Nützliches über die Stadt erzählen?
 	
 	if (self.aivar[AIV_DefeatedByPlayer] == TRUE)

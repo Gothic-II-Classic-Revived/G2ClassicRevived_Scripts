@@ -87,7 +87,7 @@ func void DIA_Lobart_STOLENCLOTHS_HereYouGo ()
 {
 	AI_Output (other, self, "DIA_Lobart_STOLENCLOTHS_HereYouGo_15_00"); //Here, take them back.
 	AI_Output (self, other, "DIA_Lobart_STOLENCLOTHS_HereYouGo_05_01"); //If you want them, you can PAY for them!
-	AI_Output (self, other, "DIA_Lobart_STOLENCLOTHS_HereYouGo_05_02"); //(curt) Now go make yourself useful!
+	AI_Output (self, other, "DIA_Lobart_STOLENCLOTHS_HereYouGo_05_02"); //Now go make yourself useful!
 	
 	B_GiveInvItems (other, self, ItAr_BAU_L, 1);
 	
@@ -97,7 +97,7 @@ func void DIA_Lobart_STOLENCLOTHS_HereYouGo ()
 func void DIA_Lobart_STOLENCLOTHS_DontHaveIt ()
 {
 	AI_Output (other, self, "DIA_Lobart_STOLENCLOTHS_DontHaveIt_15_00"); //I don't have them any more.
-	AI_Output (self, other, "DIA_Lobart_STOLENCLOTHS_DontHaveIt_05_01"); //You already sold them, huh? (ranting) I'll teach you, laddie!
+	AI_Output (self, other, "DIA_Lobart_STOLENCLOTHS_DontHaveIt_05_01"); //You already sold them, huh? I'll teach you, laddie!
 	
 	Lobart_Kleidung_gestohlen = TRUE;
 	AI_StopProcessInfos (self);	
@@ -107,7 +107,7 @@ func void DIA_Lobart_STOLENCLOTHS_DontHaveIt ()
 func void DIA_Lobart_STOLENCLOTHS_ForgetIt ()
 {
 	AI_Output (other, self, "DIA_Lobart_STOLENCLOTHS_ForgetIt_15_00"); //Forget it!
-	AI_Output (self, other, "DIA_Lobart_STOLENCLOTHS_ForgetIt_05_01"); //(ranting) I'll teach you, laddie!
+	AI_Output (self, other, "DIA_Lobart_STOLENCLOTHS_ForgetIt_05_01"); //I'll teach you, laddie!
 	
 	Lobart_Kleidung_gestohlen = TRUE;
 	AI_StopProcessInfos (self);	
@@ -143,7 +143,7 @@ func void DIA_Lobart_Hallo_Info ()
 	if (hero.guild == GIL_NONE)
 	{
 		AI_Output (self, other, "DIA_Lobart_Hallo_05_00"); //Why are you hanging around on my land?
-		AI_Output (self, other, "DIA_Lobart_Hallo_05_01"); //(appraising) Whose side are you on? The rebelling farmers or the King?
+		AI_Output (self, other, "DIA_Lobart_Hallo_05_01"); //Whose side are you on? The rebelling farmers or the King?
 	
 		Info_ClearChoices	(DIA_Lobart_Hallo);
 		Info_AddChoice		(DIA_Lobart_Hallo, "I don't understand...", DIA_Lobart_Hallo_What );
@@ -170,7 +170,7 @@ func void DIA_Lobart_Hallo_ForThePeasants()
 func void DIA_Lobart_Hallo_ForTheKing()
 {
 	AI_Output (other, self, "DIA_Lobart_Hallo_ForTheKing_15_00"); //I'm for the King!
-	AI_Output (self, other, "DIA_Lobart_Hallo_ForTheKing_05_01"); //(contemptuous) 'For the King!' That's what the city guard said when they took half my sheep.
+	AI_Output (self, other, "DIA_Lobart_Hallo_ForTheKing_05_01"); //'For the King!' That's what the city guard said when they took half my sheep.
 	AI_Output (self, other, "DIA_Lobart_Hallo_ForTheKing_05_02"); //But where are those bastards when we have to keep the bandits off our backs? Where will they be when the orcs invade us?
 	AI_Output (self, other, "DIA_Lobart_Hallo_ForTheKing_05_03"); //I'll tell you: in the city, behind thick walls.
 	AI_Output (self, other, "DIA_Lobart_Hallo_ForTheKing_05_04"); //So, leave me alone with the King.
@@ -444,7 +444,7 @@ func void DIA_Lobart_SldInfo_Info ()
 {
 	AI_Output (other, self, "DIA_Lobart_SldInfo_15_00"); //Who are those mercenaries that Onar hired?
 	AI_Output (self, other, "DIA_Lobart_SldInfo_05_01"); //I don't know much about the fellows. Supposedly, a lot of them are former prisoners from the mining colony.
-	AI_Output (self, other, "DIA_Lobart_SldInfo_05_02"); //(scornful) Everybody knows what you can expect from them...
+	AI_Output (self, other, "DIA_Lobart_SldInfo_05_02"); //Everybody knows what you can expect from them...
 };
 
 ///////////////////////////////////////////////////////////////////////
@@ -1107,7 +1107,7 @@ func int DIA_Lobart_ORKPROBLEM_Condition ()
 func void DIA_Lobart_ORKPROBLEM_Info ()
 {
 	AI_Output			(other, self, "DIA_Lobart_ORKPROBLEM_15_00"); //You've got an orc problem.
-	AI_Output			(self, other, "DIA_Lobart_ORKPROBLEM_05_01"); //(ranting) Damnit. Doesn't the stress ever end?
+	AI_Output			(self, other, "DIA_Lobart_ORKPROBLEM_05_01"); //Damnit. Doesn't the stress ever end?
 	AI_Output			(self, other, "DIA_Lobart_ORKPROBLEM_05_02"); //If this goes on, my farm won't be worth 3 gold coins.
 	
 	Log_CreateTopic (TOPIC_LobartsOrKProblem, LOG_MISSION);

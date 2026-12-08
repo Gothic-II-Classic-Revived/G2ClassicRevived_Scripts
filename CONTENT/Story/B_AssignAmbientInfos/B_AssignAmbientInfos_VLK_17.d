@@ -92,7 +92,7 @@ FUNC INT DIA_VLK_17_LOCATION_Condition()
 FUNC VOID DIA_VLK_17_LOCATION_Info()
 {	
 	AI_Output (other, self, "DIA_VLK_17_LOCATION_15_00"); //What are the most interesting places here in Khorinis?
-	AI_Output (self, other, "DIA_VLK_17_LOCATION_17_01"); //(laughs) Maybe you had better ask that of a man. If it's entertainment you want, try the harbor.
+	AI_Output (self, other, "DIA_VLK_17_LOCATION_17_01"); //Maybe you had better ask that of a man. If it's entertainment you want, try the harbor.
 	AI_Output (self, other, "DIA_VLK_17_LOCATION_17_02"); //But if you want to buy something, go to the marketplace at the east gate, or to the lower part of town.
 };
 

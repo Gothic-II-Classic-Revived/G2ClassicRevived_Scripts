@@ -64,7 +64,7 @@ FUNC VOID DIA_Dragon_Rock_Hello_Info()
 	};
 	AI_Output (self, other, "DIA_Dragon_Rock_Hello_20_02"); //I shall tear out your entrails and feed them to the rats.
 	AI_Output (other, self, "DIA_Dragon_Rock_Add_15_00"); //Not so fast. I bear the Eye of Innos. You will obey me and answer my questions.
-	AI_Output (self, other, "DIA_Dragon_Rock_Hello_20_04"); //(bellows) Arrh. Ask your questions.
+	AI_Output (self, other, "DIA_Dragon_Rock_Hello_20_04"); //Arrh. Ask your questions.
 
 };
 

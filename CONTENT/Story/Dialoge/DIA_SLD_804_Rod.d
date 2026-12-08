@@ -47,7 +47,7 @@ FUNC VOID DIA_Rod_Hello_Info()
 	AI_Output (other, self, "DIA_Rod_Hello_15_00"); //How are things?
 	if (other.guild != GIL_SLD)
 	{
-		AI_Output (self, other, "DIA_Rod_Hello_06_01"); //(dismissively) What do YOU want from me, weenie?
+		AI_Output (self, other, "DIA_Rod_Hello_06_01"); //What do YOU want from me, weenie?
 	
 			if (other.guild == GIL_KDF)
 			{
@@ -371,7 +371,7 @@ FUNC INT DIA_Rod_Wette_Condition()
 FUNC VOID DIA_Rod_Wette_Info()
 {	
 	AI_Output (other, self, "DIA_Rod_Wette_15_00"); //I bet I can handle your sword!
-	AI_Output (self, other, "DIA_Rod_Wette_06_01"); //Really? Hmm... (thinking) How much should I relieve you of?
+	AI_Output (self, other, "DIA_Rod_Wette_06_01"); //Really? Hmm... How much should I relieve you of?
 	AI_Output (self, other, "DIA_Rod_Wette_06_02"); //Well, you look like a poor sucker. Let's make it 30 gold pieces! Do you even have that much?
 		
 	Info_ClearChoices (DIA_Rod_Wette);
@@ -399,7 +399,7 @@ func void DIA_Rod_Wette_Yes()
 		Rod_WetteAngenommen = TRUE;
 			
 		AI_Output (other, self, "DIA_Rod_Wette_Yes_15_02"); //Here!
-		AI_Output (self, other, "DIA_Rod_Wette_Yes_06_03"); //(gloating) All right, let's see then how strong you are...
+		AI_Output (self, other, "DIA_Rod_Wette_Yes_06_03"); //All right, let's see then how strong you are...
 		
 		B_GiveInvItems (self, other, ITMW_REVIVED_2H_SWORD_ROD, 1);
 		
@@ -410,7 +410,7 @@ func void DIA_Rod_Wette_Yes()
 			AI_ReadyMeleeWeapon		(other);
 							
 			AI_Output (other, self, "DIA_Rod_Wette_Yes_15_04");//About this strong?!
-			AI_Output (self, other, "DIA_Rod_Wette_Yes_06_05");//(perplexed) Looks like you got me there.
+			AI_Output (self, other, "DIA_Rod_Wette_Yes_06_05");//Looks like you got me there.
 			AI_Output (self, other, "DIA_Rod_Wette_Yes_06_06");//I never expected that. You really don't look like you have that much strength in you.
 			AI_Output (self, other, "DIA_Rod_Wette_Yes_06_07");//Well - I guess I just lost 30 gold pieces. Here you are.
 			B_GiveInvItems (self, other, itmi_gold, 60);
@@ -420,7 +420,7 @@ func void DIA_Rod_Wette_Yes()
 		else
 		{
 			AI_Output (other, self, "DIA_Rod_Wette_Yes_15_08"); //I can't wield this weapon.
-			AI_Output (self, other, "DIA_Rod_Wette_Yes_06_09");//(laughs) That's what I'm saying!
+			AI_Output (self, other, "DIA_Rod_Wette_Yes_06_09");//That's what I'm saying!
 		};
 		
 		AI_Output (self, other, "DIA_Rod_Wette_Yes_06_10");//And now give me back my weapon.
@@ -463,7 +463,7 @@ func void DIA_Rod_Wette_GiveBack2()
 func void DIA_Rod_Wette_KeepIt()
 {
 	AI_Output (other, self, "DIA_Rod_Wette_KeepIt_15_00"); //I think not...
-	AI_Output (self, other, "DIA_Rod_Wette_KeepIt_06_01"); //(threatening) What was that?
+	AI_Output (self, other, "DIA_Rod_Wette_KeepIt_06_01"); //What was that?
 	AI_Output (other, self, "DIA_Rod_Wette_KeepIt_15_02"); //I think I'm going to keep it a little longer.
 	AI_Output (self, other, "DIA_Rod_Wette_KeepIt_06_03"); //Just you wait, you bastard!
 	

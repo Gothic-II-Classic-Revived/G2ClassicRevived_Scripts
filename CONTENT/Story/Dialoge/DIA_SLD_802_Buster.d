@@ -109,8 +109,8 @@ func void DIA_Buster_Hello_GoingToFarm()
 func void DIA_Buster_Hello_ImNoDanger()
 {
 	AI_Output (other,self ,"DIA_Buster_Hello_ImNoDanger_15_00"); //You've got that right.
-	AI_Output (self ,other,"DIA_Buster_Hello_ImNoDanger_13_01"); //(smugly) Yep, over the years you learn to spot these things, buddy.
-	AI_Output (self ,other,"DIA_Buster_Hello_ImNoDanger_13_02"); //We get to fight orcs here more often than not. Or the guards from town. Persistent little buggers, they are. (laughs)
+	AI_Output (self ,other,"DIA_Buster_Hello_ImNoDanger_13_01"); //Yep, over the years you learn to spot these things, buddy.
+	AI_Output (self ,other,"DIA_Buster_Hello_ImNoDanger_13_02"); //We get to fight orcs here more often than not. Or the guards from town. Persistent little buggers, they are.
 	
 	Info_ClearChoices	(DIA_Buster_Hello);
 
@@ -122,8 +122,8 @@ func void DIA_Buster_Hello_ImNoDanger()
 func void DIA_Buster_Hello_SlewBeasts()
 {
 	AI_Output (other,self ,"DIA_Buster_Hello_SlewBeasts_15_00"); //I've killed a beast or two on occasion.
-	AI_Output (self ,other,"DIA_Buster_Hello_SlewBeasts_13_01"); //Ha! (laughs) You probably flattened a few weevils in the fields and chased a couple of rats from their holes.
-	AI_Output (self ,other,"DIA_Buster_Hello_SlewBeasts_13_02"); //We're dealing with orcs here! Well, yeah, and with those scummy city guards. (derisive laugh)
+	AI_Output (self ,other,"DIA_Buster_Hello_SlewBeasts_13_01"); //Ha! You probably flattened a few weevils in the fields and chased a couple of rats from their holes.
+	AI_Output (self ,other,"DIA_Buster_Hello_SlewBeasts_13_02"); //We're dealing with orcs here! Well, yeah, and with those scummy city guards.
 	
 	Info_ClearChoices	(DIA_Buster_Hello);
 
@@ -146,7 +146,7 @@ func void DIA_Buster_Hello_WannaTestIt()
 func void DIA_Buster_Hello_Impressive()
 {
 	AI_Output (other,self ,"DIA_Buster_Hello_Impressive_15_00"); //Impressive.
-	AI_Output (self ,other,"DIA_Buster_Hello_Impressive_13_01"); //(laughs) That's our business, kid! We even produce our own weapons and armor!
+	AI_Output (self ,other,"DIA_Buster_Hello_Impressive_13_01"); //That's our business, kid! We even produce our own weapons and armor!
 	AI_Output (self ,other,"DIA_Buster_Hello_Impressive_13_02"); //We defy death every day. But a country bumpkin like you wouldn't know about that.
 	
 	Info_ClearChoices	(DIA_Buster_Hello);
@@ -158,7 +158,7 @@ func void DIA_Buster_Hello_Impressive()
 func void DIA_Buster_Hello_IfYouSaySo()
 {
 	AI_Output (other,self ,"DIA_Buster_Hello_IfYouSaySo_15_00"); //Whatever you say.
-	AI_Output (self ,other,"DIA_Buster_Hello_IfYouSaySo_13_01"); //(with a bored grunt) Get a move on, you wimp!
+	AI_Output (self ,other,"DIA_Buster_Hello_IfYouSaySo_13_01"); //Get a move on, you wimp!
 
 	AI_StopProcessInfos	(self);
 };
@@ -176,8 +176,8 @@ func void DIA_Buster_Hello_LetMeShowYou()
 func void DIA_Buster_Hello_SoWhat()
 {
 	AI_Output (other,self ,"DIA_Buster_Hello_SoWhat_15_00"); //So?
-	AI_Output (self ,other,"DIA_Buster_Hello_SoWhat_13_01"); //(snorts) As if you knew what I'm talking about. You think you're mighty strong, don't you?
-	AI_Output (self ,other,"DIA_Buster_Hello_SoWhat_13_02"); //(angry) Maybe it's about time that somebody taught you a lesson!
+	AI_Output (self ,other,"DIA_Buster_Hello_SoWhat_13_01"); //As if you knew what I'm talking about. You think you're mighty strong, don't you?
+	AI_Output (self ,other,"DIA_Buster_Hello_SoWhat_13_02"); //Maybe it's about time that somebody taught you a lesson!
 	
 	Info_ClearChoices	(DIA_Buster_Hello);
 
@@ -188,9 +188,9 @@ func void DIA_Buster_Hello_SoWhat()
 func void DIA_Buster_Hello_RealOrcs()
 {
 	AI_Output (other,self ,"DIA_Buster_Hello_RealOrcs_15_00"); //Do you mean REAL orcs? Those big things?
-	AI_Output (self ,other,"DIA_Buster_Hello_RealOrcs_13_01"); //(sighs) I mean... Just a moment! Are you trying to pull my leg?
-	AI_Output (other,self ,"DIA_Buster_Hello_RealOrcs_15_02"); //(smiling) Far be that from me.
-	AI_Output (self ,other,"DIA_Buster_Hello_RealOrcs_13_03"); //You worm! (stupidly aggressive) You're really asking for it, huh?
+	AI_Output (self ,other,"DIA_Buster_Hello_RealOrcs_13_01"); //I mean... Just a moment! Are you trying to pull my leg?
+	AI_Output (other,self ,"DIA_Buster_Hello_RealOrcs_15_02"); //Far be that from me.
+	AI_Output (self ,other,"DIA_Buster_Hello_RealOrcs_13_03"); //You worm! You're really asking for it, huh?
 	AI_Output (self ,other,"DIA_Buster_Hello_RealOrcs_13_04"); //Then come and show me what you've got, you hero!
 	
 	Info_ClearChoices	(DIA_Buster_Hello);
@@ -470,7 +470,7 @@ FUNC VOID DIA_Buster_LeeLeader_Info()
 {	
 	AI_Output (other, self,"DIA_Buster_LeeLeader_15_00"); //Lee is the leader of the mercenaries, isn't he?
 	AI_Output (self, other,"DIA_Buster_LeeLeader_13_01"); //Right - hey, now I remember where I know you from! You were in the colony, too.
-	AI_Output (other, self,"DIA_Buster_LeeLeader_15_02"); //(sighs) So I was.
+	AI_Output (other, self,"DIA_Buster_LeeLeader_15_02"); //So I was.
 	AI_Output (self, other,"DIA_Buster_LeeLeader_13_03"); //I didn't see you when the big bang happened. Not for a while before that, either.
 	AI_Output (other, self,"DIA_Buster_LeeLeader_15_04"); //I had other problems.
 	AI_Output (self, other,"DIA_Buster_LeeLeader_13_05"); //You've missed out on quite a lot then - things have changed since we were in the slammer together.

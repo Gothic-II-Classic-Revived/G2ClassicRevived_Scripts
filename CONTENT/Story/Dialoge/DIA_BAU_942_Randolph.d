@@ -332,7 +332,7 @@ func void DIA_Randolph_ICHGEBEDIRGELD_Info ()
 
 	if (B_GiveInvItems (other, self, ItMi_Gold,10))
 		{
-			AI_Output			(self, other, "DIA_Randolph_ICHGEBEDIRGELD_06_01"); //(enthusiastically) Really? Thank you so much. I'll repay you soon.
+			AI_Output			(self, other, "DIA_Randolph_ICHGEBEDIRGELD_06_01"); //Really? Thank you so much. I'll repay you soon.
 			AI_Output			(self, other, "DIA_Randolph_ICHGEBEDIRGELD_06_02"); //If I win, I'll even fork out a little more than that. I'll be seeing you.
 		
 			B_LogEntry (TOPIC_Wettsaufen,"The bet's on. I should watch this."); 

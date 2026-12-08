@@ -502,7 +502,7 @@ FUNC VOID DIA_Jarvis_PERM_Info()
 		}
 		else
 		{
-			AI_Output (self, other, "DIA_Jarvis_PERM_04_03"); //Lately, Sylvio's people have been really subdued. (dirty laugh)
+			AI_Output (self, other, "DIA_Jarvis_PERM_04_03"); //Lately, Sylvio's people have been really subdued.
 		};
 	};
 	

@@ -245,7 +245,7 @@ func void DIA_Engrom_BESSEN_Info ()
 	AI_Output			(other, self, "DIA_Engrom_BESSEN_15_00"); //Evil has taken possession of you.
 
 	AI_Output			(other, self, "DIA_Engrom_BESSEN_15_01"); //Let me help you.
-	AI_Output			(self, other, "DIA_Engrom_BESSEN_12_02"); //(screams) Don't touch me!
+	AI_Output			(self, other, "DIA_Engrom_BESSEN_12_02"); //Don't touch me!
 
 	B_NpcClearObsessionByDMT (self);
 		

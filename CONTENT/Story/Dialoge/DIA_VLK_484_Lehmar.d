@@ -41,7 +41,7 @@ func int DIA_Lehmar_ENTSCHULDIGUNG_Condition ()
 func void DIA_Lehmar_ENTSCHULDIGUNG_Info ()
 {
 	AI_Output (other, self, "DIA_Lehmar_ENTSCHULDIGUNG_15_00"); //How's it going?
-	AI_Output (self, other, "DIA_Lehmar_ENTSCHULDIGUNG_09_01"); //(bored) How much do you want?
+	AI_Output (self, other, "DIA_Lehmar_ENTSCHULDIGUNG_09_01"); //How much do you want?
 	AI_Output (other, self, "DIA_Lehmar_ENTSCHULDIGUNG_15_02"); //What do you mean, 'how much'?
 	AI_Output (self, other, "DIA_Lehmar_ENTSCHULDIGUNG_09_03"); //I'm the moneylender and you came to me. What could you want from me? Money, of course.
 };
@@ -167,7 +167,7 @@ func int DIA_Lehmar_WARUMGELD_Condition ()
 func void DIA_Lehmar_WARUMGELD_Info ()
 {
 	AI_Output (other, self, "DIA_Lehmar_WARUMGELD_15_00"); //Do you always throw your money at people like that?
-	AI_Output (self, other, "DIA_Lehmar_WARUMGELD_09_01"); //(amused) Don't worry. You'll be back. Otherwise I'll find you and kill you. It's that simple.
+	AI_Output (self, other, "DIA_Lehmar_WARUMGELD_09_01"); //Don't worry. You'll be back. Otherwise I'll find you and kill you. It's that simple.
 	AI_Output (self, other, "DIA_Lehmar_WARUMGELD_09_02"); //You've got such a distinctive mug that it wouldn't take long for me to find you.
 	AI_Output (self, other, "DIA_Lehmar_WARUMGELD_09_03"); //So don't even think about mucking around with me.
 };
@@ -441,9 +441,9 @@ FUNC INT DIA_Lehmar_BuchWeg_Condition()
  
 FUNC VOID DIA_Lehmar_BuchWeg_Info()
 {	
-	AI_Output (self, other, "DIA_Lehmar_Add_09_00"); //(remorsefully) Some miserable pickpocket has stolen my ledger...
+	AI_Output (self, other, "DIA_Lehmar_Add_09_00"); //Some miserable pickpocket has stolen my ledger...
 	AI_Output (self, other, "DIA_Lehmar_Add_09_01"); //You didn't have anything to do with this business, did you?
-	AI_Output (other, self, "DIA_Addon_Lehmar_Add_15_02"); //(grins) Me? No.
+	AI_Output (other, self, "DIA_Addon_Lehmar_Add_15_02"); //Me? No.
 	AI_Output (self, other, "DIA_Lehmar_Add_09_03"); //Yes, yes, all right. Just get out of here...
 	AI_StopProcessInfos (self);
 };

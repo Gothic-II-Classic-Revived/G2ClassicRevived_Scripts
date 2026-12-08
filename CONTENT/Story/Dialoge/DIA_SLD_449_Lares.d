@@ -110,7 +110,7 @@ func void DIA_Lares_HALLO_Info ()
 	&& (Mil_333_schonmalreingelassen == FALSE)
 	{
 		AI_Output (self, other, "DIA_Lares_HALLO_09_01"); //Did you SWIM here?
-		AI_Output (self, other, "DIA_Lares_HALLO_09_02"); //(laughs) That's one way to get past the guards at the city gate.
+		AI_Output (self, other, "DIA_Lares_HALLO_09_02"); //That's one way to get past the guards at the city gate.
 		B_GivePlayerXP (500); //wer's schafft...	
 	};
 			
@@ -191,7 +191,7 @@ func void DIA_Addon_Lares_Teleportstation_Info ()
 	AI_Output	(other, self, "DIA_Addon_Lares_Teleportstation_15_00"); //Have you ever used a teleporter stone?
 	AI_Output	(self, other, "DIA_Addon_Lares_Teleportstation_09_01"); //No, but I've heard of them. The Water Mages aren't too sure about those things yet.
 	AI_Output	(other, self, "DIA_Addon_Lares_Teleportstation_15_02"); //I've given it a try.
-	AI_Output	(self, other, "DIA_Addon_Lares_Teleportstation_09_03"); //(laughs) Of course you have. You're not afraid of anything, are you?	
+	AI_Output	(self, other, "DIA_Addon_Lares_Teleportstation_09_03"); //Of course you have. You're not afraid of anything, are you?	
 		B_GivePlayerXP (XP_Ambient);
 };
 
@@ -355,7 +355,7 @@ func void DIA_Lares_AboutSld_Sld()
 	AI_Output (other,self,  "DIA_Lares_AboutSld_15_00"); //Tell me more about the mercenaries.
 	AI_Output (self, other, "DIA_Lares_AboutSld_09_01"); //Well, if you're as tough as you were back then, you shouldn't have any problems with them.
 	AI_Output (self, other, "DIA_Lares_AboutSld_09_02"); //Most of them are ruffians and if you can't stand up to them, you won't get far.
-	AI_Output (self, other, "DIA_Lares_AboutSld_09_03"); //(laughs) If you're squeamish, you don't have a chance of landing with them...
+	AI_Output (self, other, "DIA_Lares_AboutSld_09_03"); //If you're squeamish, you don't have a chance of landing with them...
 };	
 func void DIA_Lares_AboutSld_WhyNotYou()
 {
@@ -458,7 +458,7 @@ func int DIA_Lares_WhereGuildOfThieves_Condition ()
 func void DIA_Lares_WhereGuildOfThieves_Info ()
 {
 	AI_Output (other, self, "DIA_Lares_WhereGuildOfThieves_15_00"); //Do you know where I can find the thieves' guild?
-	AI_Output (self, other, "DIA_Lares_WhereGuildOfThieves_09_01"); //(laughs) No offense, but even if I knew, I wouldn't tell you anything.
+	AI_Output (self, other, "DIA_Lares_WhereGuildOfThieves_09_01"); //No offense, but even if I knew, I wouldn't tell you anything.
 	AI_Output (self, other, "DIA_Lares_WhereGuildOfThieves_09_02"); //These people usually react VERY sensitively to things like that.
 	AI_Output (self, other, "DIA_Lares_WhereGuildOfThieves_09_03"); //If you want to get involved with them, you should be very careful.
 };
@@ -522,18 +522,18 @@ func void DIA_Lares_OtherGuild_Info ()
 		if (other.guild == GIL_MIL)
 		{
 			AI_Output (self, other, "DIA_Lares_OtherGuild_09_00"); //You're in the militia now!
-			AI_Output (self, other, "DIA_Lares_OtherGuild_09_01"); //(laughs) I'm gonna laugh myself sick - a former convict in the militia...
+			AI_Output (self, other, "DIA_Lares_OtherGuild_09_01"); //I'm gonna laugh myself sick - a former convict in the militia...
 		}
 		else //GIL_PAL
 		{
 			AI_Output (self, other, "DIA_Lares_OtherGuild_09_02"); //So now you're one of the King's paladins!
 		};
 	
-		AI_Output (self, other, "DIA_Lares_OtherGuild_09_03"); //(mischievously) Only you could pull something like that...
+		AI_Output (self, other, "DIA_Lares_OtherGuild_09_03"); //Only you could pull something like that...
 	
 		if (Lares_WorkForLee == TRUE)
 		{
-			AI_Output (self, other, "DIA_Lares_OtherGuild_09_04"); //(concerned) You won't blow the whistle on me about working for Lee, will you?
+			AI_Output (self, other, "DIA_Lares_OtherGuild_09_04"); //You won't blow the whistle on me about working for Lee, will you?
 			AI_Output (other,self , "DIA_Lares_OtherGuild_15_05"); //But you know me...
 		};
 	};
@@ -629,7 +629,7 @@ func void DIA_Addon_Lares_OnarFarmGuide_Info ()
 
 	AI_Output	(self, other, "DIA_Addon_Lares_ArrivedPortalInterWeiter_09_00"); //What's wrong? Are you still holding up?
 	
-	AI_Output	(other, self, "DIA_Addon_Lares_PortalInterWEITER_15_01"); //(irritated) Yeah, yeah.
+	AI_Output	(other, self, "DIA_Addon_Lares_PortalInterWEITER_15_01"); //Yeah, yeah.
 };
 
 // ************************************************************
@@ -751,7 +751,7 @@ func void DIA_Lares_TEACH_BACK()
 	};
 	if (other.attribute[ATR_STRENGTH] > Lares_MerkeSTR)
 	{
-		AI_Output (self, other, "DIA_Addon_Lares_TEACH_BACK_Add_09_00"); //(appraisingly). Good. Your strength has increased.
+		AI_Output (self, other, "DIA_Addon_Lares_TEACH_BACK_Add_09_00"); //. Good. Your strength has increased.
 	};
 	
 	Info_ClearChoices (DIA_Lares_TEACH);

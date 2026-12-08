@@ -91,7 +91,7 @@ func void DIA_Kati_HALLO_Info ()
 	
 	if (Npc_IsDead (Akil))
 	{
-		AI_Output (self, other, "DIA_Kati_HALLO_16_01"); //(sobs) My beloved husband is dead! Oh Innos, why do you punish me so hard?
+		AI_Output (self, other, "DIA_Kati_HALLO_16_01"); //My beloved husband is dead! Oh Innos, why do you punish me so hard?
 		
 		Npc_ExchangeRoutine	(self,"Start");
 		B_StartOtherRoutine	(Randolph,"Start");

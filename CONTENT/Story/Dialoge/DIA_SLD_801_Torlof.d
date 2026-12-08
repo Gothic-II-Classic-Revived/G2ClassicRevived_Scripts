@@ -49,7 +49,7 @@ func int DIA_Torlof_HALLO_Condition ()
 
 func void DIA_Torlof_HALLO_Info ()
 {
-	AI_Output (self, other, "DIA_Torlof_Hallo_01_00"); //(grumpy) What do you want from me?
+	AI_Output (self, other, "DIA_Torlof_Hallo_01_00"); //What do you want from me?
 };
 
 // ************************************************************
@@ -112,7 +112,7 @@ func void DIA_Torlof_Probe_Info ()
 	if (Npc_KnowsInfo (other, DIA_Lee_OtherSld))
 	{
 		AI_Output (other, self, "DIA_Torlof_Probe_15_02"); //He said you would help me.
-		AI_Output (self, other, "DIA_Torlof_Probe_01_03"); //(sigh) Fine. So here we go: There are two things you have to do before you can join us.
+		AI_Output (self, other, "DIA_Torlof_Probe_01_03"); //Fine. So here we go: There are two things you have to do before you can join us.
 		AI_Output (self, other, "DIA_Torlof_Probe_01_04"); //First: You have to prove that you're capable of mastering the tasks that you will have to fulfill as a mercenary. I'll put you to the test.
 		AI_Output (self, other, "DIA_Torlof_Probe_01_05"); //And second: You have to earn the respect of the other mercenaries.
 		Torlof_Go = TRUE;
@@ -1194,7 +1194,7 @@ func void DIA_Torlof_BEMYCAPTAIN_Info ()
 	AI_Output			(other, self, "DIA_Torlof_BEMYCAPTAIN_15_00"); //You're a sailor?
 	AI_Output			(self, other, "DIA_Torlof_BEMYCAPTAIN_01_01"); //Did you finally catch on to that? Aye, damnit, I'm a sailor. Why do you ask?
 	AI_Output			(other, self, "DIA_Torlof_BEMYCAPTAIN_15_02"); //I could use your abilities. I need to go to an island.
-	AI_Output			(self, other, "DIA_Torlof_BEMYCAPTAIN_01_03"); //(laughs) To an island? You don't even have a ship, let alone a crew to man her.
+	AI_Output			(self, other, "DIA_Torlof_BEMYCAPTAIN_01_03"); //To an island? You don't even have a ship, let alone a crew to man her.
 	AI_Output			(self, other, "DIA_Torlof_BEMYCAPTAIN_01_04"); //No, my boy. If you want to engage my services as a captain and strength teacher, then first you'll have to prove to me that you know what you're talking about.
 	AI_Output			(self, other, "DIA_Torlof_BEMYCAPTAIN_01_05"); //Besides which, I already have other worries. The paladins haven't pulled out of the city as expected.
 	AI_Output			(self, other, "DIA_Torlof_BEMYCAPTAIN_01_06"); //Something serious will have to happen to get them to clear the field.
@@ -1368,7 +1368,7 @@ func void DIA_Torlof_LOSFAHREN_Info ()
 	if ((B_CaptainConditions (self)) == TRUE)
 	{
 	AI_Output			(self, other, "DIA_Torlof_LOSFAHREN_01_01"); //All right. Give me the chart and we're off.
-	AI_Output			(self, other, "DIA_Torlof_LOSFAHREN_01_02"); //(calls) All hands on board.
+	AI_Output			(self, other, "DIA_Torlof_LOSFAHREN_01_02"); //All hands on board.
 	AI_Output			(self, other, "DIA_Torlof_LOSFAHREN_01_03"); //Make sure you really have everything you might need with you. There's no way back.
 	AI_Output			(self, other, "DIA_Torlof_LOSFAHREN_01_04"); //If you're sure, then go bunk down in the captain's cabin. The journey will take a while.
 	AI_StopProcessInfos (self);

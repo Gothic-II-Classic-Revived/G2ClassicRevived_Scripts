@@ -310,11 +310,11 @@ FUNC INT DIA_Richter_PermissionForShip_Condition()
 FUNC VOID DIA_Richter_PermissionForShip_Info ()
 {	
 	AI_Output (other,self ,"DIA_Richter_PermissionForShip_15_00"); //Give me a written authorization for the paladins' ship.
-	AI_Output (self ,other,"DIA_Richter_PermissionForShip_10_01"); //(laughs) You've got to be out of your mind. What do you want me to do?
+	AI_Output (self ,other,"DIA_Richter_PermissionForShip_10_01"); //You've got to be out of your mind. What do you want me to do?
 	AI_Output (other,self ,"DIA_Richter_PermissionForShip_15_02"); //You heard me all right. Give me that authorization, or I'll turn you in to the militia.
-	AI_Output (self ,other,"DIA_Richter_PermissionForShip_10_03"); //(bellows) I shall not be blackmailed. Least of all by you! I shall feed you to the wolves, you miserable piece of scum.
+	AI_Output (self ,other,"DIA_Richter_PermissionForShip_10_03"); //I shall not be blackmailed. Least of all by you! I shall feed you to the wolves, you miserable piece of scum.
 	AI_Output (other,self ,"DIA_Richter_PermissionForShip_15_04"); //Morgahard assaulted the governor by your order. I am in possession of a document which can prove it.
-	AI_Output (self ,other,"DIA_Richter_PermissionForShip_10_05"); //(bellows) Arrh.
+	AI_Output (self ,other,"DIA_Richter_PermissionForShip_10_05"); //Arrh.
 	AI_Output (self ,other,"DIA_Richter_PermissionForShip_10_06"); //You'll be sorry for this. No-one blackmails me and gets away with it.
 	AI_Output (self ,other,"DIA_Richter_PermissionForShip_10_07"); //Here's your authorization. Now leave. I shall deal with you later.
 	CreateInvItems (self,ItWr_ForgedShipLetter_Mis,1);

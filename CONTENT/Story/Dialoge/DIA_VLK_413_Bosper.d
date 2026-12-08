@@ -160,7 +160,7 @@ func void DIA_Bosper_LEHRLING_Info ()
 	if (MIS_Bosper_WolfFurs == LOG_SUCCESS)
 	{
 		// ------ Bosper ------
-		AI_Output (self, other, "DIA_Bosper_LEHRLING_11_01"); //(grins) Great! You seem to know the basics already.
+		AI_Output (self, other, "DIA_Bosper_LEHRLING_11_01"); //Great! You seem to know the basics already.
 		stimmen = stimmen + 1;
 		
 		// ------ Harad ------
@@ -328,7 +328,7 @@ func int DIA_Bosper_OtherMasters_Condition ()
 func void DIA_Bosper_OtherMasters_Info ()
 {
 	AI_Output (other, self, "DIA_Bosper_OtherMasters_15_00"); //What if I want to sign on with one of the other masters?
-	AI_Output (self, other, "DIA_Bosper_OtherMasters_11_01"); //(grumpy) Balderdash!
+	AI_Output (self, other, "DIA_Bosper_OtherMasters_11_01"); //Balderdash!
 	AI_Output (self, other, "DIA_Bosper_OtherMasters_11_02"); //Harad and Matteo already have apprentices.
 	AI_Output (self, other, "DIA_Bosper_OtherMasters_11_03"); //Constantino the alchemist is a loner - and he hasn't taken an apprentice in years.
 	AI_Output (self, other, "DIA_Bosper_OtherMasters_11_04"); //And as for Thorben - everyone knows he's dead broke - he probably couldn't even pay you.
@@ -394,7 +394,7 @@ func void DIA_Bosper_ZUSTIMMUNG_Info ()
 	if (MIS_Bosper_Bogen == LOG_SUCCESS)
 	|| (MIS_Bosper_WolfFurs == LOG_SUCCESS)
 	{
-		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_01"); //(disappointed) I had hoped you would choose me.
+		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_01"); //I had hoped you would choose me.
 		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_02"); //But if that's the way you want it...
 		AI_Output (other, self, "DIA_Bosper_ZUSTIMMUNG_15_03"); //Does that mean you'll vote for me?
 		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_04"); //If none of the other masters objects - yes.
@@ -415,7 +415,7 @@ func void DIA_Bosper_ZUSTIMMUNG_Info ()
 	}
 	else
 	{
-		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_07"); //(sighs) All right! You shall have my approval - but on one condition.
+		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_07"); //All right! You shall have my approval - but on one condition.
 		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_08"); //Work for me, at least for a short time.
 		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_09"); //That way you can find out for yourself whether you like my craft or not.
 		AI_Output (self, other, "DIA_Bosper_ZUSTIMMUNG_11_10"); //And who knows - maybe you'll end up liking it, and you'll stay with me.
@@ -463,7 +463,7 @@ func void DIA_Bosper_Job_Info ()
 	AI_Output (self, other, "DIA_Bosper_Job_11_04"); //If it doesn't take you forever and if the skins are in acceptable condition, I will take you on if you like.
 	if (Npc_KnowsInfo(other, DIA_Bosper_OtherMasters))
 	{
-		AI_Output (self, other, "DIA_Bosper_Job_11_05"); //Or (sighs) you can start with one of the other masters - if that's what you really want.
+		AI_Output (self, other, "DIA_Bosper_Job_11_05"); //Or you can start with one of the other masters - if that's what you really want.
 	};
 	
 	MIS_Bosper_WolfFurs = LOG_RUNNING;
@@ -757,7 +757,7 @@ FUNC VOID DIA_Bosper_AlsLehrling_Info()
 	&& (Bosper_MILKommentar == FALSE)
 	{
 		AI_Output (self, other,"DIA_Bosper_AlsLehrling_11_00"); //You up and joined the militia, eh?
-		AI_Output (self, other,"DIA_Bosper_AlsLehrling_11_01"); //Not that I care. Just as long as, besides orcs and bandits, you hunt a few wolves as well. (grins)
+		AI_Output (self, other,"DIA_Bosper_AlsLehrling_11_01"); //Not that I care. Just as long as, besides orcs and bandits, you hunt a few wolves as well.
 		Bosper_MILKommentar = TRUE;
 	}
 	

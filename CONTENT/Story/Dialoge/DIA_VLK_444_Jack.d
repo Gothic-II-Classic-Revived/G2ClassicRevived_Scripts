@@ -435,7 +435,7 @@ func void DIA_Jack_BEMYCAPTAIN_seaman ()
 	AI_Output			(other, self, "DIA_Jack_BEMYCAPTAIN_seaman_15_00"); //I need your experience as a sailor.
 	AI_Output			(self, other, "DIA_Jack_BEMYCAPTAIN_seaman_14_01"); //Shiver me timbers. What are you planning to do, matey? You're not fixing to board the King's war galley, are you?
 	AI_Output			(other, self, "DIA_Jack_BEMYCAPTAIN_seaman_15_02"); //Who knows?
-	AI_Output			(self, other, "DIA_Jack_BEMYCAPTAIN_seaman_14_03"); //(laughs) That would be something. Oh well. But I can't give up my lighthouse just like that. Mmh. What shall we do about that?
+	AI_Output			(self, other, "DIA_Jack_BEMYCAPTAIN_seaman_14_03"); //That would be something. Oh well. But I can't give up my lighthouse just like that. Mmh. What shall we do about that?
 	
 	Log_CreateTopic (TOPIC_Captain, LOG_MISSION);                                                                                                                        
 	Log_SetTopicStatus(TOPIC_Captain, LOG_RUNNING);                                                                                                                      

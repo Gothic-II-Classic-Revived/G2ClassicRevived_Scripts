@@ -139,7 +139,7 @@ func void DIA_Ruga_Train_Info ()
 	else if ((hero.guild == GIL_SLD)
 	|| 		 (hero.guild == GIL_DJG))
 	{
-		AI_Output (self, other, "DIA_Ruga_Train_11_04"); //Get out of my sight, (contemptuously) mercenary.
+		AI_Output (self, other, "DIA_Ruga_Train_11_04"); //Get out of my sight, mercenary.
 		AI_StopProcessInfos (self);
 	}
 	else 

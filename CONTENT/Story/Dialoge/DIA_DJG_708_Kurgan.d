@@ -126,7 +126,7 @@ func int DIA_Kurgan_KillDragon_Condition ()
 var int Kurgan_KillDragon_Day;
 func void DIA_Kurgan_KillDragon_Info ()
 {
-	AI_Output			(other,self , "DIA_Kurgan_KillDragon_15_00"); //(mocking) So you want to kill dragons?
+	AI_Output			(other,self , "DIA_Kurgan_KillDragon_15_00"); //So you want to kill dragons?
 	AI_Output			(self ,other, "DIA_Kurgan_KillDragon_01_01"); //Smart ass. So do you know how to bring down a dragon?
 	AI_Output			(self ,other, "DIA_Kurgan_KillDragon_01_02"); //Do you think the beast will just sit there quietly while you chop off its head?
 	AI_Output			(self ,other, "DIA_Kurgan_KillDragon_01_03"); //Something like that takes good planning and decisive action.
@@ -221,7 +221,7 @@ FUNC VOID DIA_Kurgan_AllDragonsDead_Info()
 	AI_Output	(other,self ,"DIA_Kurgan_AllDragonsDead_15_00"); //The dragons are dead.
 	AI_Output 	(self ,other,"DIA_Kurgan_AllDragonsDead_01_01"); //Ha, who's supposed to have killed them then? The paladins?
 	AI_Output 	(other,self ,"DIA_Kurgan_AllDragonsDead_15_02"); //I did.
-	AI_Output 	(self ,other,"DIA_Kurgan_AllDragonsDead_01_03"); //(laughs) Hah. You don't believe that yourself. Quit yanking my chain.
+	AI_Output 	(self ,other,"DIA_Kurgan_AllDragonsDead_01_03"); //Hah. You don't believe that yourself. Quit yanking my chain.
 };
 
 

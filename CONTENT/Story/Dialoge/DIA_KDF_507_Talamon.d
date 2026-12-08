@@ -292,7 +292,7 @@ FUNC INT DIA_Talamon_FoundSecretDoor_Condition()
 FUNC VOID DIA_Talamon_FoundSecretDoor_Info()
 {
 	AI_Output (other,self ,"DIA_Talamon_FoundSecretDoor_15_00"); //I found a secret door.
-	AI_Output (self ,other,"DIA_Talamon_FoundSecretDoor_04_01"); //(surprised) What? Where?
+	AI_Output (self ,other,"DIA_Talamon_FoundSecretDoor_04_01"); //What? Where?
 	AI_Output (other,self ,"DIA_Talamon_FoundSecretDoor_15_02"); //Behind a bookshelf.
 	AI_Output (self ,other,"DIA_Talamon_FoundSecretDoor_04_03"); //What's behind it?
 	AI_Output (other,self ,"DIA_Talamon_FoundSecretDoor_15_04"); //It looks like an old underground vault.

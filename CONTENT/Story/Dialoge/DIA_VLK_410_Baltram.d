@@ -373,8 +373,8 @@ func int DIA_Addon_Baltram_Skip_Condition ()
 
 func void DIA_Addon_Baltram_Skip_Info ()
 {
-	AI_Output	(other, self, "DIA_Addon_Baltram_Skip_15_00"); //(casually) You're doing business with pirates?
-	AI_Output	(self, other, "DIA_Addon_Baltram_Skip_01_01"); //(feels caught) What? Who told you that?
+	AI_Output	(other, self, "DIA_Addon_Baltram_Skip_15_00"); //You're doing business with pirates?
+	AI_Output	(self, other, "DIA_Addon_Baltram_Skip_01_01"); //What? Who told you that?
 	AI_Output	(other, self, "DIA_Addon_Baltram_Skip_15_02"); //I talked to one of them. He seems to be waiting for you in his bay.
 	AI_Output	(self, other, "DIA_Addon_Baltram_Skip_01_03"); //What can you do? These are hard times. Everybody has to look after his own.
 	AI_Output (other, self, "DIA_Addon_Baltram_Skip_erwischen_15_00"); //Weren't you afraid of getting caught?
@@ -412,12 +412,12 @@ func void DIA_Addon_Baltram_Skip_MIL ()
 
 func void DIA_Addon_Baltram_Skip_was ()
 {
-	AI_Output			(other, self, "DIA_Addon_Baltram_Skip_was_15_00"); //(curtly) What is it you're trading?
+	AI_Output			(other, self, "DIA_Addon_Baltram_Skip_was_15_00"); //What is it you're trading?
 	AI_Output			(self, other, "DIA_Addon_Baltram_Skip_was_01_01"); //I mostly supply them with food.
 	AI_Output			(self, other, "DIA_Addon_Baltram_Skip_was_01_02"); //And for that, they give me the finest rum that is to be had in Khorinis.
 
-	AI_Output			(other, self, "DIA_Addon_Baltram_Skip_pirat_15_00"); //(curtly) What do you know about the pirates?
-	AI_Output			(self, other, "DIA_Addon_Baltram_Skip_pirat_01_01"); //(hastily) They live in a remote part of the island of Khorinis.
+	AI_Output			(other, self, "DIA_Addon_Baltram_Skip_pirat_15_00"); //What do you know about the pirates?
+	AI_Output			(self, other, "DIA_Addon_Baltram_Skip_pirat_01_01"); //They live in a remote part of the island of Khorinis.
 	AI_Output			(self, other, "DIA_Addon_Baltram_Skip_pirat_01_02"); //It can only be reached with a cog or some other ship, as far as I know.
 	AI_Output			(self, other, "DIA_Addon_Baltram_Skip_pirat_01_03"); //The citizens of Khorinis fear them. Quite rightly so, for they're nothing but a bunch of nasty cutthroats.
 	AI_Output			(self, other, "DIA_Addon_Baltram_Skip_pirat_01_04"); //Still, if you ask me, they're nowhere near as bad as the bandits.

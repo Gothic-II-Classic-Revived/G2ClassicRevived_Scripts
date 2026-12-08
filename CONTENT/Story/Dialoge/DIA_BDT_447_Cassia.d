@@ -218,7 +218,7 @@ FUNC VOID DIA_Cassia_Vorteil_Info()
 	AI_Output (other, self, "DIA_Cassia_Vorteil_15_00");//What's in it for me if I join you?
 	AI_Output (self, other, "DIA_Cassia_Vorteil_16_01");//You can learn special abilities from us - abilities that will allow you to live in luxury.
 	AI_Output (other, self, "DIA_Cassia_Vorteil_15_02");//But I wouldn't have to hide out down here, would I?
-	AI_Output (self, other, "DIA_Cassia_Vorteil_16_03");//(laughs quietly) No. You only have to stick to our rules. That's all.
+	AI_Output (self, other, "DIA_Cassia_Vorteil_16_03");//No. You only have to stick to our rules. That's all.
 };
 //////////////////////////////////////////////////////////////////////
 //	Info Was kann ich bei euch lernen?
@@ -407,7 +407,7 @@ FUNC VOID DIA_Cassia_Ablehnen_Info()
 	if (MIS_ThiefGuild_sucked == FALSE)
 	{
 		AI_Output (self, other, "DIA_Cassia_Ablehnen_16_01");//You're missing a one-time chance, but you can go.
-		AI_Output (self, other, "DIA_Cassia_Ablehnen_16_02");//(serious) And don't even think about betraying us. You would bitterly regret that.
+		AI_Output (self, other, "DIA_Cassia_Ablehnen_16_02");//And don't even think about betraying us. You would bitterly regret that.
 		
 		Info_ClearChoices (DIA_Cassia_Ablehnen);
 		Info_AddChoice (DIA_Cassia_Ablehnen,"OK, I'm in.",DIA_Cassia_Ablehnen_Okay);
@@ -425,7 +425,7 @@ FUNC VOID DIA_Cassia_Ablehnen_Info()
 FUNC VOID DIA_Cassia_Ablehnen_Okay()
 {
 	AI_Output (other, self, "DIA_Cassia_Ablehnen_Okay_15_00");//OK, I'm in.
-	AI_Output (self, other, "DIA_Cassia_Ablehnen_Okay_16_01");//(smiles) You've made a wise decision. If you succeed in proving yourself, you may join our ranks.
+	AI_Output (self, other, "DIA_Cassia_Ablehnen_Okay_16_01");//You've made a wise decision. If you succeed in proving yourself, you may join our ranks.
 	AI_Output (self, other, "DIA_Cassia_Ablehnen_Okay_16_02");//If you would like to learn the thieves' abilities first, feel free - you're going to need them.
 	Join_Thiefs = TRUE; 
 	Info_ClearChoices (DIA_Cassia_Ablehnen);
@@ -650,7 +650,7 @@ FUNC VOID DIA_Cassia_Aufnahme_Info()
 	B_GiveInvItems (other, self,ItRi_Prot_Point_01_MIS,1);
 	
 	AI_Output (self, other, "DIA_Cassia_Aufnahme_16_01");//Congratulations. You passed your initiation test. Now you're truly one of us.
-	AI_Output (self, other, "DIA_Cassia_Aufnahme_16_02");//Take this key. It opens the door to the hotel. (smiles) Then you won't have to swim every time.
+	AI_Output (self, other, "DIA_Cassia_Aufnahme_16_02");//Take this key. It opens the door to the hotel. Then you won't have to swim every time.
 	B_GiveInvItems (self, other,ItKe_ThiefGuildKey_Hotel_MIS,1);
 	
 	AI_Output  (self, other, "DIA_Cassia_Aufnahme_16_03");//Furthermore, you should know that we have a secret sign. A particular nod.
@@ -771,7 +771,7 @@ FUNC VOID DIA_Cassia_abgeben_Info()
 		AI_Output (other, self, "DIA_Cassia_abgeben_15_01");//I've got all six chalices now.
 		AI_Output (self, other, "DIA_Cassia_abgeben_16_02");//Good work. I've found a buyer in the meantime.
 		AI_Output (self, other, "DIA_Cassia_abgeben_16_03");//You can have your reward now. Thanks for doing that for me.
-		AI_Output (self, other, "DIA_Cassia_abgeben_16_04");//There's nothing else I have to do for you - but you can learn from me at any time. Moreover, there's enough on this island just waiting for a taker. (smiles)
+		AI_Output (self, other, "DIA_Cassia_abgeben_16_04");//There's nothing else I have to do for you - but you can learn from me at any time. Moreover, there's enough on this island just waiting for a taker.
 		    
 		
 		MIS_CassiaKelche = LOG_SUCCESS;

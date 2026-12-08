@@ -163,10 +163,10 @@ func void DIA_BDT_1013_BANDIT_WHERE_DAMALS()
 func void DIA_BDT_1013_BANDIT_WHERE_PRISONER()
 {
 	AI_Output (other, self, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_15_00"); //I was a convict in the mining colony.
-	AI_Output (self, other, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_01_01"); //(amazed) You come from behind the Barrier? Man, then we were there together.
+	AI_Output (self, other, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_01_01"); //You come from behind the Barrier? Man, then we were there together.
 	AI_Output (other, self, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_15_02"); //I don't know you...
 	AI_Output (self, other, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_01_03"); //I was a digger in the Old Camp. I didn't have much to do with the whole thing.
-	AI_Output (self, other, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_01_04"); //(conspiratorially) But what is more important now - you are in big trouble!
+	AI_Output (self, other, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_01_04"); //But what is more important now - you are in big trouble!
 	AI_Output (self, other, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_01_05"); //Someone has put a pretty price on your head. And he's handed out a few posters - with your mug on them!
 	AI_Output (self, other, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_01_06"); //If I were you, then I would be very - very - careful. There are people with us who would kill their own mother for gold.
 	AI_Output (self, other, "DIA_BDT_1013_BANDIT_WHERE_PRISONER_01_07"); //But I think we boys from the penal colony ought to stick together!
@@ -295,7 +295,7 @@ func void DIA_1013_BANDIT_DEXTER_Info ()
 	AI_Output (other, self, "DIA_1013_BANDIT_DEXTER_15_00"); //10 gold pieces for the name of the guy who raised the bounty.
 	AI_Output (self, other, "DIA_1013_BANDIT_DEXTER_01_01"); //Oh, man, I really can't do that...
 	AI_Output (other, self, "DIA_1013_BANDIT_DEXTER_15_02"); //Spit it out already!
-	AI_Output (self, other, "DIA_1013_BANDIT_DEXTER_01_03"); //(takes a deep breath) Oh man! All right. His name is Dexter. Near the big farm there's a steep rock.
+	AI_Output (self, other, "DIA_1013_BANDIT_DEXTER_01_03"); //Oh man! All right. His name is Dexter. Near the big farm there's a steep rock.
 	AI_Output (self, other, "DIA_1013_BANDIT_DEXTER_01_04"); //There's a watch tower up there, and a few mines. He has his hideout somewhere nearby.
 	
 	B_LogEntry (Topic_Bandits,"The bandits' leader is Dexter, a Shadow from the Old Camp. He's hiding out in a mine near the landowner's.");
@@ -337,7 +337,7 @@ func int DIA_1013_BANDIT_PIC_Condition ()
 func void DIA_1013_BANDIT_PIC_Info ()
 {
 	AI_Output (other, self, "DIA_1013_BANDIT_PIC_15_00"); //Can I have the picture?
-	AI_Output (self, other, "DIA_1013_BANDIT_PIC_01_01"); //Sure (grins) - after all, it's YOUR mug on there.
+	AI_Output (self, other, "DIA_1013_BANDIT_PIC_01_01"); //Sure - after all, it's YOUR mug on there.
 	B_GiveInvItems (self, other, ItWr_Poster_MIS,1);
 };
 

@@ -166,7 +166,7 @@ func void DIA_RodDJG_WARTEMAL_Info ()
 		}
 	else
 		{
-			AI_Output			(self, other, "DIA_RodDJG_WARTEMAL_06_02"); //(curses) These boots! These blasted boots!
+			AI_Output			(self, other, "DIA_RodDJG_WARTEMAL_06_02"); //These boots! These blasted boots!
 		};
 
 	if 	(Npc_IsDead(SwampDragon))

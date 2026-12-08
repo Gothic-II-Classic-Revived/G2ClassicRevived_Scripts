@@ -73,7 +73,7 @@ FUNC VOID DIA_Dragon_Fire_Hello_Info()
 	AI_Output			(self, other, "DIA_Dragon_Fire_Hello_20_03"); //You do not mean to say that you wish to challenge me?
 	AI_Output			(self, other, "DIA_Dragon_Fire_Hello_20_04"); //Ha ha ha. I shall break your scrawny neck.
 	AI_Output			(other, self, "DIA_Dragon_Fire_Hello_15_05"); //Not so fast, my friend. I carry the Eye of Innos with me. You cannot resist my will. Answer my questions, or the agony will be unbearable for you.
-	AI_Output			(self, other, "DIA_Dragon_Fire_Hello_20_06"); //(bellows) Arrh. Then pose your ridiculous questions while you still can. Your power will not last long.
+	AI_Output			(self, other, "DIA_Dragon_Fire_Hello_20_06"); //Arrh. Then pose your ridiculous questions while you still can. Your power will not last long.
 
 };
 

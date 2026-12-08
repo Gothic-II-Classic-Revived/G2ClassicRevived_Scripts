@@ -75,7 +75,7 @@ FUNC INT DIA_Alwin_Sheep_Condition()
 FUNC VOID DIA_Alwin_Sheep_Info()
 {	
 	AI_Output (other, self,"DIA_Alwin_Sheep_15_00"); //Are those your sheep?
-	AI_Output (self ,other,"DIA_Alwin_Sheep_12_01"); //The only one that belongs to me is the one that answers to the name of Lucy. (laughs) That's my wife - Lucy.
+	AI_Output (self ,other,"DIA_Alwin_Sheep_12_01"); //The only one that belongs to me is the one that answers to the name of Lucy. That's my wife - Lucy.
 	AI_Output (self ,other,"DIA_Alwin_Sheep_12_02"); //The sheep belong to the militia. All the sheep they collect from the farmers they bring to me.
 };
 //***************************************************
@@ -240,7 +240,7 @@ FUNC VOID DIA_Alwin_Endlos_Info()
 	}
 	else if (Kapitel <= 2)
 	{
-		AI_Output (self ,other,"DIA_Alwin_Endlos_12_02"); //The sheep eat and get fatter and fatter. Just like my wife. HAHAHA (laughs loudly)
+		AI_Output (self ,other,"DIA_Alwin_Endlos_12_02"); //The sheep eat and get fatter and fatter. Just like my wife. HAHAHA
 	}
 	else if (Kapitel == 3)
 	&& (MIS_SCKnowsInnosEyeIsBroken == TRUE)

@@ -108,8 +108,8 @@ func int DIA_Addon_Cavalorn_HALLO_Condition ()
 func void DIA_Addon_Cavalorn_HALLO_Info ()
 {
 	AI_Output			(other, self, "DIA_Addon_Cavalorn_HALLO_15_00"); //Trouble?
-	AI_Output			(self, other, "DIA_Addon_Cavalorn_HALLO_08_01"); //(annoyed) Damn. I don't know where they're all hiding. You kill one, and shortly afterwards they're all back again.
-	AI_Output			(self, other, "DIA_Addon_Cavalorn_HALLO_08_02"); //(slyly) Wait a moment. I know you. You're the fellow who was constantly begging arrows from me in the Valley of Mines.
+	AI_Output			(self, other, "DIA_Addon_Cavalorn_HALLO_08_01"); //Damn. I don't know where they're all hiding. You kill one, and shortly afterwards they're all back again.
+	AI_Output			(self, other, "DIA_Addon_Cavalorn_HALLO_08_02"); //Wait a moment. I know you. You're the fellow who was constantly begging arrows from me in the Valley of Mines.
 	
 	Info_ClearChoices	(DIA_Addon_Cavalorn_HALLO);
 	Info_AddChoice	(DIA_Addon_Cavalorn_HALLO, "Your name is Cavalorn, right?", DIA_Addon_Cavalorn_HALLO_Ja );
@@ -141,7 +141,7 @@ func void DIA_Addon_Cavalorn_HALLO_Ja ()
 func void DIA_Addon_Cavalorn_HALLO_Stadt ()
 {
 	AI_Output	(other, self, "DIA_Addon_Cavalorn_HALLO_Stadt_15_00"); //To the city.
-	AI_Output	(self, other, "DIA_Addon_Cavalorn_HALLO_Stadt_08_01"); //(laughs) Well, well. To the city, eh.
+	AI_Output	(self, other, "DIA_Addon_Cavalorn_HALLO_Stadt_08_01"); //Well, well. To the city, eh.
 	AI_Output	(self, other, "DIA_Addon_Cavalorn_HALLO_Stadt_08_02"); //You may run into problems with the guards.They aren't letting just anyone in any more, since the area here is swarming with bandits.
 	AI_Output	(self, other, "DIA_Addon_Cavalorn_HALLO_Stadt_08_03"); //In the past few days, one of those former psionics from the Valley of Mines came by here. He said he constantly goes in and out of Khorinis.
 	AI_Output	(self, other, "DIA_Addon_Cavalorn_HALLO_Stadt_08_04"); //He went into the valley below the big tower. There must be a way in there somewhere near the waterfall.
@@ -152,7 +152,7 @@ func void DIA_Addon_Cavalorn_HALLO_Stadt ()
 func void DIA_Addon_Cavalorn_HALLO_Bauern ()
 {
 	AI_Output			(other, self, "DIA_Addon_Cavalorn_HALLO_Bauern_15_00"); //Back to the Valley of Mines.
-	AI_Output			(self, other, "DIA_Addon_Cavalorn_HALLO_Bauern_08_01"); //(amazed) Really? Mmh. I wish I could follow you, but I have to finish my duties here first.
+	AI_Output			(self, other, "DIA_Addon_Cavalorn_HALLO_Bauern_08_01"); //Really? Mmh. I wish I could follow you, but I have to finish my duties here first.
 	AI_Output			(self, other, "DIA_Addon_Cavalorn_HALLO_Bauern_08_02"); //When you're in the Valley of Mines, could you please look around and see if my old hut is still standing? I'd like to return there one day.
 	
 	MIS_Addon_Cavalorn_TheHut = LOG_RUNNING;	
@@ -319,11 +319,11 @@ func void DIA_Addon_Cavalorn_WASMACHSTDU_Info ()
 	
 	//AI_Output	(other, self, "DIA_Addon_Cavalorn_Banditen_15_00"); //What was that about bandits?
 	AI_Output	(other, self, "DIA_Addon_Cavalorn_ARTEFAKT_15_00"); //You were robbed by the bandits?
-	AI_Output	(self, other, "DIA_Addon_Cavalorn_ARTEFAKT_08_01"); //(furious) Yes. They beat me down and tossed me to the goblins for lunch.
+	AI_Output	(self, other, "DIA_Addon_Cavalorn_ARTEFAKT_08_01"); //Yes. They beat me down and tossed me to the goblins for lunch.
 	AI_Output	(self, other, "DIA_Addon_Cavalorn_Banditen_08_01"); //Have you slept through the last few weeks?
 	AI_Output	(other, self, "DIA_Addon_Cavalorn_Banditen_15_02"); //Eh...
 	AI_Output	(self, other, "DIA_Addon_Cavalorn_Banditen_08_03"); //I'm talking about all the riff-raff from the penal colony that are making themselves at home here in the area. Plundering and murdering for all they're worth.
-	AI_Output	(self, other, "DIA_Addon_Cavalorn_Banditen_08_04"); //(sighs) I guess I'm lucky they didn't kill me. I let down my guard for one moment, and they clubbed me from behind.
+	AI_Output	(self, other, "DIA_Addon_Cavalorn_Banditen_08_04"); //I guess I'm lucky they didn't kill me. I let down my guard for one moment, and they clubbed me from behind.
 	
 	if (MIS_Addon_Cavalorn_KillBrago != LOG_SUCCESS) //(C_BragoBanditsDead () == FALSE) 
 	{
@@ -363,7 +363,7 @@ func void DIA_Addon_Cavalorn_HELFEN_Info ()
 	if (Npc_HasEquippedArmor(other) == FALSE)
 	&& (hero.guild == GIL_NONE) 
 	{
-		AI_Output	(self, other, "DIA_Addon_Cavalorn_HELFEN_08_01"); //(slyly) Maybe. But as scrawny as you look, you surely haven't held a proper sword in your hands for weeks.
+		AI_Output	(self, other, "DIA_Addon_Cavalorn_HELFEN_08_01"); //Maybe. But as scrawny as you look, you surely haven't held a proper sword in your hands for weeks.
 	};
 	
 	AI_Output	(self, other, "DIA_Addon_Cavalorn_HELFEN_08_02"); //Well. I don't have any choice but to take your offer. My time is running out.
@@ -471,8 +471,8 @@ func void B_Addon_Cavalorn_VatrasBrief ()
 {
 		AI_Output	(self, other, "DIA_Addon_Cavalorn_VatrasBrief_08_00"); //Then I can finally fulfill my mission. I've lost too much time already.
 		AI_Output	(other, self, "DIA_Addon_Cavalorn_VatrasBrief_15_01"); //What sort of mission...?
-		AI_Output	(self, other, "DIA_Addon_Cavalorn_VatrasBrief_08_02"); //(to himself) Ah. Yeah. First I have to get into the city and then later...
-		AI_Output	(self, other, "DIA_Addon_Cavalorn_VatrasBrief_08_03"); //(sighs) I don't know how I'm going to get all that done in time.
+		AI_Output	(self, other, "DIA_Addon_Cavalorn_VatrasBrief_08_02"); //Ah. Yeah. First I have to get into the city and then later...
+		AI_Output	(self, other, "DIA_Addon_Cavalorn_VatrasBrief_08_03"); //I don't know how I'm going to get all that done in time.
 	
 	if (Npc_HasEquippedArmor(hero) == FALSE)
 	&& (hero.guild == GIL_NONE) 

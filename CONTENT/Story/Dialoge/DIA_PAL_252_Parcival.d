@@ -289,7 +289,7 @@ func void DIA_Parcival_ALLESKLAR_Info ()
 	}	
 	else if (Parcival_BRAVE_LaberCount > 6)
 	{
-		AI_Output			(self, other, "DIA_Parcival_ALLESKLAR_13_03"); //(laughs) Ah. Now I understand what you've got in mind. No, my friend. Not this time.
+		AI_Output			(self, other, "DIA_Parcival_ALLESKLAR_13_03"); //Ah. Now I understand what you've got in mind. No, my friend. Not this time.
 	}
 	else
 	{
@@ -383,7 +383,7 @@ func void DIA_Parcival_AnyNews_Info ()
 FUNC VOID DIA_Parcival_AnyNews_LordHagen ()
 {
 	AI_Output (other,self ,"DIA_Parcival_AnyNews_LordHagen_15_00"); //Unlike Lord Hagen, they are here.
-	AI_Output (self ,other,"DIA_Parcival_AnyNews_LordHagen_13_01"); //(laughs bitterly) Yes, unfortunately they're all we have.
+	AI_Output (self ,other,"DIA_Parcival_AnyNews_LordHagen_13_01"); //Yes, unfortunately they're all we have.
 	AI_Output (self ,other,"DIA_Parcival_AnyNews_LordHagen_13_02"); //Innos is putting us through a very hard test indeed.
 	
 	Info_ClearChoices (DIA_Parcival_AnyNews);

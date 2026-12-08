@@ -287,18 +287,18 @@ FUNC INT DIA_Gerbrandt_GreetingsFromDiego_Condition()
 FUNC VOID DIA_Gerbrandt_GreetingsFromDiego_Info()
 {
 	AI_Output (other,self ,"DIA_Gerbrandt_GreetingsFromDiego_15_00"); //Diego says hello.
-	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_01"); //(scared) What? Who? What Diego?
+	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_01"); //What? Who? What Diego?
 	AI_Output (other,self ,"DIA_Gerbrandt_GreetingsFromDiego_15_02"); //And he wants me to give you this letter.
 	
 	B_GiveInvItems (other,self,ItWr_DiegosLetter_MIS,1);
 	B_UseFakeScroll ();
 	
-	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_03"); //(agitated) That can't be. No. I'm a goner!
-	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_04"); //(fearfully) Is he in town, then?
+	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_03"); //That can't be. No. I'm a goner!
+	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_04"); //Is he in town, then?
 	AI_Output (other,self ,"DIA_Gerbrandt_GreetingsFromDiego_15_05"); //Who?
 	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_06"); //Diego, of course!
 	AI_Output (other,self ,"DIA_Gerbrandt_GreetingsFromDiego_15_07"); //Yes, I am going to meet him here shortly.
-	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_08"); //(desperately, to himself) This is the end, then. All is lost.
+	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_08"); //This is the end, then. All is lost.
 	AI_Output (self ,other,"DIA_Gerbrandt_GreetingsFromDiego_10_09"); //I've got no time, I need to get out of here. Quick. If he finds me here, I'm done for.
 	
 	MIS_DiegosResidence = LOG_SUCCESS;

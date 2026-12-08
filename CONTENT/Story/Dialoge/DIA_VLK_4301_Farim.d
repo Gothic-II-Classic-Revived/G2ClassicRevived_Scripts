@@ -75,7 +75,7 @@ func int DIA_Addon_Farim_Hallo_Condition ()
 func void DIA_Addon_Farim_Hallo_Info ()
 {
 	AI_Output	(other, self, "DIA_Addon_Farim_Hallo_15_00"); //You're a fisherman?
-	AI_Output	(self, other, "DIA_Addon_Farim_Hallo_11_01"); //(cynically) Now how did you ever guess that?
+	AI_Output	(self, other, "DIA_Addon_Farim_Hallo_11_01"); //Now how did you ever guess that?
 	AI_Output	(self, other, "DIA_Addon_Farim_Hallo_11_02"); //Can't you simply leave me alone?
 	if (hero.guild == GIL_MIL)
 	{
@@ -128,13 +128,13 @@ func void DIA_Addon_Farim_MilizProbs_Info ()
 func void DIA_Addon_Farim_MilizProbs_paladine ()
 {
 	AI_Output			(other, self, "DIA_Addon_Farim_MilizProbs_paladine_15_00"); //Have you talked to the paladins about this?
-	AI_Output			(self, other, "DIA_Addon_Farim_MilizProbs_paladine_11_01"); //(laughs) Are you joking? Do you really think they'd be interested if a poor devil like me has his problems with the militia?
+	AI_Output			(self, other, "DIA_Addon_Farim_MilizProbs_paladine_11_01"); //Are you joking? Do you really think they'd be interested if a poor devil like me has his problems with the militia?
 };
 var int Farim_PissedOff;
 func void DIA_Addon_Farim_MilizProbs_klauen ()
 {
 	AI_Output			(other, self, "DIA_Addon_Farim_MilizProbs_klauen_15_00"); //Give me all your fish.
-	AI_Output			(self, other, "DIA_Addon_Farim_MilizProbs_klauen_11_01"); //(angrily) I just KNEW it. Another of those scumbags.
+	AI_Output			(self, other, "DIA_Addon_Farim_MilizProbs_klauen_11_01"); //I just KNEW it. Another of those scumbags.
 	
 	if (other.guild == GIL_MIL)
 	|| (other.guild == GIL_PAL)
