@@ -32,6 +32,6 @@ instance VLK_4008_Buerger (Npc_Default)
 
 FUNC VOID Rtn_Start_4008()
 {	
-	TA_Smalltalk	(08,00,20,00,"NW_CITY_BEER_07");
-	TA_Smalltalk	(20,00,08,00,"NW_CITY_BEER_07");
+	TA_Smalltalk	(08,00,20,00,"NW_CITY_BEER_08");
+	TA_Smalltalk	(20,00,08,00,"NW_CITY_BEER_08");
 };

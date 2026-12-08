@@ -412,6 +412,9 @@ FUNC VOID DIA_Bartok_HuntNOW_Info()
 	AI_Output (self ,other,"DIA_Bartok_HuntNOW_GO_04_01"); //All right, follow me. Outside the south gate is a wood where we should find more than enough critters.
 	AI_Output (self ,other,"DIA_Bartok_HuntNOW_GO_04_02"); //Probably more than we'd like...
 	Bartok_Los = TRUE;
+
+	AI_UnequipArmor (self);
+	AI_EquipArmor 	(self,ITAR_REVIVED_LEATHER_M);
 		
 	AI_StopProcessInfos (self);
 	
@@ -460,6 +463,9 @@ func void DIA_Bartok_ImWald_NachHause()
 	AI_Output (other ,self,"DIA_Bartok_ImWald_NachHause_15_00"); //Let's go back!
 	AI_Output (self ,other,"DIA_Bartok_ImWald_NachHause_04_01"); //That's what I'd prefer. We'd probably wind up running straight into the arms of an orc.
 	
+	AI_UnequipArmor (self);
+	AI_EquipArmor 	(self,ITAR_Vlk_L);
+
 	Info_ClearChoices (DIA_Bartok_ImWald);
 	AI_StopProcessInfos (self);
 	self.aivar[AIV_PARTYMEMBER] = FALSE;
@@ -519,6 +525,9 @@ FUNC VOID DIA_Bartok_Angekommen_Info()
 	
 	AI_Output (self ,other,"DIA_Bartok_Angekommen_04_03"); //So, see you!
 	AI_Output (self ,other,"DIA_Bartok_Angekommen_04_04"); //You can sell the skins to Bosper.
+	
+	AI_UnequipArmor (self);
+	AI_EquipArmor 	(self,ITAR_Vlk_L);
 	
 	Bartok_Ende = TRUE;
 	AI_StopProcessInfos (self);

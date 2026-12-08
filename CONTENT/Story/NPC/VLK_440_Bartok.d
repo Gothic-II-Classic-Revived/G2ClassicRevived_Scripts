@@ -23,6 +23,7 @@ instance VLK_440_Bartok (Npc_Default)
 	B_CreateAmbientInv 	(self);
 	CreateInvItems (self, ItRw_Arrow,40);	
 	CreateInvItems (self, ITPO_REVIVED_HEALTH_03, 5);
+	CreateInvItems (self, ITAR_REVIVED_LEATHER_M, 1);	
 	
 	// ------ visuals ------																			
 	B_SetNpcFullVisual (self, MALE, "Hum_Head_Fighter", Face_W_Bartok, Body_W_Hum_Naked, Body_White, Teeth_Gold, ITAR_Vlk_L);	
@@ -35,11 +36,11 @@ instance VLK_440_Bartok (Npc_Default)
 
 FUNC VOID Rtn_Start_440()
 {	
-	TA_Stand_Drinking		(07,00,09,15,"NW_CITY_BEER_04");
-	TA_Stand_Eating			(09,15,10,45,"NW_CITY_BEER_04");
-	TA_Stand_Drinking		(10,45,15,15,"NW_CITY_BEER_04");
-	TA_Stand_Eating			(15,15,16,45,"NW_CITY_BEER_04");
-	TA_Stand_Drinking		(16,45,20,45,"NW_CITY_BEER_04");
+	TA_Stand_Drinking		(07,00,09,15,"NW_CITY_BEER_01");
+	TA_Stand_Eating			(09,15,10,45,"NW_CITY_BEER_01");
+	TA_Stand_Drinking		(10,45,15,15,"NW_CITY_BEER_01");
+	TA_Stand_Eating			(15,15,16,45,"NW_CITY_BEER_01");
+	TA_Stand_Drinking		(16,45,20,45,"NW_CITY_BEER_01");
  	TA_Sit_Bench			(20,45,21,45,"NW_CITY_MERCHANT_TAVERN01_FRONT");
  	TA_Stand_Drinking		(21,45,00,45,"NW_CITY_MERCHANT_TAVERN01_FRONT");
  	TA_Sit_Chair			(00,45,04,45,"TAVERN02_B");

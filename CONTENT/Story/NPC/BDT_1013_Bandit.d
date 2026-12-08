@@ -19,6 +19,7 @@ instance BDT_1013_BANDIT (Npc_Default)
 	
 	// ------ Equippte Waffen ------		
 	EquipItem			(self, ITMW_REVIVED_1H_CLUB_01);
+	CreateInvItems (self,ITAR_REVIVED_LEATHER_M,1); //for dialogue
 	
 	// ------ Inventory ------
 	B_CreateAmbientInv 	(self);

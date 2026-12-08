@@ -33,11 +33,11 @@ instance VLK_428_Buergerin (Npc_Default)
 FUNC VOID Rtn_Start_428 ()
 {	
 	TA_Stand_ArmsCrossed	(05,10,20,17,"NW_CITY_MERCHANT_PATH_14_C");
-    TA_Smalltalk			(20,17,05,10,"NW_CITY_MERCHANT_PATH_32");
+    TA_Smalltalk			(20,17,05,10,"NW_CITY_SMOKE_06");
 };
 
 FUNC VOID Rtn_VatrasAway_428 ()
 {	
 	TA_Smalltalk			(05,10,20,17,"NW_CITY_MERCHANT_PATH_14_A");
-    TA_Smalltalk			(20,17,05,10,"NW_CITY_MERCHANT_PATH_32");
+    TA_Smalltalk			(20,17,05,10,"NW_CITY_SMOKE_06");
 };
