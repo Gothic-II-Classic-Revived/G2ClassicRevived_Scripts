@@ -6,6 +6,11 @@ func void B_MoveNpc ()
 {
 	// EXIT IF...
 
+	if (!Npc_IsPlayer(other))
+	{
+		return;
+	};
+
 	if (other.aivar[AIV_INVINCIBLE] == TRUE)
 	{
 		return;
@@ -36,11 +41,6 @@ func void B_MoveNpc ()
 	if (Npc_GetAttitude(self, other) == ATT_HOSTILE)
 	{
 		B_AssessEnemy();
-		return;
-	};
-
-	if (!Npc_IsPlayer(other))
-	{
 		return;
 	};
 

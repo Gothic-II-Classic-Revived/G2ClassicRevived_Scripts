@@ -12,6 +12,7 @@ func void B_CantharTakesStall(var int blockTrade)
 
 	Canthar_InStadt = TRUE;
 	B_StartOtherRoutine(Canthar, "MARKTSTAND");
+	Ext_RemoveVobTree("NW_CANTHARSTALL");
 	AI_Teleport(Canthar, "NW_CITY_SARAH");
 	if (blockTrade && !Canthar_Pay)
 	{

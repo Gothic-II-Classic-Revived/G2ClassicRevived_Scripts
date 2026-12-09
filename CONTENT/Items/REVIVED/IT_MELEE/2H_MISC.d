@@ -50,7 +50,7 @@ INSTANCE ITMW_REVIVED_2H_LUMBERJACK (C_Item)
 	name 				=	"Woodcutter's Axe";
 
 	mainflag 			=	ITEM_KAT_NF;
-	flags 				=	ITEM_2HD_AXE;	
+	flags 				=	ITEM_2HD_AXE | ITEM_NSPLIT;
 	material 			=	MAT_WOOD;
 
 	value 				=	REV_Value_2H_Lumberjack;

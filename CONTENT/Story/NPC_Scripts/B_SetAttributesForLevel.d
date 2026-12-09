@@ -75,7 +75,21 @@ func void B_SetMonsterAttributesForLevel (var C_NPC slf, var int level)
 	slf.attribute[ATR_HITPOINTS_MAX] 	= level * 10;
 	slf.attribute[ATR_HITPOINTS] 		= level * 10;
 	
-		B_SetFightSkills (self, 100);
+	if (slf.guild < GIL_SEPERATOR_HUM) {
+		B_SetFightSkills (slf, 100);
+	}
+	else {
+		// Creature hit chances are independent of human weapon animation tiers.
+		slf.HitChance[NPC_TALENT_1H] += 100;
+		slf.HitChance[NPC_TALENT_2H] += 100;
+		slf.HitChance[NPC_TALENT_BOW] += 100;
+		slf.HitChance[NPC_TALENT_CROSSBOW] += 100;
+
+		B_RaiseRealFightTalentPercent (slf, NPC_TALENT_1H, 100);
+		B_RaiseRealFightTalentPercent (slf, NPC_TALENT_2H, 100);
+		B_RaiseRealFightTalentPercent (slf, NPC_TALENT_BOW, 100);
+		B_RaiseRealFightTalentPercent (slf, NPC_TALENT_CROSSBOW, 100);
+	};
 
 	slf.exp				= 250 * slf.level * (slf.level + 1);
 	slf.exp_next		= slf.exp + 500 * (slf.level + 1);

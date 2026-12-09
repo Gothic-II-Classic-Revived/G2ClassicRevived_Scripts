@@ -39,7 +39,7 @@ FUNC VOID Rtn_Start_511 ()
 	TA_Stand_Eating 			(11,35,12,05,"NW_CITY_MERCHANT_PATH_28_F");
 	TA_Stand_ArmsCrossed 		(12,05,12,35,"NW_CITY_MERCHANT_PATH_36");
 	TA_Stand_Drinking			(12,35,13,05,"NW_CITY_MERCHANT_PATH_28_D");
-	TA_Stand_Eating				(13,05,13,25,"NW_CITY_MERCHANT_PATH_26");
+	TA_Stand_Eating				(13,05,13,25,"NW_CITY_MERCHANT_PATH_46_C");
 	TA_Stand_ArmsCrossed 		(13,25,13,55,"NW_CITY_MERCHANT_PATH_36_B");
 	TA_Stand_ArmsCrossed		(13,55,18,05,"NW_CITY_MARKT_DARON");
 	TA_Stand_Drinking			(18,05,19,05,"NW_CITY_MERCHANT_PATH_28_D");

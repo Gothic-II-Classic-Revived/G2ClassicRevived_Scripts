@@ -32,7 +32,6 @@ instance GRD_4109_Waffenknecht (Npc_Default)
 
 FUNC VOID Rtn_Start_4109 ()
 {	
-	TA_Stand_Guarding			(08,00,18,00,"OCC_GUARD_ROOM_FRONT");
-	TA_Stand_Guarding			(18,00,22,00,"OCC_GUARD_ROOM_WALKWAY2");
-    TA_Sleep					(22,00,08,00,"OCC_MERCS_UPPER_LEFT_ROOM_BED5");
+	TA_Stand_Guarding			(08,00,20,00,"OCC_GUARD_ROOM_WALKWAY2");
+	TA_Stand_Guarding			(20,00,08,00,"OCC_GUARD_ROOM_BACK");
 };

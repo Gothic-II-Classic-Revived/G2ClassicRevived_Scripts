@@ -80,6 +80,7 @@ FUNC VOID DIA_Lothar_FirstEXIT_Info()
 	if (Canthar_InStadt == FALSE)
 	{
 		Npc_ExchangeRoutine (Canthar, "START");
+		Ext_InsertVobTree("VOBTREE/NW_CANTHARSTALL.ZEN");
 		Canthar_InStadt = TRUE;
 	};
 

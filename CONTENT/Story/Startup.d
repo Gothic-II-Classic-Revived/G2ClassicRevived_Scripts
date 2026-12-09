@@ -182,7 +182,13 @@ func void STARTUP_OLDCAMP ()
 	Wld_InsertNpc	(STRF_1109_Straefling,"OC1");
 	Wld_InsertNpc	(PAL_259_Wache,"OC1"); 	
 
+	// Open Room (Fixing)	
+	Wld_InsertNpc	(STRF_1171_Straefling,"OC1"); 
+	Wld_InsertNpc	(STRF_1172_Straefling,"OC1");
+	Wld_InsertNpc	(STRF_1173_Straefling,"OC1");
+	Wld_InsertNpc	(STRF_1174_Straefling,"OC1");
 
+	// Secret
 	Wld_InsertNpc	(NONE_1000_Gordon,"OC1");
 
 
