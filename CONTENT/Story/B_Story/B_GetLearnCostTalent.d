@@ -81,7 +81,7 @@ func int B_GetLearnCostTalent (var C_NPC oth, var int talent, var int skill)
 
 	if (talent == NPC_TALENT_ACROBAT)
 	{
-		kosten = (10);
+		kosten = (5);
 	};
 	
 	if (talent == NPC_TALENT_PICKLOCK)
