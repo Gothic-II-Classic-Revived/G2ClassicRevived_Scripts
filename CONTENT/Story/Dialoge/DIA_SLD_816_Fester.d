@@ -262,6 +262,13 @@ func void DIA_Fester_TogetherNOW_Now()
 	
 	Info_ClearChoices (DIA_Fester_TogetherNOW);
 	AI_StopProcessInfos (self); 
+
+	Wld_InsertNpc (Giant_Bug, "NW_BIGFARM01_RIGHTFIELD_02_MONSTER");
+	Wld_InsertNpc (Giant_Bug, "NW_BIGFARM01_RIGHTFIELD_02_MONSTER");
+	Wld_InsertNpc (Giant_Bug, "NW_BIGFARM01_RIGHTFIELD_02_MONSTER");
+
+	Wld_InsertNpc (Giant_Bug, "NW_BIGMILL_FIELD_MONSTER_04");
+	Wld_InsertNpc (Giant_Bug, "NW_BIGMILL_FIELD_MONSTER_04");
 };
 
 func void DIA_Fester_TogetherNOW_Later()
@@ -363,14 +370,6 @@ FUNC VOID DIA_Fester_WasMitAbmachung_Info()
 	};
 	
 	MIS_Fester_KillBugs = LOG_OBSOLETE;
-	
-	//Bugs inserten, die wegen ihm raus waren
-	Wld_InsertNpc (Giant_Bug, "NW_BIGFARM01_RIGHTFIELD_02_MONSTER");
-	Wld_InsertNpc (Giant_Bug, "NW_BIGFARM01_RIGHTFIELD_02_MONSTER");
-	Wld_InsertNpc (Giant_Bug, "NW_BIGFARM01_RIGHTFIELD_02_MONSTER");
-	
-	Wld_InsertNpc (Giant_Bug, "NW_BIGMILL_FIELD_MONSTER_04");
-	Wld_InsertNpc (Giant_Bug, "NW_BIGMILL_FIELD_MONSTER_04");
 };
 
 
@@ -378,8 +377,65 @@ FUNC VOID DIA_Fester_WasMitAbmachung_Info()
 // 			  			PERMPruegel 
 // ************************************************************
 var int Fester_Duell_Day;
-var int Fester_FightVerarscht;
-var int Fester_FightSylvio;
+
+func void B_FesterStartDuel()
+{
+	if (Fester_Duell_Day < Wld_GetDay())
+	{
+		var int random;
+		random = Hlp_Random (11);
+
+		CreateInvItems (self, itmi_gold, random);
+
+		Fester_Duell_Day = Wld_GetDay();
+	};
+
+	AI_StopProcessInfos (self);
+	B_Attack (self, other, AR_NONE, 1);
+};
+
+instance DIA_Fester_Challenge (C_INFO)
+{
+	npc			= Sld_816_Fester;
+	nr			= 9;
+	condition	= DIA_Fester_Challenge_Condition;
+	information	= DIA_Fester_Challenge_Info;
+	permanent	= TRUE;
+	description	= "I challenge you to a duel!";
+};
+
+func int DIA_Fester_Challenge_Condition()
+{
+	if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_WON)
+	|| (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_LOST)
+	{
+		return FALSE;
+	};
+
+	if (Npc_KnowsInfo (other, DIA_Fester_WasMitAbmachung))
+	|| (MIS_Jarvis_SldKO == LOG_RUNNING)
+	{
+		return TRUE;
+	};
+	return FALSE;
+};
+
+func void DIA_Fester_Challenge_Info()
+{
+	AI_Output (other, self, "DIA_Buster_Duell_15_00"); //I challenge you to a duel!
+
+	if (Npc_KnowsInfo (other, DIA_Fester_WasMitAbmachung))
+	{
+		AI_Output (other, self, "DIA_Fester_PERMPruegel_15_01"); //I don't like having my leg pulled.
+		AI_Output (self, other, "DIA_Fester_PERMPruegel_08_02"); //I'm shaking, I'm shaking.
+	}
+	else
+	{
+		AI_Output (other, self, "DIA_Fester_PERMPruegel_15_03"); //It wasn't a good idea for you to take up with Sylvio.
+		AI_Output (self, other, "DIA_Fester_PERMPruegel_08_04"); //You're one of Lee's toadies, aren't you? You've come to the wrong man!
+	};
+	B_FesterStartDuel();
+};
 
 instance DIA_Fester_PERMPruegel (C_INFO)
 {
@@ -389,62 +445,33 @@ instance DIA_Fester_PERMPruegel (C_INFO)
 	information	= DIA_Fester_PERMPruegel_Info;
 	permanent	= TRUE;
 	description	= "I think your hide could do with another tanning.";
-};                       
+};
 
 FUNC INT DIA_Fester_PERMPruegel_Condition()
 {
-	if (Npc_KnowsInfo (other, DIA_Fester_WasMitAbmachung)) 
-	|| (Npc_KnowsInfo (other, DIA_Jarvis_MissionKO))
-	|| (self.aivar[AIV_LastFightAgainstPlayer] != FIGHT_NONE)
+	if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_WON)
+	|| (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_LOST)
 	{
 		return TRUE;
 	};
+	return FALSE;
 };
- 
-FUNC VOID DIA_Fester_PERMPruegel_Info()
-{	
-	AI_Output (other, self, "DIA_Fester_PERMPruegel_15_00"); //I think your hide could do with another tanning.
-	
-	if (Fester_Duell_Day < Wld_GetDay())
-	{
-		var int random;
-		random = Hlp_Random (11);
-		
-		CreateInvItems (self, itmi_gold, random);
-			
-		Fester_Duell_Day = Wld_GetDay();
-	};
 
-	if (Npc_KnowsInfo (other, DIA_Fester_WasMitAbmachung)) 
-	&& (Fester_FightVerarscht == FALSE)
+FUNC VOID DIA_Fester_PERMPruegel_Info()
+{
+	AI_Output (other, self, "DIA_Fester_PERMPruegel_15_00"); //I think your hide could do with another tanning.
+	if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_LOST)
 	{
-		AI_Output (other, self, "DIA_Fester_PERMPruegel_15_01"); //I don't like having my leg pulled.
-		AI_Output (self, other, "DIA_Fester_PERMPruegel_08_02"); //I'm shaking, I'm shaking.
-		Fester_FightVerarscht = TRUE;
-	}
-	else if (Npc_KnowsInfo (other, DIA_Jarvis_MissionKO))
-	{
-		AI_Output (other, self, "DIA_Fester_PERMPruegel_15_03"); //It wasn't a good idea for you to take up with Sylvio.
-		AI_Output (self, other, "DIA_Fester_PERMPruegel_08_04"); //You're one of Lee's toadies, aren't you? You've come to the wrong man!
-		Fester_FightSylvio = TRUE;
+		AI_Output (self, other, "DIA_Fester_PERMPruegel_08_05"); //What the devil do you want from me now?
+		AI_Output (other, self, "DIA_Fester_PERMPruegel_15_06"); //I just love to watch you kiss the mud!
 	}
 	else
 	{
-		if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_LOST)
-		{
-			AI_Output (self, other, "DIA_Fester_PERMPruegel_08_05"); //What the devil do you want from me now?
-			AI_Output (other, self, "DIA_Fester_PERMPruegel_15_06"); //I just love to watch you kiss the mud!
-		}
-		else
-		{
-			AI_Output (self, other, "DIA_Fester_PERMPruegel_08_07"); //You just don't get it, do you?
-		};
+		AI_Output (self, other, "DIA_Fester_PERMPruegel_08_07"); //You just don't get it, do you?
 	};
-	
-	AI_StopProcessInfos (self);
-	B_Attack (self, other, AR_NONE, 1);
+	B_FesterStartDuel();
 };
-		
+
 
 // ************************************************************
 // 			  				PICK POCKET

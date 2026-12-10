@@ -12,14 +12,14 @@ FUNC VOID B_GiveTradeInv_Orlan (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Gold, 100); 
 		CreateInvItems (slf, ItRw_Arrow, 50); 
 		CreateInvItems (slf, ItRw_Bolt, 50);
-		CreateInvItems (slf, ItFo_Beer, 8);
-		CreateInvItems (slf, ItFo_Bread, 5);
-		CreateInvItems (slf, ItFo_Water, 5);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 10);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 5);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 5);
 
 		CreateInvItems (slf, ITRW_REVIVED_BOW_SMALL_01, 1);
 		CreateInvItems (slf, ITRW_REVIVED_BOW_SMALL_02, 1);
 
-		CreateInvItems (slf, ItBE_Addon_Leather_01, 1); 
+		CreateInvItems (slf, ITBE_REVIVED_LEATHER, 1);
 		CreateInvItems (slf, ITBE_REVIVED_ARCHER, 1); 
 
 		CreateInvItems (slf, ITSC_REVIVED_TELEPORT_TAVERNE, 5);
@@ -27,6 +27,12 @@ FUNC VOID B_GiveTradeInv_Orlan (var C_NPC slf)
 		CreateInvItems (slf, ITWR_REVIVED_RECIPE_FRUITSALAD, 1); 
 		CreateInvItems (slf, ITWR_REVIVED_RECIPE_MARMALADE, 1); 
 		
+
+		CreateInvItems (slf, ItFo_Milk, 4);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 2);
+		CreateInvItems (slf, ItFo_Bacon, 2);
+		CreateInvItems (slf, ItLsTorch, 3);
+
 		Orlan_ItemsGiven_Chapter_1 = TRUE;
 	};
 	if ((Kapitel >= 2)
@@ -37,6 +43,9 @@ FUNC VOID B_GiveTradeInv_Orlan (var C_NPC slf)
 		CreateInvItems (slf, ItRw_Bolt, 50);
 		CreateInvItems (slf, ITRW_REVIVED_BOW_SMALL_03, 1);
 		CreateInvItems (slf, ITRW_REVIVED_BOW_LONG_01, 1);
+
+		CreateInvItems (slf, ITFO_REVIVED_MEAD, 4);
+
 		Orlan_ItemsGiven_Chapter_2 = TRUE;
 	};
 	if ((Kapitel >= 3)
@@ -49,6 +58,9 @@ FUNC VOID B_GiveTradeInv_Orlan (var C_NPC slf)
 
 		CreateInvItems (slf, ITRW_REVIVED_BOW_LONG_03, 1);
 		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_LIGHT_01, 1);
+
+		CreateInvItems (slf, ITFO_REVIVED_SOUTHWINE, 3);
+
 		Orlan_ItemsGiven_Chapter_3 = TRUE;
 	};
 	if ((Kapitel >= 4)
@@ -60,6 +72,9 @@ FUNC VOID B_GiveTradeInv_Orlan (var C_NPC slf)
 
 		CreateInvItems (slf, ITRW_REVIVED_BOW_LONG_05, 1);
 		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_02, 1);
+
+		CreateInvItems (slf, ITFO_REVIVED_VINOBOOZE, 4);
+
 		Orlan_ItemsGiven_Chapter_4 = TRUE;
 	};
 	if ((Kapitel >= 5)
@@ -71,6 +86,9 @@ FUNC VOID B_GiveTradeInv_Orlan (var C_NPC slf)
 
 		CreateInvItems (slf, ITRW_REVIVED_BOW_WAR_01, 1);
 		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_03, 1);
+
+		CreateInvItems (slf, ITFO_REVIVED_RICEBOOZE, 4);
+
 		Orlan_ItemsGiven_Chapter_5 = TRUE;
 	};
 };

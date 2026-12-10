@@ -328,7 +328,7 @@ FUNC VOID B_ENTER_NEWWORLD_Kapitel_3 ()
 		};
 		
 		// ------ Sonstige ------
- 		CreateInvItems 	(Lester, ItMw_1h_Bau_Axe, 1);
+		CreateInvItems 	(Lester, ITMW_REVIVED_1H_SICKLE_01, 1);
  		
  		//Vinos Brennerei
  		CreateInvItems (Ehnim, ItMi_Moleratlubric_MIS, 1);									

@@ -155,9 +155,9 @@ func int B_SelectSpell (var C_NPC slf, var C_NPC oth)
 	if (slf.guild == GIL_KDF)
 	|| (slf.aivar[AIV_MagicUser] == MAGIC_ALWAYS)
 	{
-		if (Npc_HasItems (slf, ItRu_Concussionbolt) == 0)
+		if (!Npc_HasItems (slf, ITRU_REVIVED_CONCUSSIONBOLT))
 		{
-			CreateInvItems (slf, ItRu_Concussionbolt, 1);
+			CreateInvItems (slf, ITRU_REVIVED_CONCUSSIONBOLT, 1);
 		};
 		
 		if (Npc_HasItems (slf, ItRu_InstantFireBall) == 0)

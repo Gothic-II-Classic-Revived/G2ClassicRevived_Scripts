@@ -23,6 +23,7 @@ func void B_ClearJunkTradeInv (var C_NPC slf)
 // Animaltrophies
 			
 		Npc_RemoveInvItems	(slf ,ItAt_Meatbugflesh 	, Npc_HasItems (slf, ItAt_Meatbugflesh ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_MEATBUG	, Npc_HasItems (slf, ITFO_REVIVED_MEATBUG ));
 		Npc_RemoveInvItems	(slf ,ItAt_SheepFur 		, Npc_HasItems (slf, ItAt_SheepFur ));
 		Npc_RemoveInvItems	(slf ,ItAt_WolfFur 			, Npc_HasItems (slf, ItAt_WolfFur ));
 		Npc_RemoveInvItems	(slf ,ItAt_BugMandibles 	, Npc_HasItems (slf, ItAt_BugMandibles ));
@@ -43,23 +44,32 @@ func void B_ClearJunkTradeInv (var C_NPC slf)
 								
 // Food
 		Npc_RemoveInvItems	(slf ,ItFo_Apple 			, Npc_HasItems (slf, ItFo_Apple ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_APPLE_01	, Npc_HasItems (slf, ITFO_REVIVED_APPLE_01 ));
 		Npc_RemoveInvItems	(slf ,ItFo_Cheese 			, Npc_HasItems (slf, ItFo_Cheese ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_CHEESE_01, Npc_HasItems (slf, ITFO_REVIVED_CHEESE_01 ));
 		Npc_RemoveInvItems	(slf ,ItFo_Bacon 			, Npc_HasItems (slf, ItFo_Bacon ));
 		Npc_RemoveInvItems	(slf ,ItFo_Bread 			, Npc_HasItems (slf, ItFo_Bread ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_BREAD_01	, Npc_HasItems (slf, ITFO_REVIVED_BREAD_01 ));
 		Npc_RemoveInvItems	(slf ,ItFo_Fish 			, Npc_HasItems (slf, ItFo_Fish ));
 		Npc_RemoveInvItems	(slf ,ItFoMuttonRaw 		, Npc_HasItems (slf, ItFoMuttonRaw ));
 		Npc_RemoveInvItems	(slf ,ItFoMutton 			, Npc_HasItems (slf, ItFoMutton ));
 		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_HAM_01_RAW 		, Npc_HasItems (slf, ITFO_REVIVED_HAM_01_RAW ));
 		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_HAM_01_COOKED 	, Npc_HasItems (slf, ITFO_REVIVED_HAM_01_COOKED ));
 		Npc_RemoveInvItems	(slf ,ItFo_Stew 			, Npc_HasItems (slf, ItFo_Stew ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_OLDSTEW	, Npc_HasItems (slf, ITFO_REVIVED_OLDSTEW ));
 		Npc_RemoveInvItems	(slf ,ItFo_FishSoup 		, Npc_HasItems (slf, ItFo_FishSoup ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_FISHSOUP	, Npc_HasItems (slf, ITFO_REVIVED_FISHSOUP ));
 		Npc_RemoveInvItems	(slf ,ItFo_Sausage 			, Npc_HasItems (slf, ItFo_Sausage ));
 		Npc_RemoveInvItems	(slf ,ItFo_Honey 			, Npc_HasItems (slf, ItFo_Honey ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_HONEY	, Npc_HasItems (slf, ITFO_REVIVED_HONEY ));
 		
 		Npc_RemoveInvItems	(slf ,ItFo_Water 			, Npc_HasItems (slf, ItFo_Water ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_WATER	, Npc_HasItems (slf, ITFO_REVIVED_WATER ));
 		Npc_RemoveInvItems	(slf ,ItFo_Beer 			, Npc_HasItems (slf, ItFo_Beer ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_BEER		, Npc_HasItems (slf, ITFO_REVIVED_BEER ));
 		Npc_RemoveInvItems	(slf ,ItFo_Booze 			, Npc_HasItems (slf, ItFo_Booze ));
 		Npc_RemoveInvItems	(slf ,ItFo_Wine 			, Npc_HasItems (slf, ItFo_Wine ));
+		Npc_RemoveInvItems	(slf ,ITFO_REVIVED_WINE		, Npc_HasItems (slf, ITFO_REVIVED_WINE ));
 		Npc_RemoveInvItems	(slf ,ItFo_Milk 			, Npc_HasItems (slf, ItFo_Milk ));
 		
 // Misc

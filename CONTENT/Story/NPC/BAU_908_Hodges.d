@@ -21,12 +21,6 @@ instance BAU_908_Hodges (Npc_Default)
 	
 	// ------ Inventory ------
 	B_CreateAmbientInv 	(self);
-	CreateInvItems (self, ItMw_1h_Bau_Axe, 1);
-	CreateInvItems (self, ItMw_1h_Vlk_Axe, 1);
-	CreateInvItems (self, ItMw_1H_Mace_L_04, 1);
-	CreateInvItems (self, ItMw_1h_Sld_Axe, 1);
-	CreateInvItems (self, ItMw_1h_Sld_Sword, 1);
-	CreateInvItems (self, ItMw_Schwert, 1);
 		
 	// ------ visuals ------																			//Muss NACH Attributen kommen, weil in B_SetNpcVisual die Breite abh. v. STR skaliert wird
 	B_SetNpcFullVisual (self, MALE, "Hum_Head_FatBald", Face_L_Hodges, Body_L_Hum_Naked, Body_Latino, Teeth_Broken, ITAR_Bau_L);		

@@ -374,14 +374,19 @@ INSTANCE DIA_Sentenza_AufsMaul (C_INFO)
 	nr			= 7;
 	condition	= DIA_Sentenza_AufsMaul_Condition;
 	information	= DIA_Sentenza_AufsMaul_Info;
-	permanent	= FALSE; //FALSE!!!!!!!!!
+	permanent	= TRUE; //FALSE!!!!!!!!!
 	description = "Say, is that a face you have at the front of your head, or is it a butt? ";
 };                       
 
 FUNC INT DIA_Sentenza_AufsMaul_Condition()
 {
-	if (Npc_HasItems (self, itmi_gold) >= 50)
-	|| (Npc_KnowsInfo (other, DIA_Jarvis_MissionKO))
+	if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_WON)
+	|| (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_LOST)
+	{
+		return FALSE;
+	};
+	if (Npc_HasItems (self, ItMi_Gold) >= 50)
+	|| (MIS_Jarvis_SldKO == LOG_RUNNING)
 	{
 		return TRUE;
 	};
@@ -412,13 +417,11 @@ INSTANCE DIA_Sentenza_AufsMaulAgain (C_INFO)
 
 FUNC INT DIA_Sentenza_AufsMaulAgain_Condition()
 {
-	if (Npc_KnowsInfo (other, DIA_Sentenza_AufsMaul))
+	if ((self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_WON)
+	|| (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_LOST))
+	&& ((Npc_HasItems (self, ItMi_Gold) >= 50) || (MIS_Jarvis_SldKO == LOG_RUNNING))
 	{
-		if (Npc_HasItems (self, itmi_gold) >= 50)
-		|| (Npc_KnowsInfo (other, DIA_Jarvis_MissionKO))
-		{
-			return TRUE;
-		};
+		return TRUE;
 	};
 };
  

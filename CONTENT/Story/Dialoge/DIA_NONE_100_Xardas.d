@@ -992,6 +992,28 @@ FUNC VOID DIA_Xardas_KAP6_EXIT_Info()
 	AI_StopProcessInfos	(self);
 };
 
+instance DIA_Xardas_Trade (C_INFO)
+{
+	npc			= NONE_100_Xardas;
+	nr			= 888;
+	condition	= DIA_Xardas_Trade_Condition;
+	information	= DIA_Xardas_Trade_Info;
+	permanent	= TRUE;
+	trade		= TRUE;
+	description	= "Show me your wares.";
+};
+
+func int DIA_Xardas_Trade_Condition()
+{
+	return (Npc_KnowsInfo (other, DIA_Xardas_FirstEXIT) && (Kapitel <= 3));
+};
+
+func void DIA_Xardas_Trade_Info()
+{
+	AI_Output (other, self, "DIA_Zuris_WAREZ_15_00"); //Show me your wares.
+	B_GiveTradeInv (self);
+};
+
 
 
 

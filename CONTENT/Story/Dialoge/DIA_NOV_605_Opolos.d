@@ -198,8 +198,8 @@ var int DIA_Opolos_rezept_permanent;
 //-----------------------------------
 FUNC INT DIA_Opolos_rezept_Condition()
 {	
-	if Npc_KnowsInfo (hero, DIA_Opolos_beibringen)
-	&& (other.guild == GIL_NOV)
+	if (Npc_KnowsInfo (hero, DIA_Opolos_beibringen))
+	&& ((Npc_GetTrueGuild (other) == GIL_NOV) || (Npc_GetTrueGuild (other) == GIL_KDF))
 	&& (DIA_Opolos_rezept_permanent == FALSE)
 	{
 		return TRUE;

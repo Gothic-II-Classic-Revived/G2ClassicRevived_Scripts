@@ -42,11 +42,8 @@ func int DIA_Alvares_HAUAB_Condition ()
 };
 func void DIA_Alvares_HAUAB_Info ()
 {
-	Akils_SLDStillthere = TRUE;
 	AI_Output (self, other, "DIA_Alvares_HAUAB_11_00"); //Whatever it is that brought you here - you had better forget it and hit the road.
-	Log_CreateTopic (TOPIC_AkilsSLDStillthere, LOG_MISSION);
-	Log_SetTopicStatus(TOPIC_AkilsSLDStillthere, LOG_RUNNING);
-	B_LogEntry (TOPIC_AkilsSLDStillthere,"Akil's farm is threatened by mercenaries."); 
+	B_StartAkilFarmQuest();
 	AI_StopProcessInfos (self);
 };
 
@@ -54,18 +51,6 @@ func void DIA_Alvares_HAUAB_Info ()
 // ************************************************************
 // 			  				START FIGHT
 // ************************************************************
-
-func void AlvaresStartAttack()
-{
-	AI_StopProcessInfos (self);
-	B_Attack (self, other, AR_KILL, 1);	
-
-	if (Hlp_IsValidNpc (Engardo))
-	&& (!C_NpcIsDown (Engardo))	
-	{	
-		B_Attack (Engardo, other, AR_KILL, 1);	
-	};	
-};
 
 ///////////////////////////////////////////////////////////////////////
 //	Info Attack
@@ -110,7 +95,7 @@ FUNC VOID DIA_Alvares_ATTACK_Witz()
 	AI_Output (other, self, "DIA_Alvares_ATTACK_Witz_15_03"); //Who cares what you think?
 	AI_Output (self, other, "DIA_Alvares_ATTACK_Witz_11_04"); //I think that the only good hero is a dead hero. So do me a favor - hurry up and die!
 	
-	AlvaresStartAttack();
+	B_AttackAtAkilsFarm (self, Engardo);
 };
 FUNC VOID DIA_Alvares_ATTACK_Kerle()
 {
@@ -118,7 +103,7 @@ FUNC VOID DIA_Alvares_ATTACK_Kerle()
 	AI_Output (self, other, "DIA_Alvares_ATTACK_Kerle_11_01"); //You got it. I'm still going to laugh when you're lying face down in the mud.
 	AI_Output (self, other, "DIA_Alvares_ATTACK_Kerle_11_02"); //Engardo, let's get started! You grab the farmer - I'm going to take care of this clown!
 	
-	AlvaresStartAttack();
+	B_AttackAtAkilsFarm (self, Engardo);
 };
 FUNC VOID DIA_Alvares_ATTACK_Aerger()
 {
@@ -168,7 +153,7 @@ func void DIA_Alvares_Schluss_Info ()
 	AI_Output (self, other, "DIA_Alvares_Schluss_11_00"); //You had your chance. But you don't seem to want to listen to reason.
 	AI_Output (self, other, "DIA_Alvares_Schluss_11_01"); //All right - so I'm going to kill you now. Engardo, let's do them in!
 
-	AlvaresStartAttack();
+	B_AttackAtAkilsFarm (self, Engardo);
 };
 
 // ************************************************************

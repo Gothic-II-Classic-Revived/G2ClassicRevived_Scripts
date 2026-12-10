@@ -16,6 +16,8 @@ FUNC VOID B_GiveTradeInv_Gaertner (var C_NPC slf)
 		CreateInvItems (slf, ItPl_Blueplant, 6);
 		CreateInvItems (slf, ITPL_REVIVED_BERRIES, 4);
 
+		CreateInvItems (slf, ItPl_Mana_Herb_02, 3);
+
 		Gaertner_ItemsGiven_Chapter_1 = TRUE;
 	};
 	if ((Kapitel >= 2)
@@ -27,6 +29,8 @@ FUNC VOID B_GiveTradeInv_Gaertner (var C_NPC slf)
 		CreateInvItems (slf, ItPl_Mana_Herb_01, 8);
 		CreateInvItems (slf, ItPl_SwampHerb, 4);
 		CreateInvItems (slf, ITPL_REVIVED_RICEPLANT, 4);
+
+		CreateInvItems (slf, ItPl_Mana_Herb_02, 5);
 
 		Gaertner_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -40,6 +44,9 @@ FUNC VOID B_GiveTradeInv_Gaertner (var C_NPC slf)
 		CreateInvItems (slf, ItPl_Speed_Herb_01, 3);
 		CreateInvItems (slf, ITPL_REVIVED_GRAPES, 4);
 		CreateInvItems (slf, ITPL_REVIVED_BERRIES, 4);
+
+		CreateInvItems (slf, ItPl_Mana_Herb_01, 5);
+		CreateInvItems (slf, ItPl_Mana_Herb_03, 3);
 
 		Gaertner_ItemsGiven_Chapter_3 = TRUE;
 	};
@@ -55,6 +62,9 @@ FUNC VOID B_GiveTradeInv_Gaertner (var C_NPC slf)
 		CreateInvItems (slf, ITPL_REVIVED_GRAPES, 4);
 		CreateInvItems (slf, ITPL_REVIVED_BERRIES, 4);
 
+		CreateInvItems (slf, ItPl_Mana_Herb_01, 5);
+		CreateInvItems (slf, ItPl_Mana_Herb_03, 3);
+
 		Gaertner_ItemsGiven_Chapter_4 = TRUE;
 	};
 	if ((Kapitel >= 5)
@@ -68,6 +78,9 @@ FUNC VOID B_GiveTradeInv_Gaertner (var C_NPC slf)
 		CreateInvItems (slf, ItPl_Strength_Herb_01, 2);
 		CreateInvItems (slf, ITPL_REVIVED_GRAPES, 4);
 		CreateInvItems (slf, ITPL_REVIVED_BERRIES, 4);
+
+		CreateInvItems (slf, ItPl_Mana_Herb_01, 5);
+		CreateInvItems (slf, ItPl_Mana_Herb_02, 3);
 
 		Gaertner_ItemsGiven_Chapter_5 = TRUE;
 	};

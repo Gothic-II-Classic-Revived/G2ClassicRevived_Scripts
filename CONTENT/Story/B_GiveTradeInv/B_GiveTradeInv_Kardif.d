@@ -11,10 +11,14 @@ FUNC VOID B_GiveTradeInv_Kardif (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 100);
 
-		CreateInvItems (slf, ItFo_Water, 5);
-		CreateInvItems (slf, ItFo_Beer, 6);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 5);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 8);
 		CreateInvItems (slf, ItFo_Booze, 3);
-		CreateInvItems (slf, ITFO_REVIVED_BEER, 2);
+
+		CreateInvItems (slf, ITFO_REVIVED_FISHSOUP, 3);
+		CreateInvItems (slf, ItFo_Fish, 4);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 3);
+		CreateInvItems (slf, ITFO_REVIVED_TURNIPBOOZE, 4);
 
 		Kardif_ItemsGiven_Chapter_1 = TRUE;
 	};
@@ -23,11 +27,19 @@ FUNC VOID B_GiveTradeInv_Kardif (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 200);
 		
-		CreateInvItems (slf, ItFo_Water, 4);
-		CreateInvItems (slf, ItFo_Beer, 7);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 4);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 9);
 		CreateInvItems (slf, ItFo_Booze, 4);
-		CreateInvItems (slf, ITFO_REVIVED_BEER, 2);
 		CreateInvItems (slf, ITFO_REVIVED_RICEBOOZE, 2);
+
+		CreateInvItems (slf, ItFo_Fish, 4);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 3);
+		CreateInvItems (slf, ITFO_REVIVED_TURNIPBOOZE, 4);
+
+		if (Knows_SecretSign == TRUE)
+		{
+			CreateInvItems (slf, ItKe_Lockpick, 20);
+		};
 
 		Kardif_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -36,10 +48,19 @@ FUNC VOID B_GiveTradeInv_Kardif (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 300);
 
-		CreateInvItems (slf, ItFo_Water, 3);
-		CreateInvItems (slf, ItFo_Beer, 8);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 3);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 8);
 		CreateInvItems (slf, ItFo_Booze, 4);
 		CreateInvItems (slf, ITFO_REVIVED_RICEBOOZE, 2);
+
+		CreateInvItems (slf, ITFO_REVIVED_FISHSOUP, 3);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 1);
+		CreateInvItems (slf, ITFO_REVIVED_TURNIPBOOZE, 5);
+
+		if (Knows_SecretSign == TRUE)
+		{
+			CreateInvItems (slf, ItKe_Lockpick, 20);
+		};
 
 		Kardif_ItemsGiven_Chapter_3 = TRUE;
 	};
@@ -48,12 +69,20 @@ FUNC VOID B_GiveTradeInv_Kardif (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 400);
 
-		CreateInvItems (slf, ItFo_Water, 3);
-		CreateInvItems (slf, ItFo_Beer, 9);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 3);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 11);
 		CreateInvItems (slf, ItFo_Booze, 5);
-		CreateInvItems (slf, ItFo_Wine, 1); 
-		CreateInvItems (slf, ITFO_REVIVED_BEER, 2);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 1);
 		CreateInvItems (slf, ITFO_REVIVED_MEAD, 2);
+
+		CreateInvItems (slf, ITFO_REVIVED_FISHSOUP, 3);
+		CreateInvItems (slf, ItFo_Fish, 4);
+		CreateInvItems (slf, ITFO_REVIVED_RICEBOOZE, 4);
+
+		if (Knows_SecretSign == TRUE)
+		{
+			CreateInvItems (slf, ItKe_Lockpick, 20);
+		};
 
 		Kardif_ItemsGiven_Chapter_4 = TRUE;
 	};
@@ -62,12 +91,20 @@ FUNC VOID B_GiveTradeInv_Kardif (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 500);
 
-		CreateInvItems (slf, ItFo_Water, 3);
-		CreateInvItems (slf, ItFo_Beer, 10);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 3);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 12);
 		CreateInvItems (slf, ItFo_Booze, 6);
-		CreateInvItems (slf, ItFo_Wine, 3); 
-		CreateInvItems (slf, ITFO_REVIVED_BEER, 2);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 3);
 		CreateInvItems (slf, ITFO_REVIVED_MEAD, 2);
+
+		CreateInvItems (slf, ITFO_REVIVED_FISHSOUP, 5);
+		CreateInvItems (slf, ItFo_Fish, 8);
+		CreateInvItems (slf, ITFO_REVIVED_VINOBOOZE, 3);
+
+		if (Knows_SecretSign == TRUE)
+		{
+			CreateInvItems (slf, ItKe_Lockpick, 20);
+		};
 
 		Kardif_ItemsGiven_Chapter_5 = TRUE;
 	};

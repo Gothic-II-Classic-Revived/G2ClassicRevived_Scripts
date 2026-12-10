@@ -256,12 +256,14 @@ func void DIA_Serpentes_SUCCESS_Info ()
 	{
 		AI_Output (self, other, "DIA_Serpentes_SUCCESS_10_04"); //Nevertheless, I must admit that you have fulfilled the task I have given you.
 	};
-	if (Npc_HasItems (other, ITMW_REVIVED_2H_HAMMER_HOLY) >= 1)
+	var int hammer;
+	hammer = C_GetSacredHammer (other);
+	if (hammer != 0)
 	{
 		AI_Output (self, other, "DIA_Serpentes_SUCCESS_10_05"); //And I had best take the hammer myself.
 		
-		Npc_RemoveInvItems (other, ITMW_REVIVED_2H_HAMMER_HOLY,1); 
-		Wld_InsertItem (ITMW_REVIVED_2H_HAMMER_HOLY,"FP_HAMMER");
+		Npc_RemoveInvItems (other, hammer, 1);
+		Wld_InsertItem (hammer, "FP_HAMMER");
 	};
 	
 	MIS_GOLEM = LOG_SUCCESS;

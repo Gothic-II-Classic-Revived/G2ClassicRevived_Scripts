@@ -57,7 +57,7 @@ FUNC VOID DIA_GornOW_Hello_Info()
 	{
 		AI_Output (self ,other,"DIA_GornOW_Add_12_00"); //Wait, I've still got something here that you can really use.
 		AI_Output (self ,other,"DIA_GornOW_Add_12_01"); //I found this armor here in the cell. Some prisoner must have hidden it here.
-		B_GiveInvItems (self, other, itar_sld_M, 1);
+		B_GiveInvItems (self, other, ITAR_REVIVED_SLD_M, 1);
 		AI_Output (self ,other,"DIA_GornOW_Add_12_02"); //It's too small for me, but it might fit you...
 		AI_Output (other,self ,"DIA_GornOW_Add_15_03"); //Thanks! I'll see you at Milten's...
 	}

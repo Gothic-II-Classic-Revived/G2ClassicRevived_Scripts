@@ -76,7 +76,7 @@ INSTANCE ITBE_REVIVED_ARCHER (REVIVED_BELT)
 	on_unequip		=	UnEquip_ARCHER_BELT;
 
 	description		=	name;
-	TEXT[0]			=	NAME_Prot_Point;		COUNT[2]		= 	REV_Prot_BELT_ARCHER;
+	TEXT[2]			=	NAME_Prot_Point;		COUNT[2]		= 	REV_Prot_BELT_ARCHER;
 	TEXT[4]			=	NAME_BeltBonus_Archer;	COUNT[4]		=	REV_Bonus_BELT_01;
 	TEXT[5]			=	NAME_Value;				COUNT[5]		= 	value;
 };
@@ -880,4 +880,306 @@ FUNC VOID UnEquip_KDW_BELT()
 			self.protection[PROT_FIRE] 	-= REV_Bonus_BELT_03;
 		};
 	};
+};
+
+//****************************************************************************
+//			OTHER BELTS
+//****************************************************************************
+
+const int	REV_Value_BELT_STR_01					=	500;
+const int	REV_Bonus_BELT_STR_01					=	5;
+//******************************************************************//
+const int	REV_Value_BELT_STR_02					=	1000;
+const int	REV_Bonus_BELT_STR_02					=	10;
+//******************************************************************//
+const int	REV_Value_BELT_DEX_01					=	500;
+const int	REV_Bonus_BELT_DEX_01					=	5;
+//******************************************************************//
+const int	REV_Value_BELT_DEX_02					=	1000;
+const int	REV_Bonus_BELT_DEX_02					=	10;
+//******************************************************************//
+const int	REV_Value_BELT_PROT_EDGE				=	500;
+const int	REV_Bonus_BELT_PROT_EDGE				=	10;
+//******************************************************************//
+const int	REV_Value_BELT_PROT_POINT				=	500;
+const int	REV_Bonus_BELT_PROT_POINT				=	10;
+//******************************************************************//
+const int	REV_Value_BELT_PROT_MAGIC				=	500;
+const int	REV_Bonus_BELT_PROT_MAGIC				=	10;
+//******************************************************************//
+const int	REV_Value_BELT_PROT_FIRE				=	500;
+const int	REV_Bonus_BELT_PROT_FIRE				=	10;
+//******************************************************************//
+const int	REV_Value_BELT_PROT_EDGE_POINT			=	1000;
+const int	REV_Bonus_BELT_PROT_EDGE_POINT			=	10;
+//******************************************************************//
+const int	REV_Value_BELT_PROT_TOTAL				=	2000;
+const int	REV_Bonus_BELT_PROT_TOTAL				=	10;
+
+INSTANCE ITBE_REVIVED_STR_01 (REVIVED_BELT)
+{
+	name			=	"Belt of Force";
+	value			=	REV_Value_BELT_STR_01;
+
+	visual			=	"ItMi_Belt_08.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_STR_01;
+	on_unequip		=	UnEquip_Revived_Belt_STR_01;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Bonus_Str;			COUNT[2]		=	REV_Bonus_BELT_STR_01;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_STR_01()
+{
+	Npc_ChangeAttribute (self, ATR_STRENGTH, REV_Bonus_BELT_STR_01);
+};
+FUNC VOID UnEquip_Revived_Belt_STR_01()
+{
+	Npc_ChangeAttribute (self, ATR_STRENGTH, -REV_Bonus_BELT_STR_01);
+};
+
+INSTANCE ITBE_REVIVED_STR_02 (REVIVED_BELT)
+{
+	name			=	"Belt of Strength";
+	value			=	REV_Value_BELT_STR_02;
+
+	visual			=	"ItMi_Belt_05.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_STR_02;
+	on_unequip		=	UnEquip_Revived_Belt_STR_02;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Bonus_Str;			COUNT[2]		=	REV_Bonus_BELT_STR_02;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_STR_02()
+{
+	Npc_ChangeAttribute (self, ATR_STRENGTH, REV_Bonus_BELT_STR_02);
+};
+FUNC VOID UnEquip_Revived_Belt_STR_02()
+{
+	Npc_ChangeAttribute (self, ATR_STRENGTH, -REV_Bonus_BELT_STR_02);
+};
+
+INSTANCE ITBE_REVIVED_DEX_01 (REVIVED_BELT)
+{
+	name			=	"Belt of Skill";
+	value			=	REV_Value_BELT_DEX_01;
+
+	visual			=	"ItMi_Belt_08.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_DEX_01;
+	on_unequip		=	UnEquip_Revived_Belt_DEX_01;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Bonus_Dex;			COUNT[2]		=	REV_Bonus_BELT_DEX_01;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_DEX_01()
+{
+	Npc_ChangeAttribute (self, ATR_DEXTERITY, REV_Bonus_BELT_DEX_01);
+};
+FUNC VOID UnEquip_Revived_Belt_DEX_01()
+{
+	Npc_ChangeAttribute (self, ATR_DEXTERITY, -REV_Bonus_BELT_DEX_01);
+};
+
+INSTANCE ITBE_REVIVED_DEX_02 (REVIVED_BELT)
+{
+	name			=	"Belt of Dexterity";
+	value			=	REV_Value_BELT_DEX_02;
+
+	visual			=	"ItMi_Belt_05.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_DEX_02;
+	on_unequip		=	UnEquip_Revived_Belt_DEX_02;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Bonus_Dex;			COUNT[2]		=	REV_Bonus_BELT_DEX_02;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_DEX_02()
+{
+	Npc_ChangeAttribute (self, ATR_DEXTERITY, REV_Bonus_BELT_DEX_02);
+};
+FUNC VOID UnEquip_Revived_Belt_DEX_02()
+{
+	Npc_ChangeAttribute (self, ATR_DEXTERITY, -REV_Bonus_BELT_DEX_02);
+};
+
+INSTANCE ITBE_REVIVED_PROT_EDGE (REVIVED_BELT)
+{
+	name			=	"Belt of Protection";
+	value			=	REV_Value_BELT_PROT_EDGE;
+
+	visual			=	"ItMi_Belt_02.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_PROT_EDGE;
+	on_unequip		=	UnEquip_Revived_Belt_PROT_EDGE;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Prot_Edge;			COUNT[2]		=	REV_Bonus_BELT_PROT_EDGE;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_PROT_EDGE()
+{
+	self.protection[PROT_EDGE]  += REV_Bonus_BELT_PROT_EDGE;
+	self.protection[PROT_BLUNT] += REV_Bonus_BELT_PROT_EDGE;
+};
+FUNC VOID UnEquip_Revived_Belt_PROT_EDGE()
+{
+	self.protection[PROT_EDGE]  -= REV_Bonus_BELT_PROT_EDGE;
+	self.protection[PROT_BLUNT] -= REV_Bonus_BELT_PROT_EDGE;
+};
+
+INSTANCE ITBE_REVIVED_PROT_POINT (REVIVED_BELT)
+{
+	name			=	"Belt of Defense";
+	value			=	REV_Value_BELT_PROT_POINT;
+
+	visual			=	"ItMi_Belt_02.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_PROT_POINT;
+	on_unequip		=	UnEquip_Revived_Belt_PROT_POINT;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Prot_Point;		COUNT[2]		=	REV_Bonus_BELT_PROT_POINT;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_PROT_POINT()
+{
+	self.protection[PROT_POINT] += REV_Bonus_BELT_PROT_POINT;
+};
+FUNC VOID UnEquip_Revived_Belt_PROT_POINT()
+{
+	self.protection[PROT_POINT] -= REV_Bonus_BELT_PROT_POINT;
+};
+
+INSTANCE ITBE_REVIVED_PROT_MAGIC (REVIVED_BELT)
+{
+	name			=	"Belt of Magic Defense";
+	value			=	REV_Value_BELT_PROT_MAGIC;
+
+	visual			=	"ItMi_Belt_02.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_PROT_MAGIC;
+	on_unequip		=	UnEquip_Revived_Belt_PROT_MAGIC;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Prot_MAGIC;		COUNT[2]		=	REV_Bonus_BELT_PROT_MAGIC;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_PROT_MAGIC()
+{
+	self.protection[PROT_MAGIC] += REV_Bonus_BELT_PROT_MAGIC;
+};
+FUNC VOID UnEquip_Revived_Belt_PROT_MAGIC()
+{
+	self.protection[PROT_MAGIC] -= REV_Bonus_BELT_PROT_MAGIC;
+};
+
+INSTANCE ITBE_REVIVED_PROT_FIRE (REVIVED_BELT)
+{
+	name			=	"Belt of the Firewalker";
+	value			=	REV_Value_BELT_PROT_FIRE;
+
+	visual			=	"ItMi_Belt_02.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_PROT_FIRE;
+	on_unequip		=	UnEquip_Revived_Belt_PROT_FIRE;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Prot_FIRE;			COUNT[2]		=	REV_Bonus_BELT_PROT_FIRE;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_PROT_FIRE()
+{
+	self.protection[PROT_FIRE]  += REV_Bonus_BELT_PROT_FIRE;
+};
+FUNC VOID UnEquip_Revived_Belt_PROT_FIRE()
+{
+	self.protection[PROT_FIRE]  -= REV_Bonus_BELT_PROT_FIRE;
+};
+
+INSTANCE ITBE_REVIVED_PROT_EDGE_POINT (REVIVED_BELT)
+{
+	name			=	"Belt of Sturdier Protection";
+	value			=	REV_Value_BELT_PROT_EDGE_POINT;
+
+	visual			=	"ItMi_Belt_02.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_PROT_EDGE_POINT;
+	on_unequip		=	UnEquip_Revived_Belt_PROT_EDGE_POINT;
+
+	description		=	name;
+	TEXT[2]			=	NAME_Prot_Edge;			COUNT[2]		=	REV_Bonus_BELT_PROT_EDGE_POINT;
+	TEXT[3]			=	NAME_Prot_Point;		COUNT[3]		=	REV_Bonus_BELT_PROT_EDGE_POINT;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_PROT_EDGE_POINT()
+{
+	self.protection[PROT_EDGE]  += REV_Bonus_BELT_PROT_EDGE_POINT;
+	self.protection[PROT_BLUNT] += REV_Bonus_BELT_PROT_EDGE_POINT;
+	self.protection[PROT_POINT] += REV_Bonus_BELT_PROT_EDGE_POINT;
+};
+FUNC VOID UnEquip_Revived_Belt_PROT_EDGE_POINT()
+{
+	self.protection[PROT_EDGE]  -= REV_Bonus_BELT_PROT_EDGE_POINT;
+	self.protection[PROT_BLUNT] -= REV_Bonus_BELT_PROT_EDGE_POINT;
+	self.protection[PROT_POINT] -= REV_Bonus_BELT_PROT_EDGE_POINT;
+};
+
+INSTANCE ITBE_REVIVED_PROT_TOTAL (REVIVED_BELT)
+{
+	name			=	"Protector's belt";
+	value			=	REV_Value_BELT_PROT_TOTAL;
+
+	visual			=	"ItMi_Belt_02.3ds";
+	material		=	MAT_METAL;
+
+	on_equip		=	Equip_Revived_Belt_PROT_TOTAL;
+	on_unequip		=	UnEquip_Revived_Belt_PROT_TOTAL;
+
+	description		=	name;
+	TEXT[1]			=	NAME_Prot_Edge;			COUNT[1]		=	REV_Bonus_BELT_PROT_TOTAL;
+	TEXT[2]			=	NAME_Prot_Point;		COUNT[2]		=	REV_Bonus_BELT_PROT_TOTAL;
+	TEXT[3]			=	NAME_Prot_Magic;		COUNT[3]		=	REV_Bonus_BELT_PROT_TOTAL;
+	TEXT[4]			=	NAME_Prot_Fire;			COUNT[4]		=	REV_Bonus_BELT_PROT_TOTAL;
+	TEXT[5]			=	NAME_Value;				COUNT[5]		=	value;
+};
+
+FUNC VOID Equip_Revived_Belt_PROT_TOTAL()
+{
+	self.protection[PROT_EDGE]  += REV_Bonus_BELT_PROT_TOTAL;
+	self.protection[PROT_BLUNT] += REV_Bonus_BELT_PROT_TOTAL;
+	self.protection[PROT_POINT] += REV_Bonus_BELT_PROT_TOTAL;
+	self.protection[PROT_MAGIC] += REV_Bonus_BELT_PROT_TOTAL;
+	self.protection[PROT_FIRE]  += REV_Bonus_BELT_PROT_TOTAL;
+};
+FUNC VOID UnEquip_Revived_Belt_PROT_TOTAL()
+{
+	self.protection[PROT_EDGE]  -= REV_Bonus_BELT_PROT_TOTAL;
+	self.protection[PROT_BLUNT] -= REV_Bonus_BELT_PROT_TOTAL;
+	self.protection[PROT_POINT] -= REV_Bonus_BELT_PROT_TOTAL;
+	self.protection[PROT_MAGIC] -= REV_Bonus_BELT_PROT_TOTAL;
+	self.protection[PROT_FIRE]  -= REV_Bonus_BELT_PROT_TOTAL;
 };

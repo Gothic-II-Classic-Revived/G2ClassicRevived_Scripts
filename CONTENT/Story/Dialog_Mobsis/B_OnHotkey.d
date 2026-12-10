@@ -12,15 +12,15 @@
 //	GAME_SCREEN_MAP
 //
 
-func int B_GetBestPlayerMap()
+func int B_FindPlayerMap(var int anyWorld)
 {
-	if		(CurrentLevel == NEWWORLD_ZEN)
+	if		(CurrentLevel == NEWWORLD_ZEN) || (anyWorld == TRUE)
 	{
 		if		(Npc_HasItems(hero, ItWr_Map_NewWorld) >= 1)
 		{
 			return ItWr_Map_NewWorld;
 		}
-		else if (Npc_HasItems(hero, ItWr_Map_Shrine_MIS) >= 1)
+		else if	(Npc_HasItems(hero, ItWr_Map_Shrine_MIS) >= 1)
 		{
 			return ItWr_Map_Shrine_MIS;
 		}
@@ -28,19 +28,19 @@ func int B_GetBestPlayerMap()
 		{
 			return ItWr_Map_Caves_MIS;
 		}
-		else if (Npc_HasItems(hero, ItWr_Map_NewWorld_Ornaments_Addon) >= 1)
+		else if	(Npc_HasItems(hero, ItWr_Map_NewWorld_Ornaments_Addon) >= 1)
 		{
 			return ItWr_Map_NewWorld_Ornaments_Addon;
 		}
-		else if (Npc_HasItems(hero, ItWr_Map_NewWorld_Dexter) >= 1)
+		else if	(Npc_HasItems(hero, ItWr_Map_NewWorld_Dexter) >= 1)
 		{
 			return ItWr_Map_NewWorld_Dexter;
 		}
-		else if (Npc_HasItems(hero, ItWr_ShatteredGolem_MIS) >= 1)
+		else if	(Npc_HasItems(hero, ItWr_ShatteredGolem_MIS) >= 1)
 		{
 			return ItWr_ShatteredGolem_MIS;
 		}
-		else if (Npc_HasItems(hero, ItWr_Map_Orcelite_MIS) >= 1)
+		else if	(Npc_HasItems(hero, ItWr_Map_Orcelite_MIS) >= 1)
 		{
 			return ItWr_Map_Orcelite_MIS;
 		}
@@ -48,110 +48,46 @@ func int B_GetBestPlayerMap()
 		{
 			return ItWr_Map_NewWorld_City;
 		};
-	}
-	else if (CurrentLevel == OLDWORLD_ZEN)
+	};
+
+	if		(CurrentLevel == OLDWORLD_ZEN) || (anyWorld == TRUE)
 	{
-		if		(Npc_HasItems(hero, ItWr_Map_OldWorld) >= 1)
+		if		(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY) >= 1)
 		{
-			return ItWr_Map_OldWorld;
+			return ITWR_REVIVED_MAP_VALLEY;
 		}
-		else if	(Npc_HasItems(hero, ItWr_Map_OldWorld_Oremines_MIS) >= 1)
+		else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY_NOORC) >= 1)
 		{
-			return ItWr_Map_OldWorld_Oremines_MIS;
+			return ITWR_REVIVED_MAP_VALLEY_NOORC;
+		}
+		else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY_GAROND) >= 1)
+		{
+			return ITWR_REVIVED_MAP_VALLEY_GAROND;
+		}
+		else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY_DRAGONS) >= 1)
+		{
+			return ITWR_REVIVED_MAP_VALLEY_DRAGONS;
+		}
+		else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY_CAVES) >= 1)
+		{
+			return ITWR_REVIVED_MAP_VALLEY_CAVES;
+		}
+		else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_FOCUS) >= 1)
+		{
+			return ITWR_REVIVED_MAP_FOCUS;
 		};
-	}
-	else if (CurrentLevel == DRAGONISLAND_ZEN)
-	{
-		// none
-	}
-	else if (CurrentLevel == ADDONWORLD_ZEN)
+	};
+
+	if		(CurrentLevel == ADDONWORLD_ZEN) || (anyWorld == TRUE)
 	{
 		if		(Npc_HasItems(hero, ItWr_Map_AddonWorld) >= 1)
 		{
 			return ItWr_Map_AddonWorld;
 		}
-		else if (Npc_HasItems(hero, ItWr_Addon_TreasureMap) >= 1)
+		else if	(Npc_HasItems(hero, ItWr_Addon_TreasureMap) >= 1)
 		{
 			return ItWr_Addon_TreasureMap;
 		};
-	};
-	
-	return 0;
-};
-
-func int B_GetAnyPlayerMap()
-{
-	if		(Npc_HasItems(hero, ItWr_Map_NewWorld) >= 1)
-	{
-		return ItWr_Map_NewWorld;
-	}
-	else if (Npc_HasItems(hero, ItWr_Map_Shrine_MIS) >= 1)
-	{
-		return ItWr_Map_Shrine_MIS;
-	}
-	else if	(Npc_HasItems(hero, ItWr_Map_Caves_MIS) >= 1)
-	{
-		return ItWr_Map_Caves_MIS;
-	}
-	else if (Npc_HasItems(hero, ItWr_Map_NewWorld_Ornaments_Addon) >= 1)
-	{
-		return ItWr_Map_NewWorld_Ornaments_Addon;
-	}
-	else if (Npc_HasItems(hero, ItWr_Map_NewWorld_Dexter) >= 1)
-	{
-		return ItWr_Map_NewWorld_Dexter;
-	}
-	else if (Npc_HasItems(hero, ItWr_ShatteredGolem_MIS) >= 1)
-	{
-		return ItWr_ShatteredGolem_MIS;
-	}
-	else if (Npc_HasItems(hero, ItWr_Map_Orcelite_MIS) >= 1)
-	{
-		return ItWr_Map_Orcelite_MIS;
-	}
-	else if	(Npc_HasItems(hero, ItWr_Map_NewWorld_City) >= 1)
-	{
-		return ItWr_Map_NewWorld_City;
-	}
-	else if	(Npc_HasItems(hero, ItWr_Map_OldWorld) >= 1)
-	{
-		return ItWr_Map_OldWorld;
-	}
-	else if	(Npc_HasItems(hero, ItWr_Map_OldWorld_Oremines_MIS) >= 1)
-	{
-		return ItWr_Map_OldWorld_Oremines_MIS;
-	}
-	else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY) >= 1)
-	{
-		return ITWR_REVIVED_MAP_VALLEY;
-	}
-	else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY_NOORC) >= 1)
-	{
-		return ITWR_REVIVED_MAP_VALLEY_NOORC;
-	}
-	else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY_GAROND) >= 1)
-	{
-		return ITWR_REVIVED_MAP_VALLEY_GAROND;
-	}
-	else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY_DRAGONS) >= 1)
-	{
-		return ITWR_REVIVED_MAP_VALLEY_DRAGONS;
-	}
-	else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_VALLEY_CAVES) >= 1)
-	{
-		return ITWR_REVIVED_MAP_VALLEY_CAVES;
-	}
-	else if	(Npc_HasItems(hero, ITWR_REVIVED_MAP_FOCUS) >= 1)
-	{
-		return ITWR_REVIVED_MAP_FOCUS;
-	}
-	else if	(Npc_HasItems(hero, ItWr_Map_AddonWorld) >= 1)
-	{
-		return ItWr_Map_AddonWorld;
-	}
-	else if (Npc_HasItems(hero, ItWr_Addon_TreasureMap) >= 1)
-	{
-		return ItWr_Addon_TreasureMap;
 	};
 
 	return 0;
@@ -198,10 +134,7 @@ func int PLAYER_HOTKEY_SCREEN_MAP()
 			(OldInstance == ITWR_REVIVED_MAP_VALLEY_GAROND)		||
 			(OldInstance == ITWR_REVIVED_MAP_VALLEY_DRAGONS)	||
 			(OldInstance == ITWR_REVIVED_MAP_VALLEY_CAVES)		||
-			(OldInstance == ITWR_REVIVED_MAP_FOCUS)				)//||
-			//(OldInstance == ItWr_Map_OldWorld)					||
-			//(OldInstance == ItWr_Map_OldWorld_Oremines_MIS)		)
-			
+			(OldInstance == ITWR_REVIVED_MAP_FOCUS)				)
 		{
 			NewInstance = 0;
 		};
@@ -224,11 +157,11 @@ func int PLAYER_HOTKEY_SCREEN_MAP()
 
 	if (NewInstance <= 0)
 	{
-		NewInstance = B_GetBestPlayerMap();
+		NewInstance = B_FindPlayerMap(FALSE);
 	};
 	if ((NewInstance <= 0) && (OldInstance <= 0))
 	{
-		NewInstance = B_GetAnyPlayerMap();
+		NewInstance = B_FindPlayerMap(TRUE);
 	};
 
 	////////////////////////////////////////////////////////////

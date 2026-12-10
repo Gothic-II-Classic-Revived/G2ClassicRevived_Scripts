@@ -169,35 +169,31 @@ INSTANCE DIA_DJG_715_Ferros_FerrosAnySword   (C_INFO)
 
 FUNC INT DIA_DJG_715_Ferros_FerrosAnySword_Condition()
 {
-	IF 	(	(MIS_FerrosSword == LOG_RUNNING) 
-	&&	(	(Npc_HasItems (other,ItMW_1H_Special_01) >= 1)
-	|| 		(Npc_HasItems (other,ItMW_1H_Special_02) >= 1)))
+	if (MIS_FerrosSword == LOG_RUNNING)
+	&& ((Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_ORE_01) >= 1)
+		|| (Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_ORE_05) >= 1))
 	{
 		return TRUE;
 	};
 };
 
-var int Give1HSpecial01Feros;
-var int Give1HSpecial02Feros;
+var int FerrosOfferedSword;
 
 FUNC VOID DIA_DJG_715_Ferros_FerrosAnySword_Info()
 {
-	AI_Output (other,self ,"DIA_DJG_715_Ferros_FerrosAnySword_Silverblade_15_00"); //Maybe I've got another sword for you.
+	AI_Output (other, self, "DIA_DJG_715_Ferros_FerrosAnySword_Silverblade_15_00"); //Maybe I've got another sword for you.
 
-
+	FerrosOfferedSword = 0;
 	Info_ClearChoices (DIA_DJG_715_Ferros_FerrosAnySword);
-	
-	Info_AddChoice (DIA_DJG_715_Ferros_FerrosAnySword,DIALOG_BACK,DIA_DJG_715_Ferros_FerrosAnySword_Back);
-	
-	if (Npc_HasItems (other,ItMW_1H_Special_01) >= 1)
+	Info_AddChoice (DIA_DJG_715_Ferros_FerrosAnySword, DIALOG_BACK, DIA_DJG_715_Ferros_FerrosAnySword_Back);
+
+	if (Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_ORE_01))
 	{
-		Info_AddChoice (DIA_DJG_715_Ferros_FerrosAnySword,ItMW_1H_Special_01.name,B_Ferros_FerrosAnySword_Give);
-		Give1HSpecial01Feros = TRUE;
+		Info_AddChoice (DIA_DJG_715_Ferros_FerrosAnySword, NAME_1H_REVIVED_ORE_01, B_Ferros_OfferRoughOreBlade);
 	};
-	if (Npc_HasItems (other,ItMW_1H_Special_02) >= 1)
+	if (Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_ORE_05))
 	{
-		Info_AddChoice (DIA_DJG_715_Ferros_FerrosAnySword,ItMW_1H_Special_02.name,B_Ferros_FerrosAnySword_Give);
-		Give1HSpecial02Feros = TRUE;
+		Info_AddChoice (DIA_DJG_715_Ferros_FerrosAnySword, NAME_1H_REVIVED_ORE_05, B_Ferros_OfferOreBastardSword);
 	};
 };
 
@@ -220,14 +216,14 @@ FUNC VOID B_Ferros_FerrosAnySword_Yes ()
 {
 	AI_Output (other,self ,"DIA_DJG_715_Ferros_FerrosAnySword_Blade_Yes_15_00"); //Yes, take it.
 
-	if (Give1HSpecial01Feros == TRUE)
+	if ((FerrosOfferedSword == 0) || !Npc_HasItems (other, FerrosOfferedSword))
 	{
-		B_GiveInvItems (other,self ,ItMW_1H_Special_01,1);
-	}
-	else if (Give1HSpecial02Feros == TRUE)
-	{
-		B_GiveInvItems (other,self ,ItMW_1H_Special_02,1);
+		Info_ClearChoices (DIA_DJG_715_Ferros_FerrosAnySword);
+		FerrosOfferedSword = 0;
+		return;
 	};
+	B_GiveInvItems (other, self, FerrosOfferedSword, 1);
+	FerrosOfferedSword = 0;
 
 	AI_Output (self ,other,"DIA_DJG_715_Ferros_FerrosAnySword_Blade_Yes2_01_00"); //Thanks, I owe you.
 	AI_Output (self ,other,"DIA_DJG_715_Ferros_FerrosAnySword_Blade_Yes2_01_01"); //In return, I'll show you a couple of tricks that will allow you to use your strength and dexterity better in combat.
@@ -237,6 +233,7 @@ FUNC VOID B_Ferros_FerrosAnySword_Yes ()
 
 	Info_ClearChoices (DIA_DJG_715_Ferros_FerrosAnySword);
 	MIS_FerrosSword = LOG_SUCCESS;
+	Log_SetTopicStatus (TOPIC_FerrosSword, LOG_SUCCESS);
 	B_GivePlayerXP (XP_FerrosSword);
 };
 
@@ -245,9 +242,21 @@ FUNC VOID B_Ferros_FerrosAnySword_No ()
 	AI_Output (other,self ,"DIA_DJG_715_Ferros_FerrosAnySword_Blade_No_15_00");	//No, I need it myself.
 	AI_Output (self ,other,"DIA_DJG_715_Ferros_FerrosAnySword_Blade_No_01_01");	//I can understand.
 
-	Give1HSpecial01Feros = FALSE;
-	Give1HSpecial02Feros = FALSE;
+	FerrosOfferedSword = 0;
 };
+
+func void B_Ferros_OfferRoughOreBlade ()
+{
+	FerrosOfferedSword = ITMW_REVIVED_1H_SWORD_ORE_01;
+	B_Ferros_FerrosAnySword_Give();
+};
+
+func void B_Ferros_OfferOreBastardSword ()
+{
+	FerrosOfferedSword = ITMW_REVIVED_1H_SWORD_ORE_05;
+	B_Ferros_FerrosAnySword_Give();
+};
+
 
 //*********************************************************************
 //	Info FerrosHisSword
@@ -282,7 +291,8 @@ FUNC VOID DIA_DJG_715_Ferros_FerrosHisSword_Info()
 	Log_CreateTopic	(TOPIC_Teacher, LOG_NOTE);
 	B_LogEntry		(TOPIC_Teacher, "Ferros can teach me to improve my strength and dexterity.");
 
-	MIS_FerrosSword = LOG_SUCCESS;	
+	MIS_FerrosSword = LOG_SUCCESS;
+	Log_SetTopicStatus (TOPIC_FerrosSword, LOG_SUCCESS);
 	B_GivePlayerXP (XP_FerrosSword + XP_Ambient);
 };
 

@@ -20,6 +20,17 @@ FUNC VOID B_GiveTradeInv_Tandor (var C_NPC slf)
 		CreateInvItems (slf, ITRW_REVIVED_BOW_LONG_03, 1);
 		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_02, 1);
 
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_LONG_01, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_WARHAMMER_02, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_AXE_03, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_LIGHT_03, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_03, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_02, 1);
+		CreateInvItems (slf, ITRW_REVIVED_BOW_SMALL_04, 1);
+		CreateInvItems (slf, ITRW_REVIVED_BOW_LONG_02, 1);
+		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_LIGHT_01, 1);
+		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_LIGHT_02, 1);
+
 		Tandor_ItemsGiven_Chapter_1 = TRUE;
 	};
 
@@ -68,6 +79,10 @@ FUNC VOID B_GiveTradeInv_Tandor (var C_NPC slf)
 		CreateInvItems (slf, ITRW_REVIVED_BOW_WAR_03, 1);
 		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_HEAVY_01, 1);
 
+		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_HEAVY_02, 1);
+		CreateInvItems (slf, ITRW_REVIVED_MAGICARROW, 20);
+		CreateInvItems (slf, ITRW_REVIVED_MAGICBOLT, 20);
+
 		Tandor_ItemsGiven_Chapter_4 = TRUE;
 	};
 
@@ -83,6 +98,8 @@ FUNC VOID B_GiveTradeInv_Tandor (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_ORE_01, 1);
 		CreateInvItems (slf, ITRW_REVIVED_BOW_WAR_05, 1);
 		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_HEAVY_03, 1);
+
+		CreateInvItems (slf, ITRW_REVIVED_FIREARROW, 30);
 
 		Tandor_ItemsGiven_Chapter_5 = TRUE;
 	};

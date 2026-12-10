@@ -463,7 +463,7 @@ FUNC INT DIA_Engor_PICKPOCKET_Condition()
 {
 	if (Npc_GetTalentSkill (other,NPC_TALENT_PICKPOCKET) == 1) 
 	&& (self.aivar[AIV_PlayerHasPickedMyPocket] == FALSE)
-	&& (Npc_HasItems(self, ItWr_Map_Oldworld) >= 1)
+	&& (Npc_HasItems (self, ITWR_REVIVED_MAP_VALLEY_NOORC) >= 1)
 	&& (other.attribute[ATR_DEXTERITY] >= (40 - Theftdiff))
 	{
 		return TRUE;
@@ -481,7 +481,7 @@ func void DIA_Engor_PICKPOCKET_DoIt()
 {
 	if (other.attribute[ATR_DEXTERITY] >= 40)
 	{
-		B_GiveInvItems (self, other, ItWr_Map_Oldworld, 1);
+		B_GiveInvItems (self, other, ITWR_REVIVED_MAP_VALLEY_NOORC, 1);
 		self.aivar[AIV_PlayerHasPickedMyPocket] = TRUE;
 		B_GivePlayerXP (XP_Ambient);
 		Info_ClearChoices (DIA_Engor_PICKPOCKET);

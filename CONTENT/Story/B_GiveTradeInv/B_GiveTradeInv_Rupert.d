@@ -10,9 +10,18 @@ FUNC VOID B_GiveTradeInv_Rupert (var C_NPC slf)
 	&& (Rupert_ItemsGiven_Chapter_1 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 100); 
-		CreateInvItems (slf, ItFo_Water, 4);
-		CreateInvItems (slf, ItFo_Bread, 3);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 4);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 3);
 		CreateInvItems (slf, ItMi_Flask, 3);
+
+		CreateInvItems (slf, ItMi_Hammer, 1);
+		CreateInvItems (slf, ItMi_Saw, 1);
+		CreateInvItems (slf, ItMi_Pan, 1);
+		CreateInvItems (slf, ItLsTorch, 6);
+		CreateInvItems (slf, ItKe_Lockpick, 4);
+		CreateInvItems (slf, ITFO_REVIVED_RICE, 4);
+		CreateInvItems (slf, ITMI_REVIVED_WOOD_STICK, 8);
+
 		Rupert_ItemsGiven_Chapter_1 = TRUE;
 	};
 	
@@ -21,9 +30,13 @@ FUNC VOID B_GiveTradeInv_Rupert (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 200); 
 		CreateInvItems (slf, ITPL_REVIVED_BERRIES, 2);
-		CreateInvItems (slf, ItFo_Beer, 4);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 4);
 		CreateInvItems (slf, ItFo_Fish, 2);
 		CreateInvItems (slf, ItKE_Lockpick, 3);
+
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 5);
+		CreateInvItems (slf, ItMiSwordraw, 2);
+
 		Rupert_ItemsGiven_Chapter_2 = TRUE;
 	};
 
@@ -32,8 +45,12 @@ FUNC VOID B_GiveTradeInv_Rupert (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 300); 
 		CreateInvItems (slf, ITPL_REVIVED_GRAPES, 2);
-		CreateInvItems (slf, ItFo_Stew, 2);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 2);
 		CreateInvItems (slf, ItMi_Pitch, 1);
+
+		CreateInvItems (slf, ItMi_Flask, 6);
+		CreateInvItems (slf, ItKe_Lockpick, 4);
+
 		Rupert_ItemsGiven_Chapter_3 = TRUE;
 	};
 
@@ -44,6 +61,10 @@ FUNC VOID B_GiveTradeInv_Rupert (var C_NPC slf)
 		CreateInvItems (slf, ItFo_Bacon, 3);
 		CreateInvItems (slf, ItPl_Health_Herb_02, 2);
 		CreateInvItems (slf, ItMi_Coal, 1);
+
+		CreateInvItems (slf, ItLsTorch, 8);
+		CreateInvItems (slf, ItMi_Sulfur, 3);
+
 		Rupert_ItemsGiven_Chapter_4 = TRUE;
 	};
 
@@ -54,6 +75,10 @@ FUNC VOID B_GiveTradeInv_Rupert (var C_NPC slf)
 		CreateInvItems (slf, ItFo_Sausage, 4);
 		CreateInvItems (slf, ItPl_Mana_Herb_02, 2);
 		CreateInvItems (slf, ItMi_Quartz, 1);
+
+		CreateInvItems (slf, ItMi_HolyWater, 1);
+		CreateInvItems (slf, ItMi_Rockcrystal, 2);
+
 		Rupert_ItemsGiven_Chapter_5 = TRUE;
 	};
 };

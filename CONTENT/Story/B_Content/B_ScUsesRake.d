@@ -67,8 +67,9 @@ FUNC VOID B_SCGetTreasure_S1()
 				RakeTreasureSuccess (ItMi_GoldNugget_Addon);}
 				////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 				else if ((Npc_GetDistToWP(hero,							"OW_TREASURE_STONEHENGE"	)< RAKE_BUDDEL_DIST_MIN) 			&&  (RAKEPLACE[9]==FALSE)){					 			
-				Wld_InsertItem 		(ItBe_Addon_Prot_MAGIC, 			"OW_TREASURE_STONEHENGE"	); 							 			 RAKEPLACE[9]=TRUE; 							 			
-				RakeTreasureSuccess (ItBe_Addon_Prot_MAGIC);};
+				Wld_InsertItem (ITBE_REVIVED_PROT_MAGIC, "OW_TREASURE_STONEHENGE");
+				RAKEPLACE[9] = TRUE;
+				RakeTreasureSuccess (ITBE_REVIVED_PROT_MAGIC);};
 	};	
 };
 

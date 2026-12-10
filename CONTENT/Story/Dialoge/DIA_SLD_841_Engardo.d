@@ -35,19 +35,22 @@ instance DIA_Engardo_HALLO		(C_INFO)
 	permanent	 = 	TRUE;
 };
 
+var int Chance;
+
 func int DIA_Engardo_HALLO_Condition ()
 {
-	if (Npc_IsInState (self,ZS_Talk))
+	if (Npc_IsInState (self, ZS_Talk))
+	&& (Chance < 3)
+	&& (TOPIC_END_AkilsSLDStillthere == FALSE)
 	{
 		return TRUE;
 	};	
 };
 //-----------------------------------
-var int Chance;
 //-----------------------------------
 func void DIA_Engardo_HALLO_Info ()
 {
-	Akils_SLDStillthere = TRUE;
+	B_StartAkilFarmQuest();
 	if (Chance == FALSE)
 	{
 		AI_Output (self, other, "DIA_Engardo_HALLO_13_00"); //Hey, yokel, have you lost your way? Go back to your field and pull up a few turnips.
@@ -65,14 +68,8 @@ func void DIA_Engardo_HALLO_Info ()
 	{
 		AI_Output (self, other, "DIA_Engardo_HALLO_13_03"); //Is there anything wrong with your ears, or do you have a death wish? Well - it's too late now.
 
-		AI_StopProcessInfos (self);
-		B_Attack (self, other, AR_KILL, 1);	
-
-		if (Hlp_IsValidNpc (Alvares))
-		&& (!C_NpcIsDown (Alvares))	
-		{	
-			B_Attack (Alvares, other, AR_KILL, 1);	
-		};	
+		Chance = 3;
+		B_AttackAtAkilsFarm (self, Alvares);
 	};
 };
 

@@ -215,7 +215,8 @@ instance DIA_Jarvis_MissionKO (C_INFO)
 
 FUNC INT DIA_Jarvis_MissionKO_Condition()
 {
-	if (Npc_KnowsInfo (other, DIA_Jarvis_WannaJoin))
+	if (Npc_GetTrueGuild (other) == GIL_NONE)
+	&& (Npc_KnowsInfo (other, DIA_Jarvis_WannaJoin))
 	&& (Npc_KnowsInfo (other, DIA_Jarvis_DieLage))
 	{
 		return TRUE;

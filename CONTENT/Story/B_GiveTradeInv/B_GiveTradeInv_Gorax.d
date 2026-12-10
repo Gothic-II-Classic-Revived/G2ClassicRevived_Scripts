@@ -4,8 +4,6 @@ var int Gorax_ItemsGiven_Chapter_3;
 var int Gorax_ItemsGiven_Chapter_4;
 var int Gorax_ItemsGiven_Chapter_5;
 
-var int Gorax_RevisedStockChapter;
-
 FUNC VOID B_GiveTradeInv_Gorax (var C_NPC slf)
 {
 	if ((Kapitel >= 1)
@@ -25,8 +23,12 @@ FUNC VOID B_GiveTradeInv_Gorax (var C_NPC slf)
 
 		CreateInvItems (slf, ITSC_REVIVED_TELEPORT_MONASTERY, 3);
 
-		CreateInvItems (slf, ItBE_Addon_NOV_01, 1);
+		CreateInvItems (slf, ITBE_REVIVED_NOV, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_STAFF_NOVICE_01, 1);
+
+		CreateInvItems (slf, ItWr_Map_NewWorld, 1);
+		CreateInvItems (slf, ITFO_REVIVED_MAGEWINE, 2);
+		CreateInvItems (slf, ItMi_Rockcrystal, 2);
 
 		Gorax_ItemsGiven_Chapter_1 = TRUE;
 	};
@@ -41,11 +43,18 @@ FUNC VOID B_GiveTradeInv_Gorax (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Quartz, 4);
 		CreateInvItems (slf, ItMi_Rockcrystal, 2);
 
-		CreateInvItems (slf, ITFO_REVIVED_MAGEWINE, 2);
+		CreateInvItems (slf, ITFO_REVIVED_MAGEWINE, 4);
 
-		CreateInvItems (slf, ItBE_Addon_KDF_01, 1);
+		CreateInvItems (slf, ITBE_REVIVED_KDF, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_MAGESTAFF_NORMAL_03, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_MAGESTAFF_BALL_03, 1);
+
+		CreateInvItems (slf, ItMi_Pitch, 1);
+		if ((hero.guild == GIL_PAL) || (hero.guild == GIL_MIL))
+		{
+			CreateInvItems (slf, ItWr_Map_Shrine_MIS, 1);
+		};
+		CreateInvItems (slf, ItMi_Flask, 5);
 
 		Gorax_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -73,6 +82,11 @@ FUNC VOID B_GiveTradeInv_Gorax (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_MAGESTAFF_GOOD_03, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_MAGESTAFF_BLADES_03, 1);
 
+		if ((hero.guild == GIL_PAL) || (hero.guild == GIL_MIL))
+		{
+			CreateInvItems (slf, ItWr_Map_Shrine_MIS, 1);
+		};
+
 		Gorax_ItemsGiven_Chapter_3 = TRUE;
 	};
 	if ((Kapitel >= 4)
@@ -85,13 +99,15 @@ FUNC VOID B_GiveTradeInv_Gorax (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Sulfur, 6);
 		CreateInvItems (slf, ItMi_Quartz, 6);
 		CreateInvItems (slf, ItMi_Aquamarine, 2);
-		CreateInvItems (slf, ItMi_Coal, 2);
+		CreateInvItems (slf, ItMi_Coal, 4);
 		CreateInvItems (slf, ItMi_Pitch, 1);
 		
 		CreateInvItems (slf, ITFO_REVIVED_MAGEWINE, 2);
 
 		CreateInvItems (slf, ItSc_LightningFlash, 5);
 		CreateInvItems (slf, ItSc_ChargeFireball, 3);
+
+		CreateInvItems (slf, ItMi_Rockcrystal, 3);
 
 		Gorax_ItemsGiven_Chapter_4 = TRUE;
 	};
@@ -108,44 +124,12 @@ FUNC VOID B_GiveTradeInv_Gorax (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Aquamarine, 3);
 		CreateInvItems (slf, ItMi_HolyWater, 3);
 		
-		CreateInvItems (slf, ITFO_REVIVED_MAGEWINE, 2);
+		CreateInvItems (slf, ITFO_REVIVED_MAGEWINE, 5);
 		CreateInvItems (slf, ITSC_REVIVED_FIREWAVE, 2);
 
-		Gorax_ItemsGiven_Chapter_5 = TRUE;
-	};
+		CreateInvItems (slf, ItMi_Rockcrystal, 6);
+		CreateInvItems (slf, ItMi_Coal, 3);
 
-	// Stock added by the inventory revision uses its own chapter marker for existing saves.
-	if (Kapitel >= 1) && (Gorax_RevisedStockChapter < 1)
-	{
-		CreateInvItems(slf, ItWr_Map_NewWorld, 1);
-		CreateInvItems(slf, ITFO_REVIVED_MAGEWINE, 2);
-		CreateInvItems(slf, ItMi_Rockcrystal, 2);
-		Gorax_RevisedStockChapter = 1;
-	};
-	if (Kapitel >= 2) && (Gorax_RevisedStockChapter < 2)
-	{
-		CreateInvItems(slf, ItMi_Pitch, 1);
-		CreateInvItems(slf, ItWr_Map_Shrine_MIS, 1);
-		CreateInvItems(slf, ITFO_REVIVED_MAGEWINE, 2);
-		CreateInvItems(slf, ItMi_Flask, 5);
-		Gorax_RevisedStockChapter = 2;
-	};
-	if (Kapitel >= 3) && (Gorax_RevisedStockChapter < 3)
-	{
-		CreateInvItems(slf, ItWr_Map_Shrine_MIS, 1);
-		Gorax_RevisedStockChapter = 3;
-	};
-	if (Kapitel >= 4) && (Gorax_RevisedStockChapter < 4)
-	{
-		CreateInvItems(slf, ItMi_Rockcrystal, 3);
-		CreateInvItems(slf, ItMi_Coal, 2);
-		Gorax_RevisedStockChapter = 4;
-	};
-	if (Kapitel >= 5) && (Gorax_RevisedStockChapter < 5)
-	{
-		CreateInvItems(slf, ItMi_Rockcrystal, 6);
-		CreateInvItems(slf, ItMi_Coal, 3);
-		CreateInvItems(slf, ITFO_REVIVED_MAGEWINE, 3);
-		Gorax_RevisedStockChapter = 5;
+		Gorax_ItemsGiven_Chapter_5 = TRUE;
 	};
 };

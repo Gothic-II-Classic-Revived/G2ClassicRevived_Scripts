@@ -13,7 +13,7 @@ func int C_IsTakenItemMyPossession (var C_NPC slf, var C_NPC oth, var C_ITEM itm
 	if (Npc_OwnedByNpc(itm, slf)) 
 	{
 		// ------ Story: Der Hammer Innos ------
-		if (Hlp_IsItem (itm, ITMW_REVIVED_2H_HAMMER_HOLY))
+		if (C_IsSacredHammer(itm))
 		// kann nur Nov_608_Garwig sein, weil Hammer persönlicher Besitz
 		{
 			Hammer_Taken = TRUE;

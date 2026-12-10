@@ -218,7 +218,7 @@ func int DIA_Addon_Fernando_BanditTrader_Condition ()
 	if (Npc_KnowsInfo (other, DIA_Fernando_Hello))
 	&& (NpcObsessedByDMT_Fernando == FALSE)
 	&& 	(
-		(Npc_HasItems (other,ItMw_Addon_BanditTrader))
+		(Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_BANDIT_01))
 		||(Npc_HasItems (other,ItRi_Addon_BanditTrader))
 		||((Npc_HasItems (other,ItWr_Addon_BanditTrader))&&(BanditTrader_Lieferung_Gelesen == TRUE))
 		)
@@ -246,12 +246,12 @@ func void DIA_Addon_Fernando_BanditTrader_Info ()
 	{
 		AI_Output	(other, self, "DIA_Addon_Fernando_BanditTrader_15_03"); //I found this ring of the overseas traders' guild Araxos with the bandits. You're an overseas trader.
 
-		if	(Npc_HasItems (other,ItMw_Addon_BanditTrader))
+		if	(Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_BANDIT_01))
 		{
 		AI_Output	(other, self, "DIA_Addon_Fernando_BanditTrader_15_04"); //And the swords which the bandits were carrying bore your initials.
 		};
 	}
-	else //nur (Npc_HasItems (other,ItMw_Addon_BanditTrader))
+	else if (Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_BANDIT_01))
 	{
 		AI_Output	(other, self, "DIA_Addon_Fernando_BanditTrader_15_05"); //The swords which the bandits were carrying bore your initials.
 	};
@@ -310,7 +310,7 @@ func void DIA_Addon_Fernando_BanditTrader_ja ()
 { 
 	AI_Output			(other, self, "DIA_Addon_Fernando_BanditTrader_ja_15_00"); //Well, all right. Agreed.
 	B_GivePlayerXP (XP_Ambient);
-	Npc_RemoveInvItems	(hero ,ItMw_Addon_BanditTrader, Npc_HasItems (other,ItMw_Addon_BanditTrader));
+	Npc_RemoveInvItems (hero, ITMW_REVIVED_1H_SWORD_BANDIT_01, Npc_HasItems (hero, ITMW_REVIVED_1H_SWORD_BANDIT_01));
 	Npc_RemoveInvItem	(hero ,ItRi_Addon_BanditTrader);
 	Npc_RemoveInvItem	(hero ,ItWr_Addon_BanditTrader);
 

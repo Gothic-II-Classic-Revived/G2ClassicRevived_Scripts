@@ -35,8 +35,7 @@ instance DIA_Randolph_SchwereLuft		(C_INFO)
 };
 func int DIA_Randolph_SchwereLuft_Condition ()
 {	
-	if  !(Npc_IsDead (Alvares))
-	&&  !(Npc_IsDead (Engardo))
+	if (C_AkilMercenariesRemain())
 	&& (Kapitel < 4)
 	{
 		return TRUE;
@@ -48,10 +47,7 @@ func void DIA_Randolph_SchwereLuft_Info ()
 	AI_Output (self, other, "DIA_Randolph_SchwereLuft_06_01"); //Hmm... as soon as anyone says anything wrong around here, the dance starts... so watch your step, or there'll be a slaughter.
 	AI_Output (other, self, "DIA_Randolph_SchwereLuft_15_02"); //Will you join the fight?
 	AI_Output (self, other, "DIA_Randolph_SchwereLuft_06_03"); //I'm not going to just stand here when the ruckus starts. But I'm not going to push it either.
-	Akils_SLDStillthere = TRUE;
-	Log_CreateTopic (TOPIC_AkilsSLDStillthere, LOG_MISSION);
-	Log_SetTopicStatus(TOPIC_AkilsSLDStillthere, LOG_RUNNING);
-	B_LogEntry (TOPIC_AkilsSLDStillthere,"Akil's farm is threatened by mercenaries."); 
+	B_StartAkilFarmQuest();
 	B_NpcClearObsessionByDMT (self);
 };
 ///////////////////////////////////////////////////////////////////////

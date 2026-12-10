@@ -193,7 +193,7 @@ func int StoryHelper_AdvanceChapter(var int targetChapter)
 		};
 		TOPIC_END_INNOSEYE = TRUE;
 		PLAYER_TALENT_ALCHEMY[Charge_InnosEye] = TRUE;
-		if (!Npc_HasItems(hero, ItMi_InnosEye_Discharged_Mis))
+		if (!Npc_HasItems(hero, ITAM_REVIVED_INNOSEYE_DISCHARGED))
 		{
 			StoryHelper_GiveMissingItem(ITAM_REVIVED_INNOSEYE);
 		};
@@ -403,7 +403,7 @@ INSTANCE StoryHelper_RestoreEye (C_INFO)
 func int StoryHelper_RestoreEye_Condition()
 {
 	return ((Kapitel >= 4) && (!Npc_HasItems(hero, ITAM_REVIVED_INNOSEYE))
-		&& (!Npc_HasItems(hero, ItMi_InnosEye_Discharged_Mis)));
+		&& (!Npc_HasItems(hero, ITAM_REVIVED_INNOSEYE_DISCHARGED)));
 };
 
 func void StoryHelper_RestoreEye_Info()

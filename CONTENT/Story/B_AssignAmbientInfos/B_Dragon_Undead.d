@@ -115,7 +115,7 @@ func void DIA_Dragon_Undead_Hello_wer ()
 		};
 
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_08"); //Do you not feel the bond that ties us together? Yes. You know who I am.
-	AI_Output			(other, self, "DIA_Dragon_Undead_Hello_wer_15_09"); //No. That cannot be. Xardas always said ...
+	AI_Output			(other, self, "DIA_Dragon_Undead_Hello_wer_15_09"); //No. That cannot be. Xardas always said...
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_10"); //Xardas is weak and no threat to me. You alone are worthy of facing me.
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_wer_20_11"); //So it is written. The time has come to accept your fate.
 	
@@ -148,7 +148,7 @@ func void DIA_Dragon_Undead_Hello_attack ()
 	AI_Output			(self, other, "DIA_Dragon_Undead_Hello_attack_20_02"); //Your bones will serve me to let the ill winds of death blow across the world.
 		
 	Npc_RemoveInvItems (other,ITAM_REVIVED_INNOSEYE,1);
-	CreateInvItems 	   (other,ItMi_InnosEye_Discharged_MIS,1);	 
+	CreateInvItems 	   (other,ITAM_REVIVED_INNOSEYE_DISCHARGED,1);
 	AI_StopProcessInfos	(self);
 	DragonTalk_Exit_Free  = FALSE;
 	self.flags =  0;

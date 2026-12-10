@@ -151,6 +151,17 @@ func int DIA_Baltram_WAREZ_Condition ()
 func void DIA_Baltram_WAREZ_Info ()
 {
 	B_GiveTradeInv (self);
+
+	if (BaltramPirateTrade == TRUE)
+	&& (BaltramSellRecipe == FALSE)
+	{
+		CreateInvItems (self, ITWr_Addon_Lou_Rezept, 1);
+		CreateInvItems (self, ITWr_Addon_Lou_Rezept2, 1);
+		CreateInvItems (self, ITWr_Addon_Piratentod, 1);
+
+		BaltramSellRecipe = TRUE;
+	};
+
 	AI_Output (other, self,"DIA_Baltram_WAREZ_15_00"); //Show me your wares.
 	
 	if (Baltram_TradeLOG == FALSE)
@@ -243,9 +254,8 @@ func void DIA_Baltram_Lieferung_Info ()
 	
 	Npc_RemoveInvItems (self, ItMi_BaltramPaket,1);
 	
-	CreateInvItems (self,ItFo_Cheese, 5); 	
-	CreateInvItems (self,ItFo_Apple, 10); 
-	CreateInvItems (self,ITFO_REVIVED_APPLE_01, 10); 
+	CreateInvItems (self,ITFO_REVIVED_CHEESE_01, 5);
+	CreateInvItems (self,ITFO_REVIVED_APPLE_01, 20);
 	CreateInvItems (self,ITFO_REVIVED_PEAR, 10); 
 	CreateInvItems (self,ItFo_Bacon, 5);
 	CreateInvItems (self,ItFo_Sausage, 5);

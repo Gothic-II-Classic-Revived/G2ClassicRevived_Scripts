@@ -19,8 +19,8 @@ instance VLK_458_Rupert (Npc_Default)
 	EquipItem	(self, ITMW_REVIVED_1H_CLUB_02); 
 	
 	// ------ Inventory ------
-	CreateInvItems (self, ItFo_Apple,12);
-	CreateInvItems (self, ItFo_Bread, 5);
+	CreateInvItems (self, ITFO_REVIVED_APPLE_01,12);
+	CreateInvItems (self, ITFO_REVIVED_BREAD_01, 5);
 	CreateInvItems (self, ItFo_Milk,  5);
 	
 	// ------ visuals ------																			

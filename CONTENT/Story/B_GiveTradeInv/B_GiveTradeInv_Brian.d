@@ -14,6 +14,9 @@ FUNC VOID B_GiveTradeInv_Brian (var C_NPC slf)
 
 		CreateInvItems (slf, ItMi_Hammer, 1);
 
+		CreateInvItems (slf, ItMi_Coal, 3);
+		CreateInvItems (slf, ItMi_Pitch, 2);
+
 		Brian_ItemsGiven_Chapter_1 = TRUE;
 	};
 
@@ -23,6 +26,10 @@ FUNC VOID B_GiveTradeInv_Brian (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Gold, 200); 
 		CreateInvItems (slf, ItMiSwordraw, 4); 
 
+		CreateInvItems (slf, ItMi_Coal, 4);
+		CreateInvItems (slf, ItMi_Pitch, 2);
+		CreateInvItems (slf, ITMI_REVIVED_WOOD_CUT, 4);
+
 		Brian_ItemsGiven_Chapter_2 = TRUE;
 	};
 
@@ -30,9 +37,11 @@ FUNC VOID B_GiveTradeInv_Brian (var C_NPC slf)
 	&& (Brian_ItemsGiven_Chapter_3 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 300); 
-		CreateInvItems (slf, ItMiSwordraw, 4); 
+		CreateInvItems (slf, ItMiSwordraw, 6);
 		CreateInvItems (slf, ItMi_Coal, 4);
 		CreateInvItems (slf, ItMi_Pitch, 2);
+
+		CreateInvItems (slf, ItMi_Nugget, 2);
 
 		Brian_ItemsGiven_Chapter_3 = TRUE;
 	};
@@ -41,10 +50,10 @@ FUNC VOID B_GiveTradeInv_Brian (var C_NPC slf)
 	&& (Brian_ItemsGiven_Chapter_4 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 400); 
-		CreateInvItems (slf, ItMiSwordraw, 4); 
+		CreateInvItems (slf, ItMiSwordraw, 7);
 		CreateInvItems (slf, ItMi_Coal, 4);
 		CreateInvItems (slf, ItMi_Pitch, 2);
-		CreateInvItems (slf, ItMi_Nugget, 1);
+		CreateInvItems (slf, ItMi_Nugget, 4);
 
 		Brian_ItemsGiven_Chapter_4 = TRUE;
 	};

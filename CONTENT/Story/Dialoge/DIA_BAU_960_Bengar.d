@@ -294,8 +294,7 @@ instance DIA_Bengar_MILIZKLATSCHEN		(C_INFO)
 func int DIA_Bengar_MILIZKLATSCHEN_Condition ()
 {
 	if (Npc_KnowsInfo(other, DIA_Bengar_MILIZ))
-	&& (!Npc_IsDead(Rick))
-	&& (!Npc_IsDead(Rumbold))
+	&& ((!Npc_IsDead (Rick)) || (!Npc_IsDead (Rumbold)))
 	&& (Rumbold_Bezahlt == FALSE)
 	{
 		return TRUE;
@@ -365,7 +364,7 @@ func void DIA_Bengar_MILIZWEG_Info ()
 {
 	AI_Output (other, self, "DIA_Bengar_MILIZWEG_15_00"); //Your militia problem is a thing of the past.
 	if (Rumbold_Bezahlt == TRUE)
-	&& (Npc_IsDead (Rumbold) == FALSE)
+	&& ((!Npc_IsDead (Rumbold)) || (!Npc_IsDead (Rick)))
 	{
 		AI_Output (self, other, "DIA_Bengar_MILIZWEG_10_01"); //Are you crazy? Do you know what those guys will do to me when you're gone?
 		AI_Output (self, other, "DIA_Bengar_MILIZWEG_10_02"); //They're still standing around over there. Tell them they should disappear COMPLETELY!

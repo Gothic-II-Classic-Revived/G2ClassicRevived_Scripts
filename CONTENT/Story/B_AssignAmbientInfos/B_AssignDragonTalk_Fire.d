@@ -22,7 +22,7 @@ FUNC INT DIA_Dragon_Fire_Exit_Condition()
 FUNC VOID DIA_Dragon_Fire_Exit_Info()
 {	
 	Npc_RemoveInvItems (other,ITAM_REVIVED_INNOSEYE,1);
-	CreateInvItems 	   (other,ItMi_InnosEye_Discharged_MIS,1);
+	CreateInvItems 	   (other,ITAM_REVIVED_INNOSEYE_DISCHARGED,1);
 
 	Wld_PlayEffect("spellFX_INCOVATION_RED",  self, self, 0, 0, 0, FALSE );
 	Wld_PlayEffect("spellFX_FireRain",  self, self, 0, 0, 0, FALSE );

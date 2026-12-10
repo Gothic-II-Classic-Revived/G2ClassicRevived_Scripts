@@ -11,12 +11,16 @@ FUNC VOID B_GiveTradeInv_Zuris (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 100);
 
-		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 6);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 10);
 		CreateInvItems (slf, ITPO_REVIVED_HEALTH_02, 2);
-		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 6);
+		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 10);
 		CreateInvItems (slf, ITPO_REVIVED_MANA_02, 2);
 
 		CreateInvItems (slf, ItMi_ApfelTabak, 5);
+
+		CreateInvItems (slf, ItPo_Health_Addon_04, 2);
+		CreateInvItems (slf, ItPo_Mana_Addon_04, 2);
+		CreateInvItems (slf, ItWr_Astronomy_Mis, 1);
 
 		Zuris_ItemsGiven_Chapter_1 = TRUE;
 	};
@@ -25,15 +29,17 @@ FUNC VOID B_GiveTradeInv_Zuris (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 200);
 
-		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 8);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 15);
 		CreateInvItems (slf, ITPO_REVIVED_HEALTH_02, 3);
-		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 8);
+		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 15);
 		CreateInvItems (slf, ITPO_REVIVED_MANA_02, 3);
 
 		CreateInvItems (slf, ITPO_REVIVED_SPEED_01, 2);
 
 		CreateInvItems (slf, ItMi_ApfelTabak, 5);
-		CreateInvItems (slf, ItWr_Astronomy_Mis, 1);
+
+		CreateInvItems (slf, ItPo_Health_Addon_04, 2);
+		CreateInvItems (slf, ItPo_Mana_Addon_04, 2);
 
 		Zuris_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -42,9 +48,9 @@ FUNC VOID B_GiveTradeInv_Zuris (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 300);
 
-		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 8);
-		CreateInvItems (slf, ITPO_REVIVED_HEALTH_02, 6);
-		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 8);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 25);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_02, 15);
+		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 25);
 		CreateInvItems (slf, ITPO_REVIVED_MANA_02, 6);
 
 		CreateInvItems (slf, ItPo_Health_Addon_04, 2);
@@ -62,17 +68,21 @@ FUNC VOID B_GiveTradeInv_Zuris (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 400);
 
-		CreateInvItems (slf, ITPO_REVIVED_HEALTH_02, 8);
-		CreateInvItems (slf, ITPO_REVIVED_HEALTH_03, 4);
-		CreateInvItems (slf, ITPO_REVIVED_MANA_02, 8);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_02, 20);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_03, 10);
+		CreateInvItems (slf, ITPO_REVIVED_MANA_02, 15);
 		CreateInvItems (slf, ITPO_REVIVED_MANA_03, 4);
 		
-		CreateInvItems (slf, ItPo_Health_Addon_04, 2);
-		CreateInvItems (slf, ItPo_Mana_Addon_04, 2);
+		CreateInvItems (slf, ItPo_Health_Addon_04, 3);
+		CreateInvItems (slf, ItPo_Mana_Addon_04, 3);
 		CreateInvItems (slf, ITPO_REVIVED_BOOST_MASTER_01, 1);
 		CreateInvItems (slf, ITPO_REVIVED_SPEED_02, 3);
 
 		CreateInvItems (slf, ItMi_ApfelTabak, 5);
+
+		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 35);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 35);
+		CreateInvItems (slf, ITPO_REVIVED_SPEED_01, 1);
 
 		Zuris_ItemsGiven_Chapter_4 = TRUE;
 	};
@@ -81,17 +91,21 @@ FUNC VOID B_GiveTradeInv_Zuris (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 500);
 
-		CreateInvItems (slf, ITPO_REVIVED_HEALTH_02, 8);
-		CreateInvItems (slf, ITPO_REVIVED_HEALTH_03, 7);
-		CreateInvItems (slf, ITPO_REVIVED_MANA_02, 8);
-		CreateInvItems (slf, ITPO_REVIVED_MANA_03, 7);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_02, 30);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_03, 20);
+		CreateInvItems (slf, ITPO_REVIVED_MANA_02, 35);
+		CreateInvItems (slf, ITPO_REVIVED_MANA_03, 15);
 		
-		CreateInvItems (slf, ItPo_Health_Addon_04, 2);
-		CreateInvItems (slf, ItPo_Mana_Addon_04, 2);
+		CreateInvItems (slf, ItPo_Health_Addon_04, 5);
+		CreateInvItems (slf, ItPo_Mana_Addon_04, 5);
 		CreateInvItems (slf, ITPO_REVIVED_BOOST_MASTER_03, 1);
 		CreateInvItems (slf, ITPO_REVIVED_SPEED_03, 3);
 		
 		CreateInvItems (slf, ItMi_ApfelTabak, 5);
+
+		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 55);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 55);
+		CreateInvItems (slf, ITPO_REVIVED_SPEED_01, 1);
 
 		Zuris_ItemsGiven_Chapter_5 = TRUE;
 	};

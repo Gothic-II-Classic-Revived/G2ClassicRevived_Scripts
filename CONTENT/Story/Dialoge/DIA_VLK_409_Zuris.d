@@ -152,6 +152,20 @@ func int DIA_Zuris_WAREZ_Condition ()
 func void DIA_Zuris_WAREZ_Info ()
 {
 	B_GiveTradeInv (self);
+
+	// Keep Hyglas's quest completable if both merchants' first-chapter stock is gone.
+	if (MIS_HyglasBringBook == LOG_RUNNING)
+	&& (Npc_HasItems (other, ItWr_Astronomy_Mis) == 0)
+	&& (Npc_HasItems (self, ItWr_Astronomy_Mis) == 0)
+	{
+		var C_NPC constantino;
+		constantino = Hlp_GetNpc (VLK_417_Constantino);
+		if (Npc_HasItems (constantino, ItWr_Astronomy_Mis) == 0)
+		|| (Npc_IsDead (constantino))
+		{
+			CreateInvItems (self, ItWr_Astronomy_Mis, 1);
+		};
+	};
 	AI_Output			(other, self, "DIA_Zuris_WAREZ_15_00"); //Show me your wares.
 	
 	if (Zuris_einmal == FALSE)

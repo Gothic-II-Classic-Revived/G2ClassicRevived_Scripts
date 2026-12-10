@@ -413,8 +413,8 @@ func void DIA_Addon_Cavalorn_AUSRUESTUNG_Info ()
 	AI_Output	(self, other, "DIA_Addon_Cavalorn_AUSRUESTUNG_08_02"); //I can give you a wolf knife. Will that do for now?
 	AI_Output	(other, self, "DIA_Addon_Cavalorn_AUSRUESTUNG_15_03"); //You call that a knife?
 
-	CreateInvItems (self, ItMW_Addon_Knife01, 1);									
-	B_GiveInvItems (self, other, ItMW_Addon_Knife01, 1);					
+	CreateInvItems (self, ITMW_REVIVED_1H_KNIFE_01, 1);
+	B_GiveInvItems (self, other, ITMW_REVIVED_1H_KNIFE_01, 1);
 	 
 	AI_Output	(other, self, "DIA_Addon_Cavalorn_AUSRUESTUNG_15_04"); //But what about healing?
 	AI_Output	(self, other, "DIA_Addon_Cavalorn_AUSRUESTUNG_08_05"); //I still have 2 healing potions here. Interested?
@@ -460,8 +460,11 @@ func void DIA_Addon_Cavalorn_LETSKILLBANDITS_Info ()
 		Ambusher_1013.aivar[AIV_EnemyOverride] = FALSE;
 	} else {
 		Ambusher_1013.guild = GIL_OUT;
-		CreateInvItems (Ambusher_1013,ITAR_LEATHER_L,1);
-		AI_EquipArmor 	(Ambusher_1013,ITAR_LEATHER_L);
+		if (!Npc_HasItems (Ambusher_1013, ITAR_REVIVED_LEATHER_M))
+		{
+			CreateInvItems (Ambusher_1013, ITAR_REVIVED_LEATHER_M, 1);
+		};
+		AI_EquipArmor (Ambusher_1013, ITAR_REVIVED_LEATHER_M);
 	};
 	Ambusher_1014.aivar[AIV_EnemyOverride] = FALSE;
 	Ambusher_1015.aivar[AIV_EnemyOverride] = FALSE;

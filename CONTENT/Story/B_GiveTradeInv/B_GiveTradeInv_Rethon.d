@@ -17,6 +17,13 @@ FUNC VOID B_GiveTradeInv_Rethon (var C_NPC slf)
 		CreateInvItems (slf, ITRW_REVIVED_BOW_WAR_03, 1);
 		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_HEAVY_02, 1);
 
+		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_02, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_WARHAMMER_03, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_AXE_GREAT_01, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_05, 1);
+		CreateInvItems (slf, ITRW_REVIVED_MAGICARROW, 25);
+		CreateInvItems (slf, ITRW_REVIVED_MAGICBOLT, 25);
+
 		Rethon_ItemsGiven_Chapter_4 = TRUE;
 	};
 	if ((Kapitel >= 5)
@@ -32,6 +39,11 @@ FUNC VOID B_GiveTradeInv_Rethon (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_03, 1);
 		CreateInvItems (slf, ITRW_REVIVED_BOW_WAR_03, 1);
 		CreateInvItems (slf, ITRW_REVIVED_CROSSBOW_HEAVY_02, 1);
+
+		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_04, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_HEAVY_05, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_ORE_03, 1);
+		CreateInvItems (slf, ITRW_REVIVED_FIREARROW, 30);
 
 		Rethon_ItemsGiven_Chapter_5 = TRUE;
 	};

@@ -4,8 +4,6 @@ var int Lutero_ItemsGiven_Chapter_3;
 var int Lutero_ItemsGiven_Chapter_4;
 var int Lutero_ItemsGiven_Chapter_5;
 
-var int Lutero_RevisedStockChapter;
-
 FUNC VOID B_GiveTradeInv_Lutero (var C_NPC slf)
 {
 	if ((Kapitel >= 1)
@@ -19,6 +17,18 @@ FUNC VOID B_GiveTradeInv_Lutero (var C_NPC slf)
 		CreateInvItems (slf, ITSC_REVIVED_TELEPORT_CITY, 3);
 		CreateInvItems (slf, ITWR_REVIVED_RECIPE_MONSTERDRINK, 1);
 
+		CreateInvItems (slf, ItPl_Temp_Herb, 1);
+		CreateInvItems (slf, ItLsTorch, 10);
+		CreateInvItems (slf, ItSc_Charm, 1);
+		CreateInvItems (slf, ItMi_Sulfur, 1);
+		CreateInvItems (slf, ITPO_REVIVED_SPEED_01, 1);
+		CreateInvItems (slf, ItMi_Pitch, 1);
+		CreateInvItems (slf, ItMi_Coal, 1);
+		CreateInvItems (slf, ItMi_ApfelTabak, 1);
+		CreateInvItems (slf, ItAt_CrawlerMandibles, 1);
+		CreateInvItems (slf, ITFO_REVIVED_SOUTHWINE, 1);
+		CreateInvItems (slf, ITFO_REVIVED_MONSTERDRINK, 1);
+
 		Lutero_ItemsGiven_Chapter_1 = TRUE;
 	};
 	if ((Kapitel >= 2)
@@ -29,6 +39,19 @@ FUNC VOID B_GiveTradeInv_Lutero (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Aquamarine, 2);
 		CreateInvItems (slf, ItMi_Rockcrystal, 1);
 		CreateInvItems (slf, ITPO_REVIVED_SPEED_02, 1);
+
+		CreateInvItems (slf, ItMi_HolyWater, 1);
+		CreateInvItems (slf, ItSc_Sleep, 1);
+		CreateInvItems (slf, ItMi_Quartz, 1);
+		CreateInvItems (slf, ItPl_Temp_Herb, 1);
+		CreateInvItems (slf, ItLsTorch, 10);
+		CreateInvItems (slf, ItSc_Charm, 2);
+		CreateInvItems (slf, ItAt_Sting, 1);
+		CreateInvItems (slf, ITPO_REVIVED_SPEED_01, 2);
+		CreateInvItems (slf, ITMI_REVIVED_LEATHER, 3);
+		CreateInvItems (slf, ItMi_Sulfur, 2);
+		CreateInvItems (slf, ItWr_ZweihandBuch, 1);
+		CreateInvItems (slf, ItWr_EinhandBuch, 1);
 
 		Lutero_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -41,6 +64,11 @@ FUNC VOID B_GiveTradeInv_Lutero (var C_NPC slf)
 		CreateInvItems (slf, ItPl_Temp_Herb, 2);
 		CreateInvItems (slf, ITRI_REVIVED_STR_DEX_01, 1);
 
+		CreateInvItems (slf, ITPO_REVIVED_SPEED_01, 4);
+		CreateInvItems (slf, ItLsTorch, 10);
+		CreateInvItems (slf, ItSc_Charm, 3);
+		CreateInvItems (slf, ItAt_CrawlerMandibles, 1);
+
 		Lutero_ItemsGiven_Chapter_3 = TRUE;
 	};
 	if ((Kapitel >= 4)
@@ -48,9 +76,16 @@ FUNC VOID B_GiveTradeInv_Lutero (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 400);
 
-		CreateInvItems (slf, ItAt_StoneGolemHeart, 1);
-		CreateInvItems (slf, ItAt_DemonHeart, 1);
+		CreateInvItems (slf, ITAT_REVIVED_GOLEMHEART_ROCK, 1);
+		CreateInvItems (slf, ITAT_REVIVED_DEMONHEART, 1);
 		CreateInvItems (slf, ITPO_REVIVED_SPEED_03, 1);
+
+		CreateInvItems (slf, ItMi_Rockcrystal, 1);
+		CreateInvItems (slf, ITPO_REVIVED_SPEED_01, 5);
+		CreateInvItems (slf, ItPl_Temp_Herb, 1);
+		CreateInvItems (slf, ItLsTorch, 10);
+		CreateInvItems (slf, ItSc_Charm, 3);
+		CreateInvItems (slf, ITFO_REVIVED_MONSTERDRINK, 2);
 
 		Lutero_ItemsGiven_Chapter_4 = TRUE;
 	};
@@ -63,61 +98,9 @@ FUNC VOID B_GiveTradeInv_Lutero (var C_NPC slf)
 		CreateInvItems (slf, ITSc_ArmyOfDarkness, 1);
 		CreateInvItems (slf, ItPl_Perm_Herb, 1);
 
-		Lutero_ItemsGiven_Chapter_5 = TRUE;
-	};
+		CreateInvItems (slf, ITAT_REVIVED_DEMONHEART, 1);
+		CreateInvItems (slf, ITPO_REVIVED_SPEED_01, 1);
 
-	// Stock added by the inventory revision uses its own chapter marker for existing saves.
-	if (Kapitel >= 1) && (Lutero_RevisedStockChapter < 1)
-	{
-		CreateInvItems(slf, ItPl_Temp_Herb, 1);
-		CreateInvItems(slf, ItLsTorch, 10);
-		CreateInvItems(slf, ItSc_Charm, 1);
-		CreateInvItems(slf, ItMi_Sulfur, 1);
-		CreateInvItems(slf, ITPO_REVIVED_SPEED_01, 1);
-		CreateInvItems(slf, ItMi_Pitch, 1);
-		CreateInvItems(slf, ItMi_Coal, 1);
-		CreateInvItems(slf, ItMi_ApfelTabak, 1);
-		CreateInvItems(slf, ItAt_CrawlerMandibles, 1);
-		CreateInvItems(slf, ITFO_REVIVED_SOUTHWINE, 1);
-		CreateInvItems(slf, ITFO_REVIVED_MONSTERDRINK, 1);
-		Lutero_RevisedStockChapter = 1;
-	};
-	if (Kapitel >= 2) && (Lutero_RevisedStockChapter < 2)
-	{
-		CreateInvItems(slf, ItMi_HolyWater, 1);
-		CreateInvItems(slf, ItSc_Sleep, 1);
-		CreateInvItems(slf, ItMi_Quartz, 1);
-		CreateInvItems(slf, ItPl_Temp_Herb, 1);
-		CreateInvItems(slf, ItLsTorch, 10);
-		CreateInvItems(slf, ItSc_Charm, 2);
-		CreateInvItems(slf, ItAt_Sting, 1);
-		CreateInvItems(slf, ITPO_REVIVED_SPEED_01, 2);
-		CreateInvItems(slf, ITMI_REVIVED_LEATHER, 3);
-		CreateInvItems(slf, ItMi_Sulfur, 2);
-		Lutero_RevisedStockChapter = 2;
-	};
-	if (Kapitel >= 3) && (Lutero_RevisedStockChapter < 3)
-	{
-		CreateInvItems(slf, ITPO_REVIVED_SPEED_01, 4);
-		CreateInvItems(slf, ItLsTorch, 10);
-		CreateInvItems(slf, ItSc_Charm, 3);
-		CreateInvItems(slf, ItAt_CrawlerMandibles, 1);
-		Lutero_RevisedStockChapter = 3;
-	};
-	if (Kapitel >= 4) && (Lutero_RevisedStockChapter < 4)
-	{
-		CreateInvItems(slf, ItMi_Rockcrystal, 1);
-		CreateInvItems(slf, ITPO_REVIVED_SPEED_01, 5);
-		CreateInvItems(slf, ItPl_Temp_Herb, 1);
-		CreateInvItems(slf, ItLsTorch, 10);
-		CreateInvItems(slf, ItSc_Charm, 3);
-		CreateInvItems(slf, ITFO_REVIVED_MONSTERDRINK, 2);
-		Lutero_RevisedStockChapter = 4;
-	};
-	if (Kapitel >= 5) && (Lutero_RevisedStockChapter < 5)
-	{
-		CreateInvItems(slf, ItAt_DemonHeart, 1);
-		CreateInvItems(slf, ITPO_REVIVED_SPEED_01, 1);
-		Lutero_RevisedStockChapter = 5;
+		Lutero_ItemsGiven_Chapter_5 = TRUE;
 	};
 };

@@ -921,11 +921,31 @@ FUNC VOID PC_ItRu_ConcussionBolt_Info ()
 //*******************************************************
 FUNC VOID PC_ItRu_SumGol_Info ()
 {
+	var int heart;
+	heart = 0;
+
+	if (Npc_HasItems (hero, ITAT_REVIVED_GOLEMHEART_ROCK) >= 1)
+	{
+		heart = ITAT_REVIVED_GOLEMHEART_ROCK;
+	}
+	else if (Npc_HasItems (hero, ITAT_REVIVED_GOLEMHEART_FIRE) >= 1)
+	{
+		heart = ITAT_REVIVED_GOLEMHEART_FIRE;
+	}
+	else if (Npc_HasItems (hero, ITAT_REVIVED_GOLEMHEART_ICE) >= 1)
+	{
+		heart = ITAT_REVIVED_GOLEMHEART_ICE;
+	}
+	else if (Npc_HasItems (hero, ITAT_REVIVED_GOLEMHEART_SWAMP) >= 1)
+	{
+		heart = ITAT_REVIVED_GOLEMHEART_SWAMP;
+	};
+
 	if (Npc_HasItems (hero, ItSc_SumGol) >= 1)
-	&& (Npc_HasItems (hero, ItAt_StoneGolemHeart) >= 1)	
+	&& (heart != 0)
 	{
 		Npc_RemoveInvItems  (hero,ItSc_SumGol, 1);
-		Npc_RemoveInvItems  (hero,ItAt_StoneGolemHeart,1);
+		Npc_RemoveInvItems  (hero,heart, 1);
 		
 		
 		CreateInvItems 	   (hero,ItRu_SumGol,1); 
@@ -1045,11 +1065,23 @@ FUNC VOID PC_ItRu_FireWave_Info ()
 //*******************************************************
 FUNC VOID PC_ItRu_SumDemon_Info ()
 {
+	var int heart;
+	heart = 0;
+
+	if (Npc_HasItems (hero, ITAT_REVIVED_DEMONHEART) >= 1)
+	{
+		heart = ITAT_REVIVED_DEMONHEART;
+	}
+	else if (Npc_HasItems (hero, ITAT_REVIVED_DEMONLORDHEART) >= 1)
+	{
+		heart = ITAT_REVIVED_DEMONLORDHEART;
+	};
+
 	if (Npc_HasItems (hero, ItSc_SumDemon) >= 1)
-	&& (Npc_HasItems (hero, ItAt_DemonHeart) >= 1)	
+	&& (heart != 0)
 	{
 		Npc_RemoveInvItems  (hero,ItSc_SumDemon, 1);
-		Npc_RemoveInvItems  (hero,ItAt_DemonHeart,1);
+		Npc_RemoveInvItems  (hero,heart, 1);
 		
 		CreateInvItems 	   (hero,ItRu_SumDemon,1); 
 		Print (PRINT_RunESuccess);
@@ -1149,14 +1181,14 @@ FUNC VOID PC_ItRu_ArmyOfDarkness_Info ()
 	if (Npc_HasItems (hero, ItSc_ArmyOfDarkness)		>= 1)
 	&& (Npc_HasItems (hero, ItAt_SkeletonBone)			>= 1)	
 	&& (Npc_HasItems (hero, ItMi_DarkPearl) 			>= 1)	
-	&& (Npc_HasItems (hero, ItAt_StoneGolemHeart) 		>= 1)	
-	&& (Npc_HasItems (hero, ItAt_DemonHeart) 			>= 1)
+	&& (Npc_HasItems (hero, ITAT_REVIVED_GOLEMHEART_ROCK) 		>= 1)
+	&& (Npc_HasItems (hero, ITAT_REVIVED_DEMONHEART) 			>= 1)
 	{
 		Npc_RemoveInvItems  (hero,ItSc_ArmyOfDarkness, 		1);
 		Npc_RemoveInvItems  (hero,ItAt_SkeletonBone,		1);
 		Npc_RemoveInvItems  (hero,ItMi_DarkPearl,			1);
-		Npc_RemoveInvItems  (hero,ItAt_StoneGolemHeart,		1);
-		Npc_RemoveInvItems  (hero,ItAt_DemonHeart,			1);
+		Npc_RemoveInvItems  (hero,ITAT_REVIVED_GOLEMHEART_ROCK,		1);
+		Npc_RemoveInvItems  (hero,ITAT_REVIVED_DEMONHEART,			1);
 		
 		CreateInvItems 	   (hero,ItRu_ArmyOfDarkness,1); 
 		Print (PRINT_RunESuccess);
@@ -1435,5 +1467,5 @@ FUNC VOID PC_RevivedRune_SummonSkeletons_Info ()
 
 FUNC VOID PC_RevivedRune_SummonGuardian_Info ()
 {
-	PC_RevivedRune_CraftSimple (ITSC_REVIVED_GUARDIAN, ItAt_StoneGolemHeart, ItRu_SummonGuardian);
+	PC_RevivedRune_CraftSimple (ITSC_REVIVED_GUARDIAN, ITAT_REVIVED_GOLEMHEART_ROCK, ItRu_SummonGuardian);
 };

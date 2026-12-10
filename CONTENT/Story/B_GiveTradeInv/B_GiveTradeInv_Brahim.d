@@ -34,6 +34,9 @@ FUNC VOID B_GiveTradeInv_Brahim (var C_NPC slf)
 		CreateInvItems (slf, ItWr_Map_Newworld, 1); 
 		CreateInvItems (slf, ItMi_Gold, 50); 
 	
+
+		CreateInvItems (slf, ITWR_REVIVED_MAP_VALLEY_NOORC, 1);
+
 		Brahim_ItemsGiven_Chapter_3 = TRUE;
 	};
 

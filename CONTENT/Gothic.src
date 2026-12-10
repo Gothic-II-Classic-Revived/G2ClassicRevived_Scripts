@@ -99,6 +99,7 @@ AI\HUMAN\B_RefreshArmor.d
 AI\HUMAN\C_Human\C_BodyStateContains.d
 AI\HUMAN\C_HUMAN\C_NpcIsBotheredByPlayerRoomGuild.d
 AI\HUMAN\C_HUMAN\C_IsUsedMobMyPossession.d
+AI\HUMAN\C_Human\C_SacredHammer.d
 AI\HUMAN\C_Human\C_IsTakenItemMyPossession.d
 AI\HUMAN\C_Human\C_NpcIsDown.d
 AI\HUMAN\C_Human\C_NpcIsToughGuy.d
@@ -151,6 +152,7 @@ AI\HUMAN\B_Human\B_DeletePetzCrime.d
 AI\HUMAN\B_Human\B_AddPetzCrime.d
 AI\HUMAN\B_Human\B_MemorizePlayerCrime.d
 AI\HUMAN\B_Human\B_Attack.d
+STORY\B_Content\B_AkilFarmEncounter.d
 AI\HUMAN\B_Human\B_CallGuards.d
 AI\HUMAN\B_Human\B_CreateAmmo.d
 

@@ -6,24 +6,18 @@ var int Baltram_ItemsGiven_Chapter_5;
 
 FUNC VOID B_GiveTradeInv_Baltram (var C_NPC slf)
 {
-		if (BaltramPirateTrade == TRUE)
-		&& (BaltramSellRecipe == FALSE)
-		{
-			CreateInvItems (slf,ITWr_Addon_Lou_Rezept, 1); 
-			CreateInvItems (slf,ITWr_Addon_Lou_Rezept2, 1); 
-			CreateInvItems (slf,ITWr_Addon_Piratentod, 1); 
-
-			BaltramSellRecipe = TRUE;
-		};
-
 	if ((Kapitel >= 1)
 	&& (Baltram_ItemsGiven_Chapter_1 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 100);
-		CreateInvItems (slf, ItFo_Water, 8);
-		CreateInvItems (slf, ItFo_Beer, 4);
-		CreateInvItems (slf, ItFo_Bread, 5);
-		CreateInvItems (slf, ItFo_Cheese, 3);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 8);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 4);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 5);
+		CreateInvItems (slf, ITFO_REVIVED_CHEESE_01, 3);
+
+		CreateInvItems (slf, ITFO_REVIVED_RICE, 5);
+		CreateInvItems (slf, ITFO_REVIVED_PEAR, 5);
+
 		Baltram_ItemsGiven_Chapter_1 = TRUE;
 	};
 
@@ -31,11 +25,16 @@ FUNC VOID B_GiveTradeInv_Baltram (var C_NPC slf)
 	&& (Baltram_ItemsGiven_Chapter_2 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 200);
-		CreateInvItems (slf, ItFo_Water, 8);
-		CreateInvItems (slf, ItFo_Beer, 5);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 8);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 5);
 		CreateInvItems (slf, ItFo_Booze, 2);
-		CreateInvItems (slf, ItFo_Bread, 5);
-		CreateInvItems (slf, ItFo_Cheese, 4);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 5);
+		CreateInvItems (slf, ITFO_REVIVED_CHEESE_01, 5);
+
+		CreateInvItems (slf, ItFoMutton, 5);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 5);
+		CreateInvItems (slf, ITFO_REVIVED_FISHSOUP, 5);
+
 		Baltram_ItemsGiven_Chapter_2 = TRUE;
 	};
 
@@ -43,11 +42,18 @@ FUNC VOID B_GiveTradeInv_Baltram (var C_NPC slf)
 	&& (Baltram_ItemsGiven_Chapter_3 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 300);
-		CreateInvItems (slf, ItFo_Water, 6);
-		CreateInvItems (slf, ItFo_Beer, 6);
-		CreateInvItems (slf, ItFo_Booze, 3);
-		CreateInvItems (slf, ItFo_Bread, 4);
-		CreateInvItems (slf, ItFo_Cheese, 4);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 6);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 6);
+		CreateInvItems (slf, ItFo_Booze, 5);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 4);
+		CreateInvItems (slf, ITFO_REVIVED_CHEESE_01, 4);
+
+		CreateInvItems (slf, ItFo_Bacon, 2);
+		CreateInvItems (slf, ItFoMutton, 10);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 5);
+		CreateInvItems (slf, ItFo_Sausage, 5);
+		CreateInvItems (slf, ITFO_REVIVED_HERBPIE, 4);
+
 		Baltram_ItemsGiven_Chapter_3 = TRUE;
 	};
 
@@ -55,11 +61,18 @@ FUNC VOID B_GiveTradeInv_Baltram (var C_NPC slf)
 	&& (Baltram_ItemsGiven_Chapter_4 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 400);
-		CreateInvItems (slf, ItFo_Water, 6);
-		CreateInvItems (slf, ItFo_Beer, 7);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 6);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 7);
 		CreateInvItems (slf, ItFo_Booze, 4);
-		CreateInvItems (slf, ItFo_Wine, 2);
-		CreateInvItems (slf, ItFo_Bread, 4);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 5);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 4);
+
+		CreateInvItems (slf, ItFo_Milk, 10);
+		CreateInvItems (slf, ItFoMutton, 5);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 5);
+		CreateInvItems (slf, ItFo_Sausage, 5);
+		CreateInvItems (slf, ItFo_Bacon, 5);
+
 		Baltram_ItemsGiven_Chapter_4 = TRUE;
 	};
 
@@ -67,11 +80,18 @@ FUNC VOID B_GiveTradeInv_Baltram (var C_NPC slf)
 	&& (Baltram_ItemsGiven_Chapter_5 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 500);
-		CreateInvItems (slf, ItFo_Water, 6);
-		CreateInvItems (slf, ItFo_Beer, 8);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 6);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 8);
 		CreateInvItems (slf, ItFo_Booze, 4);
-		CreateInvItems (slf, ItFo_Wine, 3);
-		CreateInvItems (slf, ItFo_Bread, 3);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 3);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 3);
+
+		CreateInvItems (slf, ItFo_Milk, 5);
+		CreateInvItems (slf, ItFoMutton, 5);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 5);
+		CreateInvItems (slf, ItFo_Sausage, 5);
+		CreateInvItems (slf, ItFo_Bacon, 5);
+
 		Baltram_ItemsGiven_Chapter_5 = TRUE;
 	};
 };

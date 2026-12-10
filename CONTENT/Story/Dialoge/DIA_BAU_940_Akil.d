@@ -49,8 +49,7 @@ instance DIA_Akil_Hallo	(C_INFO)
 };
 func int DIA_Akil_Hallo_Condition ()
 {
-	if 	!(Npc_IsDead (Alvares))
-	&&  !(Npc_IsDead (Engardo))	
+	if (C_AkilMercenariesRemain())
 	{
 		return TRUE;
 	};
@@ -62,11 +61,8 @@ func void DIA_Akil_Hallo_Info ()
 	AI_Output  (other, self, "DIA_Akil_Hallo_15_02"); //Are you sure?
 	AI_Output  (self, other, "DIA_Akil_Hallo_13_03"); //eh... yeah, yeah... everything's fine. You... eh... I... I can't talk to you now.
 	
-	Log_CreateTopic (TOPIC_AkilsSLDStillthere, LOG_MISSION);
-	Log_SetTopicStatus(TOPIC_AkilsSLDStillthere, LOG_RUNNING);
-	B_LogEntry (TOPIC_AkilsSLDStillthere,"Akil's farm is threatened by mercenaries."); 
+	B_StartAkilFarmQuest();
 
-	Akils_SLDStillthere = TRUE;
 	AI_StopProcessInfos (self);
 };	
 ///////////////////////////////////////////////////////////////////////
@@ -85,8 +81,7 @@ instance DIA_Akil_Nichtjetzt		(C_INFO)
 func int DIA_Akil_Nichtjetzt_Condition ()
 {
 	if 	  Npc_IsInState (self, ZS_Talk)
-	&&  !(Npc_IsDead (Alvares))
-	&&  !(Npc_IsDead (Engardo))
+	&&  (C_AkilMercenariesRemain())
 	&&    Npc_KnowsInfo (other, DIA_Akil_Hallo)
 	{
 		return TRUE;

@@ -17,6 +17,15 @@ FUNC VOID B_GiveTradeInv_Hakon (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_SHORT_04, 1);
 		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_SHORT_05, 1);
 
+		CreateInvItems (slf, ItMiSwordraw, 5);
+		CreateInvItems (slf, ITBE_REVIVED_LEATHER, 1);
+		CreateInvItems (slf, ITBE_REVIVED_MIL, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_OLD_02, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_01, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_02, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_06, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_LONG_01, 1);
+
 		Hakon_ItemsGiven_Chapter_1 = TRUE;
 	};
 
@@ -27,7 +36,7 @@ FUNC VOID B_GiveTradeInv_Hakon (var C_NPC slf)
 
 		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_01, 1);
 		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_02, 1);
-		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_03, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_06, 1);
 		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_04, 1);
 		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_05, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_01, 1);
@@ -35,6 +44,8 @@ FUNC VOID B_GiveTradeInv_Hakon (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_03, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_04, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_05, 1);
+
+		CreateInvItems (slf, ItMiSwordraw, 5);
 
 		Hakon_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -54,6 +65,10 @@ FUNC VOID B_GiveTradeInv_Hakon (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_LIGHT_03, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_LIGHT_04, 1);
 
+		CreateInvItems (slf, ItMiSwordraw, 5);
+		CreateInvItems (slf, ITBE_REVIVED_PROT_POINT, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_BASTARD_01, 1);
+
 		Hakon_ItemsGiven_Chapter_3 = TRUE;
 	};
 
@@ -71,6 +86,10 @@ FUNC VOID B_GiveTradeInv_Hakon (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_HEAVY_03, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_HEAVY_04, 1);
 
+		CreateInvItems (slf, ItMiSwordraw, 5);
+		CreateInvItems (slf, ITBE_REVIVED_PROT_EDGE, 1);
+		CreateInvItems (slf, ITBE_REVIVED_PROT_TOTAL, 1);
+
 		Hakon_ItemsGiven_Chapter_4 = TRUE;
 	};
 
@@ -84,6 +103,10 @@ FUNC VOID B_GiveTradeInv_Hakon (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_BASTARD_03, 1);
 		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_BASTARD_04, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_ORE_01, 1);
+
+		CreateInvItems (slf, ItMiSwordraw, 5);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_ORE_03, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_ORE_04, 1);
 
 		Hakon_ItemsGiven_Chapter_5 = TRUE;
 	};

@@ -272,8 +272,7 @@ func void DIA_Mika_HILFE_Info ()
 	Info_AddChoice	(DIA_Mika_HILFE, "I'm being chased by bandits.", DIA_Mika_HILFE_schongut );
 	Info_AddChoice	(DIA_Mika_HILFE, "I'm being attacked by monsters.", DIA_Mika_HILFE_monster );
 
-	if (!Npc_IsDead (Alvares)) 
-	&& (!Npc_IsDead (Engardo))
+	if (C_AkilMercenariesRemain())
 	&& (Mika_Helps_AtFarm == FALSE)
 	&& ( (Akils_SLDstillthere == TRUE) || (Npc_KnowsInfo (other, DIA_Sarah_Bauern)) )
 	{
@@ -288,8 +287,9 @@ func void DIA_Mika_HILFE_Akil ()
 
 	AI_StopProcessInfos (self);
 	self.aivar[AIV_PARTYMEMBER] = TRUE;
-	B_GivePlayerXP (Xp_Ambient);
-	B_LogEntry (TOPIC_AkilsSLDStillthere,"Mika wants to help me solve the mercenary problem on Akil's farm."); 
+	B_StartAkilFarmQuest();
+	B_LogEntry (TOPIC_AkilsSLDStillthere, "Mika wants to help me solve the mercenary problem on Akil's farm.");
+	B_GivePlayerXP (XP_Ambient);
 
 	Mika_Helps_AtFarm = TRUE;
 	Npc_ExchangeRoutine	(self,"Akil"); 
@@ -329,10 +329,11 @@ instance DIA_Mika_Zack		(C_INFO)
 func int DIA_Mika_Zack_Condition ()
 {
 	if (Npc_GetDistToWP(self,"NW_FARM2_PATH_03")<500)
-	&& ((!Npc_IsDead (Alvares))||(!Npc_IsDead (Engardo)))	
-		{
-			return TRUE;
-		};
+	&& (self.aivar[AIV_PARTYMEMBER] == TRUE)
+	&& (C_AkilMercenariesRemain())
+	{
+		return TRUE;
+	};
 };
 
 func void DIA_Mika_Zack_Info ()
@@ -340,18 +341,14 @@ func void DIA_Mika_Zack_Info ()
 	AI_Output			(self, other, "DIA_Mika_Zack_12_00"); //Now watch how this works.
 
 	AI_StopProcessInfos (self);
-};
-func void DIA_Mika_Zack_los ()
-{
-	//Joly: B_attack funzt hier nicht und ist auch nicht nötig!!!!!!!!!!!
-	if(!Npc_IsDead (Alvares))
+	if (!Npc_IsDead (Alvares))
 	{
 		Alvares.aivar[AIV_EnemyOverride] = FALSE;
-	};	
+	};
 	if (!Npc_IsDead (Engardo))
 	{
 		Engardo.aivar[AIV_EnemyOverride] = FALSE;
-	};	
+	};
 };
 
 ///////////////////////////////////////////////////////////////////////
@@ -369,8 +366,8 @@ instance DIA_Mika_WIEDERNACHHAUSE		(C_INFO)
 func int DIA_Mika_WIEDERNACHHAUSE_Condition ()
 {
 	if (Npc_GetDistToWP(self,"NW_FARM2_PATH_03")<10000)
-	&& 	(Npc_IsDead (Alvares))
-	&&  (Npc_IsDead (Engardo))	
+	&& (self.aivar[AIV_PARTYMEMBER] == TRUE)
+	&& (!C_AkilMercenariesRemain())
 	{
 		return TRUE;
 	};

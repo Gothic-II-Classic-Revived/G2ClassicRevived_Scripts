@@ -16,6 +16,12 @@ FUNC VOID B_GiveTradeInv_Khaled (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_LIGHT_01, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_LIGHT_02, 1);
 
+		CreateInvItems (slf, ItRw_Arrow, 30);
+		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_OLD_02, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_LIGHT_03, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_01, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_01, 1);
+
 		Khaled_ItemsGiven_Chapter_1 = TRUE;
 	};
 
@@ -28,6 +34,11 @@ FUNC VOID B_GiveTradeInv_Khaled (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_01, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_LIGHT_03, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_01, 1);
+
+		CreateInvItems (slf, ItRw_Arrow, 50);
+		CreateInvItems (slf, ItRw_Bolt, 30);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_LIGHT_04, 1);
+		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_02, 1);
 
 		Khaled_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -42,6 +53,11 @@ FUNC VOID B_GiveTradeInv_Khaled (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_02, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_03, 1);
 
+		CreateInvItems (slf, ItRw_Arrow, 70);
+		CreateInvItems (slf, ItRw_Bolt, 50);
+		CreateInvItems (slf, ITBE_REVIVED_PROT_POINT, 1);
+		CreateInvItems (slf, ItMi_Nugget, 1);
+
 		Khaled_ItemsGiven_Chapter_3 = TRUE;
 	};
 
@@ -55,6 +71,14 @@ FUNC VOID B_GiveTradeInv_Khaled (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_HEAVY_04, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_AXE_ORE_01, 1);
 
+		CreateInvItems (slf, ItMiSwordraw, 1);
+		CreateInvItems (slf, ItRw_Arrow, 80);
+		CreateInvItems (slf, ItRw_Bolt, 60);
+		CreateInvItems (slf, ITBE_REVIVED_PROT_EDGE, 1);
+		CreateInvItems (slf, ITBE_REVIVED_PROT_EDGE_POINT, 1);
+		CreateInvItems (slf, ItMi_Nugget, 2);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_HEAVY_05, 1);
+
 		Khaled_ItemsGiven_Chapter_4 = TRUE;
 	};
 
@@ -67,6 +91,10 @@ FUNC VOID B_GiveTradeInv_Khaled (var C_NPC slf)
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_HEAVY_04, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_ORE_01, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_ORE_02, 1);
+
+		CreateInvItems (slf, ItRw_Arrow, 100);
+		CreateInvItems (slf, ItRw_Bolt, 70);
+		CreateInvItems (slf, ITMW_REVIVED_2H_SWORD_ORE_03, 1);
 
 		Khaled_ItemsGiven_Chapter_5 = TRUE;
 	};

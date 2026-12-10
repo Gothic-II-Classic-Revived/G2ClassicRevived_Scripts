@@ -40,7 +40,7 @@ func void ENTER_DI_FIRSTTIME_TRIGGER ()
 		//##############################################################################################################
 			if (Npc_HasItems (hero,ITAM_REVIVED_INNOSEYE) == FALSE)
 				{
-					if (Npc_HasItems (hero,ItMi_InnosEye_Discharged_Mis) == FALSE)
+					if (!Npc_HasItems (hero, ITAM_REVIVED_INNOSEYE_DISCHARGED))
 					{
 						Wld_InsertItem	(ItSe_XardasNotfallBeutel_MIS, "FP_ITEM_SHIP_12");
 						SC_InnosEyeVergessen_DI = TRUE;

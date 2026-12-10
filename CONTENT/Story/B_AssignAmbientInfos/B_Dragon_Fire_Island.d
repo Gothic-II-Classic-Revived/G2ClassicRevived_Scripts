@@ -73,7 +73,7 @@ FUNC VOID DIA_Dragon_Fire_Island_Hello_Info()
 	AI_Output			(self, other, "DIA_Dragon_Fire_Island_Hello_20_07"); //You have come far, little human, but you will never leave these halls alive.
 
 	Npc_RemoveInvItems (other,ITAM_REVIVED_INNOSEYE,1);
-	CreateInvItems 	   (other,ItMi_InnosEye_Discharged_MIS,1);	 
+	CreateInvItems 	   (other,ITAM_REVIVED_INNOSEYE_DISCHARGED,1);
 	AI_StopProcessInfos	(self);
 	
 	B_LogEntry (TOPIC_HallenVonIrdorath,"Another fire dragon. I'm getting fed to the teeth with those beasts. All I want is to get across the chasm that's opening behind the fire dragon."); 

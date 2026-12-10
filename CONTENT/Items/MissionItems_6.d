@@ -29,14 +29,14 @@ INSTANCE ItSe_XardasNotfallBeutel_MIS	(C_Item)
 
 FUNC VOID Use_XardasNotfallBeutel ()
 {
-	CreateInvItems (hero, ItWr_XardasErmahnungFuerIdioten_MIS ,1);
-	CreateInvItems (hero, ItMi_InnosEye_Discharged_Mis ,1);
+	CreateInvItems (hero, ItWr_XardasErmahnungFuerIdioten_MIS, 1);
+	CreateInvItems (hero, ITAM_REVIVED_INNOSEYE_DISCHARGED, 1);
 
 	var string concatText;
-		
-	concatText = ConcatStrings( "2" , PRINT_ItemsErhalten);		
+
+	concatText = ConcatStrings ("2", PRINT_ItemsErhalten);
 	Print (concatText);
-}; 
+};
 
 //**********************************************************************************
 //	ItWr_XardasErmahnungFuerIdioten_MIS

@@ -343,7 +343,7 @@ func void DIA_Addon_Martin_Fernando_Info ()
 {
 	AI_Output	(other, self, "DIA_Addon_Martin_Fernando_15_00"); //Eh, about the weapons dealer...
 
-	if 	(Npc_HasItems (other,ItMw_Addon_BanditTrader))
+	if 	(Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_BANDIT_01))
 	||(Npc_HasItems (other,ItRi_Addon_BanditTrader))
 	||((Npc_HasItems (other,ItWr_Addon_BanditTrader))&&(BanditTrader_Lieferung_Gelesen == TRUE))
 	||(Fernando_HatsZugegeben == TRUE)
@@ -354,13 +354,13 @@ func void DIA_Addon_Martin_Fernando_Info ()
 		FernandoHints = 0;
 		
 		if 	(
-			(Npc_HasItems (other,ItMw_Addon_BanditTrader))
+			(Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_BANDIT_01))
 			||(Npc_HasItems (other,ItRi_Addon_BanditTrader))
 			||((Npc_HasItems (other,ItWr_Addon_BanditTrader))&&(BanditTrader_Lieferung_Gelesen == TRUE))
 			)
 			{
 				
-				if (Npc_HasItems (other,ItMw_Addon_BanditTrader))
+				if (Npc_HasItems (other, ITMW_REVIVED_1H_SWORD_BANDIT_01))
 				{
 					AI_Output	(other, self, "DIA_Addon_Martin_Fernando_15_02"); //I found this rapier with the bandits. The letter 'F' is carved on the pommel.
 					FernandoHints = (FernandoHints + 1);

@@ -1262,6 +1262,69 @@ INSTANCE ITWR_REVIVED_MAGICORE (C_Item)
 
 /******************************************************************************************/
 
+INSTANCE ITWR_REVIVED_ALCHEMY_03 (C_ITEM)
+{
+	name				=	"Potions for Permanent Changes";
+
+	mainflag			=	ITEM_KAT_DOCS;
+	flags				=	0;
+
+	value				=	100;
+
+	visual				=	"ItWr_Book_02_05.3ds";
+	material			=	MAT_LEATHER;
+
+	scemeName			=	"MAP";
+	on_state[0]			=	Use_BookstandALCHEMY3_S1;
+
+	description			=	name;
+	TEXT[5]				= NAME_Value;			COUNT[5]	= value;
+};
+
+/******************************************************************************************/
+
+INSTANCE ITWR_REVIVED_ALCHEMY_04 (C_ITEM)
+{
+	name				=	"The Wine of Oblivion";
+
+	mainflag			=	ITEM_KAT_DOCS;
+	flags				=	0;
+
+	value				=	100;
+
+	visual				=	"ItWr_Book_02_05.3ds";
+	material			=	MAT_LEATHER;
+
+	scemeName			=	"MAP";
+	on_state[0]			=	Use_BookstandRevived_ALCHEMY1_S1;
+
+	description			=	name;
+	TEXT[5]				= NAME_Value;			COUNT[5]	= value;
+};
+
+/******************************************************************************************/
+
+INSTANCE ITWR_REVIVED_ALCHEMY_05 (C_ITEM)
+{
+	name				=	"The Balm of Vision";
+
+	mainflag			=	ITEM_KAT_DOCS;
+	flags				=	0;
+
+	value				=	100;
+
+	visual				=	"ItWr_Book_02_05.3ds";
+	material			=	MAT_LEATHER;
+
+	scemeName			=	"MAP";
+	on_state[0]			=	Use_BookstandRevived_ALCHEMY2_S1;
+
+	description			=	name;
+	TEXT[5]				= NAME_Value;			COUNT[5]	= value;
+};
+
+/******************************************************************************************/
+
 INSTANCE ITWR_REVIVED_ASTRONOMY (C_ITEM)
 {	
 	name 					=	"Astronomy";

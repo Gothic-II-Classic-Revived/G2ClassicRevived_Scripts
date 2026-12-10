@@ -1235,7 +1235,7 @@ FUNC INT PC_Charge_InnosEye_Condition()
 {	
 	if((PLAYER_MOBSI_PRODUCTION	==	MOBSI_POTIONALCHEMY) 
 	&& (PLAYER_TALENT_ALCHEMY[CHARGE_INNOSEYE] == TRUE)
-	&& (Npc_HasItems (hero,ItMi_InnosEye_Discharged_MIS) >= 1))
+	&& (Npc_HasItems (hero, ITAM_REVIVED_INNOSEYE_DISCHARGED) >= 1))
 	&& (BoozeStart == FALSE)
 	&& (TabakStart == FALSE)
 	&& (HealthStart == FALSE)
@@ -1259,7 +1259,7 @@ FUNC VOID PC_Charge_InnosEye_Info ()
 				|| 		(Npc_HasItems (hero, ITAT_REVIVED_DRAGONHEART_SWAMP)	>= 1)
 				|| 		(Npc_HasItems (hero, ITAT_REVIVED_DRAGONHEART_UNDEAD)	>= 1)	
 			)
-			&& 		(Npc_HasItems (hero, ItMi_InnosEye_Discharged_MIS)    >= 1)	
+			&& 		(Npc_HasItems (hero, ITAM_REVIVED_INNOSEYE_DISCHARGED) >= 1)
 		) 
 	{
 		if 		(Npc_HasItems (hero, ITAT_REVIVED_DRAGONHEART_SWAMP		)	>= 1){Npc_RemoveInvItems (hero,ITAT_REVIVED_DRAGONHEART_SWAMP,	1);}
@@ -1268,7 +1268,7 @@ FUNC VOID PC_Charge_InnosEye_Info ()
 		else if	(Npc_HasItems (hero, ITAT_REVIVED_DRAGONHEART_ICE		) 	>= 1){Npc_RemoveInvItems (hero,ITAT_REVIVED_DRAGONHEART_ICE,	1);}
 		else if	(Npc_HasItems (hero, ITAT_REVIVED_DRAGONHEART_UNDEAD	) 	>= 1){Npc_RemoveInvItems (hero,ITAT_REVIVED_DRAGONHEART_UNDEAD,	1);};
 	
-		Npc_RemoveInvItems (hero,ItMi_InnosEye_Discharged_MIS	  ,1);
+		Npc_RemoveInvItems (hero, ITAM_REVIVED_INNOSEYE_DISCHARGED, 1);
 		
 		CreateInvItems	   (hero,ITAM_REVIVED_INNOSEYE,1);  
 		

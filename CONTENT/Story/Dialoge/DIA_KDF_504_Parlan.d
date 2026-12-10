@@ -591,36 +591,6 @@ func void DIA_Parlan_Stand_Info ()
 		Wld_AssignRoomToGuild ("Kloster02",GIL_PUBLIC);
 		B_GiveInvItems (self, other, ItKe_KlosterBibliothek,1);
 		
-		//laufende Arbeiten im Log verschwinden lassen
-		if (MIS_NeorasPflanzen == LOG_RUNNING)
-		{
-			MIS_NeorasPflanzen = LOG_OBSOLETE;
-		};
-		if (MIS_Neorasrezept == LOG_RUNNING)
-		{
-			MIS_Neorasrezept = LOG_OBSOLETE;
-		};
-		if (MIS_IsgarothWolf == LOG_RUNNING)
-		{
-			MIS_IsgarothWolf = LOG_OBSOLETE;
-		};
-		if (MIS_ParlanFegen == LOG_RUNNING)
-		{
-			MIS_ParlanFegen = LOG_OBSOLETE;
-		};
-		if (MIS_GoraxEssen == LOG_RUNNING)
-		{
-			MIS_GoraxEssen = LOG_OBSOLETE;
-		};
-		if (MIS_GoraxWein == LOG_RUNNING)
-		{
-			MIS_GoraxWein = LOG_OBSOLETE;
-		};
-		if (MIS_MardukBeten == LOG_RUNNING)
-		{
-			MIS_MardukBeten = LOG_OBSOLETE;
-		};
-		
 		B_CheckLog();
 		
 	}

@@ -260,7 +260,7 @@ FUNC INT DIA_Rod_Duell_Condition()
 FUNC VOID DIA_Rod_Duell_Info()
 {	
 	AI_Output (other, self, "DIA_Rod_Duell_15_00"); //Looks like I'll have to teach you some manners, doesn't it?
-	if (self.aivar[AIV_LastFightAgainstPlayer] == FIGHT_NONE)
+	if (self.aivar[AIV_LastFightAgainstPlayer] != FIGHT_WON)
 	{
 		AI_Output (self, other, "DIA_Rod_Duell_06_01"); //Go ahead, give it a try!
 	}

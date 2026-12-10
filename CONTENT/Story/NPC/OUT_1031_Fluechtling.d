@@ -27,7 +27,7 @@ instance OUT_1031_FLUECHTLING (Npc_Default)
 	CreateInvItems 	(self, ItWr_MorgahardTip, 1 );
 		
 	// ------ visuals ------																			
-	B_SetNpcFullVisual (self, MALE, "Hum_Head_Bald", Face_B_Hum_Bald2, Body_B_Hum_Naked, Body_Black, Teeth_Yellow, ITAR_Leather_L);	
+	B_SetNpcFullVisual (self, MALE, "Hum_Head_Bald", Face_B_Hum_Bald2, Body_B_Hum_Naked, Body_Black, Teeth_Yellow, ITAR_REVIVED_LEATHER_M);
 	Mdl_SetModelFatness	(self, 0);
 	Mdl_ApplyOverlayMds	(self, "Humans_Relaxed.mds"); 
 

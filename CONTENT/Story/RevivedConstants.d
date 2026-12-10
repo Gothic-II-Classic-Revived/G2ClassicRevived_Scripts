@@ -229,7 +229,7 @@ const string LOGENTRY_RECIPE_RUNE_PLAGUE = "Ingredients for 'Plague' (placeholde
 const string LOGENTRY_RECIPE_RUNE_FULLHEAL = "Ingredients for 'Heal Heavy Wounds':\n1 Healing Root";
 // Placeholder: spell or rune item is not implemented; this recipe is not craftable yet.
 const string LOGENTRY_RECIPE_RUNE_BANISHUNDEAD = "Ingredients for 'Banish Undead' (placeholder):\n1 Holy Water";
-const string LOGENTRY_RECIPE_RUNE_SUMMONGOLEM = "Ingredients for 'Golem':\n1 Stone Golem Heart";
+const string LOGENTRY_RECIPE_RUNE_SUMMONGOLEM = "Ingredients for 'Golem':\n1 Golem Heart (Stone, Fire, Ice or Swamp)";
 // Placeholder: spell or rune item is not implemented; this recipe is not craftable yet.
 const string LOGENTRY_RECIPE_RUNE_SUMMONSTONEPUMA = "Ingredients for 'Stonepuma' (placeholder):\n1 Stone Golem Heart";
 
@@ -243,7 +243,7 @@ const string LOGENTRY_RECIPE_RUNE_ENERGYBALL = "Ingredients for 'Beliar's Wrath'
 const string LOGENTRY_RECIPE_RUNE_CHAINLIGHTNING = "Ingredients for 'Chain Lightning' (placeholder):\n1 Holy Water";
 // Placeholder: ingredient choice is provisional.
 const string LOGENTRY_RECIPE_RUNE_SUMMONGUARDIAN = "Ingredients for 'Guardian' (placeholder):\n1 Stone Golem Heart";
-const string LOGENTRY_RECIPE_RUNE_SUMMONDEMON = "Ingredients for 'Demon':\n1 Demon Heart";
+const string LOGENTRY_RECIPE_RUNE_SUMMONDEMON = "Ingredients for 'Demon':\n1 Heart of a Demon or Demon Lord";
 
 // Circle 6
 const string LOGENTRY_RECIPE_RUNE_FIREWAVE = "Ingredients for 'Fire Wave':\n1 Sulfur\n1 Fire Lizard Tongue";

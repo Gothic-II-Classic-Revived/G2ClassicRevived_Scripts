@@ -12,13 +12,16 @@ FUNC VOID B_GiveTradeInv_Coragon (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 100); 
 		
-		CreateInvItems (slf, ItFo_Wine, 6); 
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 6);
 		CreateInvItems (slf, ItFo_Booze, 3); 
-		CreateInvItems (slf, ItFo_Beer, 5); 
-		CreateInvItems (slf, ItFo_Apple, 5); 
-		CreateInvItems (slf, ItFo_Stew, 5); 
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 5);
+		CreateInvItems (slf, ITFO_REVIVED_APPLE_01, 5);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 5);
 			
 		CreateInvItems (slf, ITWR_REVIVED_RECIPE_MEAD, 1); 
+
+		CreateInvItems (slf, ITFO_REVIVED_MEAD, 4);
+		CreateInvItems (slf, ITFO_REVIVED_SOUTHWINE, 2);
 
 		Coragon_ItemsGiven_Chapter_1 = TRUE;
 	};
@@ -27,14 +30,18 @@ FUNC VOID B_GiveTradeInv_Coragon (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 200); 
 
-		CreateInvItems (slf, ItFo_Wine, 4); 
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 4);
 		CreateInvItems (slf, ItFo_Booze, 3); 
-		CreateInvItems (slf, ItFo_Beer, 5); 
-		CreateInvItems (slf, ItFo_Cheese, 5); 
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 5);
+		CreateInvItems (slf, ITFO_REVIVED_CHEESE_01, 5);
 		CreateInvItems (slf, ItFo_Bacon, 5); 
 		CreateInvItems (slf, ItFo_Sausage, 5); 
-		CreateInvItems (slf, ItFo_Honey, 5); 
+		CreateInvItems (slf, ITFO_REVIVED_HONEY, 5);
 		
+
+		CreateInvItems (slf, ITFO_REVIVED_MEAD, 5);
+		CreateInvItems (slf, ITFO_REVIVED_VINOBOOZE, 4);
+
 		Coragon_ItemsGiven_Chapter_2 = TRUE;
 	};
 
@@ -43,12 +50,15 @@ FUNC VOID B_GiveTradeInv_Coragon (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 300); 
 
-		CreateInvItems (slf, ItFo_Wine, 4); 
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 4);
 		CreateInvItems (slf, ItFo_Booze, 5); 
-		CreateInvItems (slf, ItFo_Beer, 6); 
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 6);
 		CreateInvItems (slf, ItFo_Bacon, 5); 
 		CreateInvItems (slf, ItFo_Sausage, 5); 
-		CreateInvItems (slf, ItFo_Honey, 5); 
+		CreateInvItems (slf, ITFO_REVIVED_HONEY, 5);
+
+		CreateInvItems (slf, ITFO_REVIVED_MEAD, 5);
+		CreateInvItems (slf, ITFO_REVIVED_SOUTHWINE, 3);
 
 		Coragon_ItemsGiven_Chapter_3 = TRUE;
 	};
@@ -58,12 +68,16 @@ FUNC VOID B_GiveTradeInv_Coragon (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 400); 
 
-		CreateInvItems (slf, ItFo_Wine, 7); 
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 7);
 		CreateInvItems (slf, ItFo_Booze, 4); 
-		CreateInvItems (slf, ItFo_Beer, 6); 
-		CreateInvItems (slf, ItFo_Apple, 5); 
-		CreateInvItems (slf, ItFo_Stew, 5); 
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 6);
+		CreateInvItems (slf, ITFO_REVIVED_APPLE_01, 5);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 5);
 		
+
+		CreateInvItems (slf, ITFO_REVIVED_MEAD, 6);
+		CreateInvItems (slf, ITFO_REVIVED_RICEBOOZE, 4);
+
 		Coragon_ItemsGiven_Chapter_4 = TRUE;
 	};
 
@@ -72,14 +86,17 @@ FUNC VOID B_GiveTradeInv_Coragon (var C_NPC slf)
 	{
 		CreateInvItems (slf, ItMi_Gold, 500); 
 
-		CreateInvItems (slf, ItFo_Wine, 5); 
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 5);
 		CreateInvItems (slf, ItFo_Booze, 4); 
-		CreateInvItems (slf, ItFo_Beer, 5); 
-		CreateInvItems (slf, ItFo_Apple, 5); 
-		CreateInvItems (slf, ItFo_Stew, 5); 
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 5);
+		CreateInvItems (slf, ITFO_REVIVED_APPLE_01, 5);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 5);
 		CreateInvItems (slf, ItFo_Bacon, 5); 
 		CreateInvItems (slf, ItFo_Sausage, 5); 
-		CreateInvItems (slf, ItFo_Honey, 5); 
+		CreateInvItems (slf, ITFO_REVIVED_HONEY, 5);
+
+		CreateInvItems (slf, ITFO_REVIVED_MEAD, 7);
+		CreateInvItems (slf, ITFO_REVIVED_SOUTHWINE, 4);
 
 		Coragon_ItemsGiven_Chapter_5 = TRUE;
 	};

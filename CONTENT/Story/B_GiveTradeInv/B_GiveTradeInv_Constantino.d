@@ -18,6 +18,12 @@ FUNC VOID B_GiveTradeInv_Constantino (var C_NPC slf)
 		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 6);
 		CreateInvItems (slf, ITPO_REVIVED_MANA_01, 6);
 
+		CreateInvItems (slf, ItPl_Temp_Herb, 2);
+		CreateInvItems (slf, ItPl_Health_Herb_01, 3);
+		CreateInvItems (slf, ItPl_Mana_Herb_01, 3);
+		CreateInvItems (slf, ItMi_Sulfur, 2);
+		CreateInvItems (slf, ItWr_Astronomy_Mis, 1);
+
 		Constantino_ItemsGiven_Chapter_1 = TRUE;
 	};
 	if ((Kapitel >= 2) 
@@ -34,7 +40,8 @@ FUNC VOID B_GiveTradeInv_Constantino (var C_NPC slf)
 		CreateInvItems (slf, ItAt_Wing, 2); 
 		CreateInvItems (slf, ItMi_Rockcrystal, 2); 
 		CreateInvItems (slf, ItAt_GoblinBone, 2); 
-		CreateInvItems (slf, ItPl_Mushroom_01, 5); 
+		CreateInvItems (slf, ItPl_Mushroom_01, 5);
+
 
 		Constantino_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -56,17 +63,17 @@ FUNC VOID B_GiveTradeInv_Constantino (var C_NPC slf)
 		CreateInvItems (slf, ItPl_Mushroom_01, 3); 
 		CreateInvItems (slf, ItPl_Mushroom_02, 2); 
 		CreateInvItems (slf, ItMi_Quartz, 2); 
-		CreateInvItems (slf, ItAt_SkeletonBone, 1); 
+		CreateInvItems (slf, ItAt_SkeletonBone, 1);
 
-		CreateInvItems (slf, ItWr_Astronomy_Mis, 1);
-		
+		CreateInvItems (slf, ItAt_ShadowHorn, 1);
+
 		Constantino_ItemsGiven_Chapter_3 = TRUE;
 	};
 	if ((Kapitel >= 4) 
 	&& (Constantino_ItemsGiven_Chapter_4 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 400);
-		CreateInvItems (slf, ItMi_Flask, 20);
+		CreateInvItems (slf, ItMi_Flask, 25);
 
 		CreateInvItems (slf, ItPl_Temp_Herb, 3); 
 		CreateInvItems (slf, ItPl_Perm_Herb, 1); 
@@ -79,7 +86,11 @@ FUNC VOID B_GiveTradeInv_Constantino (var C_NPC slf)
 		CreateInvItems (slf, ItPl_Dex_Herb_01, 2); 
 		CreateInvItems (slf, ItAt_GoblinBone, 2); 
 		CreateInvItems (slf, ItAt_SkeletonBone, 1); 
-		CreateInvItems (slf, ItAt_Wing, 2); 
+		CreateInvItems (slf, ItAt_Wing, 2);
+
+		CreateInvItems (slf, ItAt_ShadowHorn, 2);
+		CreateInvItems (slf, ItAt_WolfFur, 1);
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 6);
 
 		Constantino_ItemsGiven_Chapter_4 = TRUE;
 	};
@@ -87,7 +98,7 @@ FUNC VOID B_GiveTradeInv_Constantino (var C_NPC slf)
 	&& (Constantino_ItemsGiven_Chapter_5 == FALSE))
 	{
 		CreateInvItems (slf, ItMi_Gold, 500);
-		CreateInvItems (slf, ItMi_Flask, 20);
+		CreateInvItems (slf, ItMi_Flask, 25);
 		
 		CreateInvItems (slf, ItPl_Temp_Herb, 4); 
 		CreateInvItems (slf, ItPl_Perm_Herb, 2); 
@@ -99,8 +110,8 @@ FUNC VOID B_GiveTradeInv_Constantino (var C_NPC slf)
 		CreateInvItems (slf, ItPl_Mana_Herb_01, 9); 
 		CreateInvItems (slf, ItPl_Mana_Herb_02, 6); 
 		CreateInvItems (slf, ItPl_Mana_Herb_03, 3); 
-		CreateInvItems (slf, ItPl_Speed_Herb_01, 2); 
-		
+		CreateInvItems (slf, ItPl_Speed_Herb_01, 2);
+
 		Constantino_ItemsGiven_Chapter_5 = TRUE;
 	};
 };

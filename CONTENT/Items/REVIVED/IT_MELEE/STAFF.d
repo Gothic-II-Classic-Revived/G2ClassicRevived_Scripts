@@ -17,12 +17,12 @@ const int	REV_Value_2H_Staff_03				=	2500;
 const int	REV_Damage_2H_Staff_Novice_01		=	30;
 const int	REV_Condition_2H_Staff_Novice_01	=	30;
 const int	REV_Range_2H_Staff_Novice_01		=	130;
-const int	REV_Value_2H_Staff_Novice_01		=	1200;
+const int	REV_Value_2H_Staff_Novice_01		=	800;
 //******************************************************************//
 const int	REV_Damage_2H_Staff_Novice_02		=	30;
 const int	REV_Condition_2H_Staff_Novice_02	=	30;
 const int	REV_Range_2H_Staff_Novice_02		=	130;
-const int	REV_Value_2H_Staff_Novice_02		=	1200;
+const int	REV_Value_2H_Staff_Novice_02		=	800;
 //******************************************************************//
 //******************************************************************//
 const int	REV_Damage_2H_Staff_Yberion			=	65;
@@ -39,12 +39,12 @@ const int	REV_Value_2H_Staff_Judge			=	150;
 const int	REV_Damage_2H_MageStaff_Normal_01		=	50;
 const int	REV_Condition_2H_MageStaff_Normal_01	=	50;
 const int	REV_Range_2H_MageStaff_Normal_01		=	140;
-const int	REV_Value_2H_MageStaff_Normal_01		=	1500;
+const int	REV_Value_2H_MageStaff_Normal_01		=	1200;
 //******************************************************************//
 const int	REV_Damage_2H_MageStaff_Normal_02		=	50;
 const int	REV_Condition_2H_MageStaff_Normal_02	=	50;
 const int	REV_Range_2H_MageStaff_Normal_02		=	140;
-const int	REV_Value_2H_MageStaff_Normal_02		=	2000;
+const int	REV_Value_2H_MageStaff_Normal_02		=	1500;
 //******************************************************************//
 const int	REV_Damage_2H_MageStaff_Normal_03		=	50;
 const int	REV_Condition_2H_MageStaff_Normal_03	=	50;
@@ -55,12 +55,12 @@ const int	REV_Value_2H_MageStaff_Normal_03		=	2000;
 const int	REV_Damage_2H_MageStaff_Ball_01			=	70;
 const int	REV_Condition_2H_MageStaff_Ball_01		=	70;
 const int	REV_Range_2H_MageStaff_Ball_01			=	140;
-const int	REV_Value_2H_MageStaff_Ball_01			=	1500;
+const int	REV_Value_2H_MageStaff_Ball_01			=	1200;
 //******************************************************************//
 const int	REV_Damage_2H_MageStaff_Ball_02			=	70;
 const int	REV_Condition_2H_MageStaff_Ball_02		=	70;
 const int	REV_Range_2H_MageStaff_Ball_02			=	140;
-const int	REV_Value_2H_MageStaff_Ball_02			=	2000;
+const int	REV_Value_2H_MageStaff_Ball_02			=	1500;
 //******************************************************************//
 const int	REV_Damage_2H_MageStaff_Ball_03			=	70;
 const int	REV_Condition_2H_MageStaff_Ball_03		=	70;
@@ -71,12 +71,12 @@ const int	REV_Value_2H_MageStaff_Ball_03			=	2000;
 const int	REV_Damage_2H_MageStaff_Good_01			=	100;
 const int	REV_Condition_2H_MageStaff_Good_01		=	100;
 const int	REV_Range_2H_MageStaff_Good_01			=	140;
-const int	REV_Value_2H_MageStaff_Good_01			=	1500;
+const int	REV_Value_2H_MageStaff_Good_01			=	1200;
 //******************************************************************//
 const int	REV_Damage_2H_MageStaff_Good_02			=	100;
 const int	REV_Condition_2H_MageStaff_Good_02		=	100;
 const int	REV_Range_2H_MageStaff_Good_02			=	140;
-const int	REV_Value_2H_MageStaff_Good_02			=	2000;
+const int	REV_Value_2H_MageStaff_Good_02			=	1500;
 //******************************************************************//
 const int	REV_Damage_2H_MageStaff_Good_03			=	100;
 const int	REV_Condition_2H_MageStaff_Good_03		=	100;
@@ -97,13 +97,13 @@ const int	REV_Value_2H_MageStaff_Blades_02		=	2000;
 const int	REV_Damage_2H_MageStaff_Blades_03		=	150;
 const int	REV_Condition_2H_MageStaff_Blades_03	=	200;
 const int	REV_Range_2H_MageStaff_Blades_03		=	140;
-const int	REV_Value_2H_MageStaff_Blades_03		=	2000;
+const int	REV_Value_2H_MageStaff_Blades_03		=	2500;
 //******************************************************************//
 //******************************************************************//
 const int	REV_Damage_2H_MageStaff_Great_01		=	200;
 const int	REV_Condition_2H_MageStaff_Great_01		=	200;
 const int	REV_Range_2H_MageStaff_Great_01			=	140;
-const int	REV_Value_2H_MageStaff_Great_01			=	2000;
+const int	REV_Value_2H_MageStaff_Great_01			=	3000;
 
 //******************************************************************//
 

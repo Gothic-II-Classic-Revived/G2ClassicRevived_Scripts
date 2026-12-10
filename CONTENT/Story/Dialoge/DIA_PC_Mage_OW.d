@@ -723,5 +723,26 @@ func void DIA_MiltenOW_PICKPOCKET_BACK()
 	Info_ClearChoices (DIA_MiltenOW_PICKPOCKET);
 };
 
+// Castle potions
+instance DIA_MiltenOW_Trade (C_INFO)
+{
+	npc			= PC_Mage_OW;
+	nr			= 888;
+	condition	= DIA_MiltenOW_Trade_Condition;
+	information	= DIA_MiltenOW_Trade_Info;
+	permanent	= TRUE;
+	trade		= TRUE;
+	description	= "Got a few potions to spare?";
+};
 
+func int DIA_MiltenOW_Trade_Condition()
+{
+	return ((Kapitel >= 2) && Npc_KnowsInfo (other, DIA_MiltenOW_Hello));
+};
 
+func void DIA_MiltenOW_Trade_Info()
+{
+	AI_Output (other, self, "DIA_Milten_DI_TRADE_15_00"); //Got a few potions to spare?
+	B_GiveTradeInv (self);
+	AI_Output (self, other, "DIA_Milten_DI_TRADE_03_01"); //While supplies last.
+};

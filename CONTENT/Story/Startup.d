@@ -23,6 +23,7 @@ func void INIT_GLOBAL()
 	AreaMusic_Init();
 	REV_RestoreCraftStatus();
 	B_UpdateGuildRecruitmentLog();
+	B_UpdateMonasteryQuestLog();
 	B_UpdateCoragonSilverLog();
 	B_UpdateAcrobaticsOverlay(hero);
 };
@@ -2280,8 +2281,29 @@ func void STARTUP_SURFACE ()
 
 
 // ------  OLDWORLD.zen ------
+var int OldWorld_BooksPlaced;
+
 FUNC VOID INIT_OLDWORLD ()
 {
+	// Place the books once, including in saves that have already visited this world.
+	if (OldWorld_BooksPlaced == FALSE)
+	{
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_KDW_03,			"NC_KDW02_IN");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_KDW_04,			"NC_KDW06_IN");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_KDW_05,			"OW_TREASURE_STONEHENGE");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_BELIAR_03,			"FP_ITEM_XARDASALTERTURM_02");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_PSI_01,			"PSI_HUT_3_WAIT");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_PSI_02,			"PSI_LABOR_BASEMENT_1");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_PSI_03,			"PSI_TEMPLE_ROOMS_05");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_PSI_04,			"WP_PSITEMPLE_IDOL_007");
+		Wld_InsertItem	(ITWR_REVIVED_BESTIARY_SWAMPSHARK,		"PATH_TAKE_HERB_03");
+		Wld_InsertItem	(ITWR_REVIVED_BESTIARY_GOLEM,			"OW_PATH_127");
+		Wld_InsertItem	(ITWR_REVIVED_BESTIARY_FIRELIZARD,		"SPAWN_ROAM_OW_WARAN_RUIN_004");
+		Wld_InsertItem	(ITWR_REVIVED_ARTOFFIGHTING,			"FORTRESS_ENTRANCE_002_HUT_009");
+		Wld_InsertItem	(ITWR_REVIVED_WORDSOFGODS_03,			"OW_PATH_ABYSS_TO_YARD_000");
+		OldWorld_BooksPlaced = TRUE;
+	};
+
 	// ------ INIT WORLD ------
 		INIT_SUB_OLDCAMP();
 		INIT_SUB_NEWCAMP();
@@ -2343,9 +2365,9 @@ func void STARTUP_NewWorld_Part_City_01()
 	// ------------------------------
 	
 	//ITEMS Türme
-	Wld_InsertItem (ItMw_Zweihaender1,"FP_CITY_WEAPON_01");//
-	Wld_InsertItem (ItMw_Schwert,"FP_CITY_WEAPON_02");//
-	Wld_InsertItem (ItMw_Zweihaender2,"FP_CITY_WEAPON_03");//
+	Wld_InsertItem (ITMW_REVIVED_2H_SWORD_LIGHT_01,"FP_CITY_WEAPON_01");//
+	Wld_InsertItem (ITMW_REVIVED_1H_SWORD_LONG_01,"FP_CITY_WEAPON_02");//
+	Wld_InsertItem (ITMW_REVIVED_2H_SWORD_01,"FP_CITY_WEAPON_03");//
 	Wld_InsertItem (ItMw_Schwert4,"FP_CITY_WEAPON_04");//
 	Wld_InsertItem (ItMw_Kriegshammer2,"FP_CITY_WEAPON_05");//
 	Wld_InsertItem (ItMw_ShortSword5,"FP_CITY_WEAPON_06");//
@@ -4461,8 +4483,26 @@ FUNC VOID STARTUP_NewWorld()
 	//-----Addon Talent Goldhacken---------
 	Hero_HackChance = 10;
 };
+var int NewWorld_BooksPlaced;
+
 FUNC VOID INIT_NewWorld()
 {
+	// Place the books once, including in saves that have already visited this world.
+	if (NewWorld_BooksPlaced == FALSE)
+	{
+		Wld_InsertItem	(ITWR_REVIVED_ALCHEMY_03,				"NW_SAGITTA_CAVE_IN_01");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_KDW_01,			"NW_CITY_MERCHANT_TEMPLE_IN");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_KDW_02,			"NW_TROLLAREA_RUINS_CAVE_14");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_BELIAR_02,			"FP_ITEM_XARDAS_09");
+		Wld_InsertItem	(ITWR_REVIVED_POWERFULART,				"NW_XARDAS_TOWER_SECRET_CAVE_04");
+		Wld_InsertItem	(ITWR_REVIVED_BLOODFLIES,				"NW_SAGITTA_MOREMONSTER_03");
+		Wld_InsertItem	(ITWR_REVIVED_BESTIARY_BLACKTROLL,		"FP_ITEM_TROLLAREA_STPLATE_13");
+		Wld_InsertItem	(ITWR_REVIVED_BESTIARY_MANTIS,			"NW_TROLLAREA_RUINS_30");
+		Wld_InsertItem	(ITWR_REVIVED_WORDSOFGODS_02,			"NW_BIGFARM_CHAPEL_003");
+		Wld_InsertItem	(ITWR_REVIVED_CRYPT,					"EVT_CRYPT_ROOM_02_SPAWN_04");
+		NewWorld_BooksPlaced = TRUE;
+	};
+
 	B_InitMonsterAttitudes ();
 	B_InitGuildAttitudes();
 	B_InitNpcGlobals ();
@@ -4485,6 +4525,8 @@ FUNC VOID INIT_NewWorld()
 		};
 	};
 	
+	B_UpdateThievesGuildLog();
+
 	// ------ INITS der Unter-Parts ------ 
 	INIT_SUB_NewWorld_Part_City_01();
 	INIT_SUB_NewWorld_Part_Farm_01();
@@ -4636,8 +4678,17 @@ FUNC VOID STARTUP_FREEMINE ()
 	Wld_InsertNpc				(IceMinecrawler		, "FP_ROAM_CRAWLER_34");
 };
 
+var int FreeMine_BooksPlaced;
+
 FUNC VOID INIT_FREEMINE ()	
 {
+	// Place the books once, including in saves that have already visited this world.
+	if (FreeMine_BooksPlaced == FALSE)
+	{
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_KDW_06,			"FM_72");
+		FreeMine_BooksPlaced = TRUE;
+	};
+
 	//-------- Attitüden initialisieren --------
     B_InitMonsterAttitudes ();
 	B_InitGuildAttitudes();
@@ -4700,8 +4751,18 @@ FUNC VOID STARTUP_ORCGRAVEYARD ()
 	Wld_InsertNpc		(OrcElite_Roam,			"GRYD_055");
 };
 
+var int OrcGraveyard_BooksPlaced;
+
 FUNC VOID INIT_ORCGRAVEYARD ()
 {
+	// Place the books once, including in saves that have already visited this world.
+	if (OrcGraveyard_BooksPlaced == FALSE)
+	{
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_BELIAR_04,			"GRYD_065");
+		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_PSI_05,			"GRYD_034");
+		OrcGraveyard_BooksPlaced = TRUE;
+	};
+
 	Wld_SetMobRoutine 	(00,00, "FIREPLACE", 1);
 
 	//-------- Attitüden initialisieren --------

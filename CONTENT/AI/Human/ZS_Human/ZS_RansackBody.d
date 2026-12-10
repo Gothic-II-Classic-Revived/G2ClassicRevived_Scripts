@@ -32,11 +32,13 @@ func void ZS_RansackBody_End ()
 	AI_PlayAni (self, "T_PLUNDER");
 	
 	// ------ Besitz-Items nehmen ------
-	if (Npc_HasItems(other, ITMW_REVIVED_2H_HAMMER_HOLY) > 0)
+	var int hammer;
+	hammer = C_GetSacredHammer(other);
+	if (hammer != 0)
 	&& (Hlp_GetInstanceID(self) == Hlp_GetInstanceID(Garwig))
 	{
-		CreateInvItems		(self, ITMW_REVIVED_2H_HAMMER_HOLY, 1);
-		Npc_RemoveInvItems	(other,ITMW_REVIVED_2H_HAMMER_HOLY, 1);	
+		CreateInvItems		(self, hammer, 1);
+		Npc_RemoveInvItems(other, hammer, 1);
 	};
 	
 	if (Npc_HasItems(other, ITMW_REVIVED_2H_SWORD_ROD) > 0)

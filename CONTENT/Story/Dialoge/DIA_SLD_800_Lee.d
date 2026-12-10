@@ -628,9 +628,7 @@ FUNC VOID DIA_Lee_JoinNOW_Info()
 						
 			Snd_Play ("LEVELUP"); 
 	
-			KDF_Aufnahme = LOG_OBSOLETE;
 			SLD_Aufnahme = LOG_SUCCESS;
-			MIL_Aufnahme = LOG_OBSOLETE;
 			B_GivePlayerXP (XP_BecomeMercenary);
 			
 			AI_Output (self, other, "DIA_Lee_JoinNOW_04_15"); //I'm glad to have you with us.

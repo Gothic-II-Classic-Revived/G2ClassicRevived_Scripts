@@ -235,7 +235,7 @@ FUNC VOID Use_Bookstand_Kreise_04_S1()
 					Doc_PrintLine	( nDocID,  0, "");				
 					
 					Doc_PrintLine	( nDocID,  0, "Awaken Golem");
-					Doc_PrintLine	( nDocID,  0, "Heart of a Stone Golem");
+					Doc_PrintLine	( nDocID,  0, "Heart of a Golem");
 					Doc_PrintLine	( nDocID,  0, "");
 					
 					Doc_PrintLine	( nDocID,  0, "Destroy Undead");

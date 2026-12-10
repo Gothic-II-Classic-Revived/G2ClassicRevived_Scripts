@@ -352,6 +352,12 @@ func void DIA_Canthar_TRADE_Info ()
 	AI_Output (other, self, "DIA_Canthar_TRADE_15_00"); //Show me your wares!
 	
 	B_GiveTradeInv (self);
+	if (Canthar_StallStockGiven == FALSE)
+	&& ((Sarah_KickedOut == TRUE) || (Canthar_KilledSarah == TRUE)
+		|| ((MIS_Canthars_KomproBrief == LOG_SUCCESS) && (Npc_KnowsInfo (other, DIA_Canthar_Success) || Npc_IsDead (Sarah))))
+	{
+		B_GiveTradeInv_Canthar (self);
+	};
 	
 	AI_Output (self, other, "DIA_Canthar_TRADE_09_01"); //Take your pick.
 	
@@ -526,7 +532,8 @@ func void DIA_Canthar_SARAHERLEDIGT_Info ()
 			MIS_Canthars_KomproBrief = LOG_SUCCESS;
 			B_CheckLog ();
 			B_GivePlayerXP (XP_Ambient);
-			Npc_ExchangeRoutine	(self,"MARKTSTAND"); 
+			Npc_ExchangeRoutine	(self,"MARKTSTAND");
+			B_GiveTradeInv_Canthar (self);
 	};
 	AI_StopProcessInfos (self);
 };
@@ -556,30 +563,14 @@ func void DIA_Canthar_Success_Info ()
 	AI_Output (self, other, "DIA_Canthar_Success_09_00"); //Well done. Sarah is where she belongs.
 	AI_Output (self, other, "DIA_Canthar_Success_09_01"); //I have taken over her goods, so if you need a weapon, come to me.
 	
-	if (Kapitel == 1)
-	{
-		CreateInvItems (self,ItMw_ShortSword3 , 1); 
-		CreateInvItems (self,ItMw_ShortSword4 , 1);
-		CreateInvItems (self,ItMw_ShortSword5 , 1);
-		CreateInvItems (self,ItMw_Kriegshammer1, 1); 
-		
-		CreateInvItems (self, ItMw_1h_Vlk_Sword, 1); 
-		CreateInvItems (self, ItMw_1h_Nov_Mace, 1); 
-	};
-	if (Kapitel == 2)
-	{
-		CreateInvItems (self,ItMw_Stabkeule , 1);
-		CreateInvItems (self,ItMw_Steinbrecher, 1); 
-		CreateInvItems (self,ItMw_Schwert2 , 1); 
-		CreateInvItems (self,ItMw_Bartaxt , 1); 
-	};
-	
+	B_GiveTradeInv_Canthar (self);
+
 	if (Canthar_Gefallen == FALSE)
 	{
 		AI_Output (other, self, "DIA_Canthar_Success_15_02"); //You were going to give me a weapon.
 		AI_Output (self, other, "DIA_Canthar_Success_09_03"); //Correct. Here, this weapon is a masterpiece of the blacksmith's art.
 				
-		B_GiveInvItems (self, other, ItMW_Schiffsaxt,1);
+		B_GiveInvItems (self, other, ItMw_Schiffsaxt,1);
 	};
 	B_GivePlayerXP (XP_Canthars_KomproBrief);
 };

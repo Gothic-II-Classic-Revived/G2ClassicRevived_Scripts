@@ -30,6 +30,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 	var C_NPC Trd_Gorax;		Trd_Gorax		= Hlp_GetNpc (KDF_508_Gorax);
 	var C_NPC Trd_Orlan;		Trd_Orlan		= Hlp_GetNpc (OUT_970_ORLAN);
 	var C_NPC Trd_Bennet;		Trd_Bennet		= Hlp_GetNpc (SLD_809_Bennet);
+	var C_NPC Trd_Hodges;		Trd_Hodges		= Hlp_GetNpc (BAU_908_Hodges);
 	var C_NPC Trd_Bennet_DI;	Trd_Bennet_DI	= Hlp_GetNpc (SLD_809_Bennet_DI);
 	var C_NPC Trd_Elena;		Trd_Elena		= Hlp_GetNpc (BAU_911_Elena);
 	var C_NPC Trd_Sagitta;		Trd_Sagitta		= Hlp_GetNpc (OUT_890_SAGITTA);
@@ -37,6 +38,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 	var C_NPC Trd_Rethon;		Trd_Rethon		= Hlp_GetNpc (DJG_709_Rethon);
 	var C_NPC Trd_Rosi;			Trd_Rosi		= Hlp_GetNpc (BAU_936_Rosi);
 	var C_NPC Trd_Ignaz;		Trd_Ignaz		= Hlp_GetNpc (VLK_498_Ignaz);
+	var C_NPC Trd_Milten_OW;	Trd_Milten_OW	= Hlp_GetNpc (PC_Mage_OW);
 	var C_NPC Trd_Milten_DI;	Trd_Milten_DI	= Hlp_GetNpc (PC_Mage_DI);
 	var C_NPC Trd_Vatras_DI;	Trd_Vatras_DI	= Hlp_GetNpc (KDW_439_Vatras_DI);
 	var C_NPC Trd_Diego_DI;		Trd_Diego_DI	= Hlp_GetNpc (PC_Thief_DI);
@@ -63,6 +65,8 @@ func void B_GiveTradeInv (var C_NPC slf)
 	B_ClearRuneInv (slf);
 	
 	if (slf.aivar[AIV_ChapterInv] <= Kapitel)
+	&& (!Npc_IsInState (slf, ZS_Dead))
+	&& (!Npc_IsInState (slf, ZS_Unconscious))
 	{
 		//GOTHIC 2		
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Engor)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Engor		(slf);};
@@ -84,6 +88,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Gorax)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Gorax		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Orlan)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Orlan		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Bennet)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Bennet		(slf);};
+		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Hodges)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Hodges		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Bennet_DI)	{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Bennet_DI	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Elena)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Elena		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Sagitta)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Sagitta		(slf);};
@@ -91,6 +96,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Rethon)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Rethon		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Rosi)			{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Rosi		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Ignaz)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Ignaz		(slf);};
+		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Milten_OW)	{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Milten_OW	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Milten_DI)	{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Milten_DI	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Vatras_DI)	{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Vatras_DI	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Diego_DI)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Diego_DI	(slf);};
@@ -110,9 +116,9 @@ func void B_GiveTradeInv (var C_NPC slf)
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Rupert)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Rupert		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Xardas)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Xardas		(slf);};
 
-		slf.aivar[AIV_ChapterInv] = (Kapitel +1);
-	};		
-	
+		slf.aivar[AIV_ChapterInv] = Kapitel + 1;
+	};
+
 	////////////////////////////////////////////////////////////////////////////////////////////////////
 	//	Handelsware Clearen und Ambientstuff in die Tasche, wenn Trader Unconscious oder Dead
 	////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -141,6 +147,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Gorax)		{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Orlan)		{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Bennet)		{B_ClearDeadTrader	(slf);};
+		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Hodges)		{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Bennet_DI)	{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Elena)		{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Sagitta)		{B_ClearDeadTrader	(slf);};
@@ -148,6 +155,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Rethon)		{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Rosi)			{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Ignaz)		{B_ClearDeadTrader	(slf);};
+		if (Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Milten_OW))	{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Milten_DI)	{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Vatras_DI)	{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Diego_DI)		{B_ClearDeadTrader	(slf);};

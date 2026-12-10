@@ -156,6 +156,7 @@ func int DIA_Hodges_TRADE_Condition ()
 
 func void DIA_Hodges_TRADE_Info ()
 {	
+	B_GiveTradeInv (self);
 	AI_Output (other, self ,"DIA_Hodges_TRADE_15_00"); //Can I buy weapons from you?
 	AI_Output (self, other, "DIA_Hodges_TRADE_03_01"); //I don't have much. We take almost all the swords and axes into Onar's house.
 	

@@ -19,6 +19,14 @@ FUNC VOID B_GiveTradeInv_Martin (var C_NPC slf)
 
 		CreateInvItems (slf, ItMi_Moleratlubric_MIS, 1); 
 		CreateInvItems (slf, ITRI_REVIVED_MP_01, 1); 
+
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_SHORT_01, 2);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_SHORT_03, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_SHORT_05, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_06, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_LONG_01, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_03, 1);
+
 		Martin_ItemsGiven_Chapter_1 = TRUE;
 	};
 	
@@ -45,6 +53,9 @@ FUNC VOID B_GiveTradeInv_Martin (var C_NPC slf)
 		CreateInvItems (slf, ItSc_PalRepelEvil, 1);
 		CreateInvItems (slf, ItSc_PalFullHeal, 2);
 
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_BROAD_01, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_BASTARD_02, 1);
+
 		Martin_ItemsGiven_Chapter_3 = TRUE;
 	};
 
@@ -57,6 +68,10 @@ FUNC VOID B_GiveTradeInv_Martin (var C_NPC slf)
 		CreateInvItems (slf, ItSc_PalDestroyEvil, 1);
 		CreateInvItems (slf, ItSc_PalRepelEvil, 2);
 		CreateInvItems (slf, ItSc_PalFullHeal, 3);
+
+		CreateInvItems (slf, ItMi_Nugget, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_LONG_04, 1);
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_BROAD_03, 1);
 
 		Martin_ItemsGiven_Chapter_4 = TRUE;
 	};
@@ -71,6 +86,9 @@ FUNC VOID B_GiveTradeInv_Martin (var C_NPC slf)
 		CreateInvItems (slf, ItSc_PalRepelEvil, 3);
 		CreateInvItems (slf, ItSc_PalFullHeal, 2);
 	
+
+		CreateInvItems (slf, ITMW_REVIVED_1H_SWORD_ORE_01, 1);
+
 		Martin_ItemsGiven_Chapter_5 = TRUE;
 	};
 };

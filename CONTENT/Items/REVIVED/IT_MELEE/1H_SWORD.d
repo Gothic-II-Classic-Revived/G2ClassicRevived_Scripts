@@ -986,6 +986,7 @@ INSTANCE ITMW_REVIVED_1H_SWORD_BANDIT_01 (C_Item)
 	visual 				=	"ItMw_018_1h_SwordCane_01.3DS";
 
 	description			= 	name;
+	TEXT[1]				= 	"An initial, 'F', is carved into the pommel.";
 	TEXT[2]				= 	NAME_Damage_Edge;				COUNT[2]	= damageTotal;
 	TEXT[3] 			= 	NAME_Dex_needed;				COUNT[3]	= cond_value[2];
 	TEXT[4] 			= 	NAME_OneHanded;

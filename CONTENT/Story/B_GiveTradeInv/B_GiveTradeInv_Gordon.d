@@ -29,6 +29,30 @@ FUNC VOID B_GiveTradeInv_Revived_Gordon (var C_NPC slf)
 		CreateInvItems(slf, ITPL_REVIVED_GRAPES, 20);
 		CreateInvItems(slf, ITPL_REVIVED_RICEPLANT, 20);
 		
+
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_RAW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_COOKED, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_APPLE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_PEAR, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HONEY, 10);
+		CreateInvItems(slf, ITFO_REVIVED_BREAD_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_CHEESE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_TURNIPBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_VINOBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_SOUTHWINE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MAGEWINE, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MONSTERDRINK, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MEAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MEATSTEW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHSOUP, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHXPSOUP, 4);
+		CreateInvItems(slf, ITFO_REVIVED_HERBPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MUSHROOMPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MARMALADE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FRUITSALAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_OLDSTEW, 10);
+
 		Gordon_ItemsGiven_Chapter_1 = TRUE;
 	};
 
@@ -54,6 +78,29 @@ FUNC VOID B_GiveTradeInv_Revived_Gordon (var C_NPC slf)
 		CreateInvItems(slf, ITPL_REVIVED_BERRIES, 20);
 		CreateInvItems(slf, ITPL_REVIVED_GRAPES, 20);
 		CreateInvItems(slf, ITPL_REVIVED_RICEPLANT, 20);
+
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_RAW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_COOKED, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_APPLE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_PEAR, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HONEY, 10);
+		CreateInvItems(slf, ITFO_REVIVED_BREAD_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_CHEESE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_TURNIPBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_VINOBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_SOUTHWINE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MAGEWINE, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MONSTERDRINK, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MEAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MEATSTEW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHSOUP, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHXPSOUP, 4);
+		CreateInvItems(slf, ITFO_REVIVED_HERBPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MUSHROOMPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MARMALADE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FRUITSALAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_OLDSTEW, 10);
 
 		Gordon_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -81,6 +128,29 @@ FUNC VOID B_GiveTradeInv_Revived_Gordon (var C_NPC slf)
 		CreateInvItems(slf, ITPL_REVIVED_GRAPES, 20);
 		CreateInvItems(slf, ITPL_REVIVED_RICEPLANT, 20);
 
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_RAW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_COOKED, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_APPLE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_PEAR, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HONEY, 10);
+		CreateInvItems(slf, ITFO_REVIVED_BREAD_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_CHEESE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_TURNIPBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_VINOBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_SOUTHWINE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MAGEWINE, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MONSTERDRINK, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MEAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MEATSTEW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHSOUP, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHXPSOUP, 4);
+		CreateInvItems(slf, ITFO_REVIVED_HERBPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MUSHROOMPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MARMALADE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FRUITSALAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_OLDSTEW, 10);
+
 		Gordon_ItemsGiven_Chapter_3 = TRUE;
 	};
 
@@ -107,6 +177,30 @@ FUNC VOID B_GiveTradeInv_Revived_Gordon (var C_NPC slf)
 		CreateInvItems(slf, ITPL_REVIVED_GRAPES, 20);
 		CreateInvItems(slf, ITPL_REVIVED_RICEPLANT, 20);
 		
+
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_RAW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_COOKED, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_APPLE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_PEAR, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HONEY, 10);
+		CreateInvItems(slf, ITFO_REVIVED_BREAD_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_CHEESE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_TURNIPBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_VINOBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_SOUTHWINE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MAGEWINE, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MONSTERDRINK, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MEAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MEATSTEW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHSOUP, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHXPSOUP, 4);
+		CreateInvItems(slf, ITFO_REVIVED_HERBPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MUSHROOMPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MARMALADE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FRUITSALAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_OLDSTEW, 10);
+
 		Gordon_ItemsGiven_Chapter_4 = TRUE;
 	};
 
@@ -133,18 +227,29 @@ FUNC VOID B_GiveTradeInv_Revived_Gordon (var C_NPC slf)
 		CreateInvItems(slf, ITPL_REVIVED_GRAPES, 20);
 		CreateInvItems(slf, ITPL_REVIVED_RICEPLANT, 20);
 
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_RAW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_01_COOKED, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HAM_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_APPLE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_PEAR, 10);
+		CreateInvItems(slf, ITFO_REVIVED_HONEY, 10);
+		CreateInvItems(slf, ITFO_REVIVED_BREAD_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_CHEESE_02, 10);
+		CreateInvItems(slf, ITFO_REVIVED_TURNIPBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_VINOBOOZE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_SOUTHWINE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MAGEWINE, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MONSTERDRINK, 4);
+		CreateInvItems(slf, ITFO_REVIVED_MEAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MEATSTEW, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHSOUP, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FISHXPSOUP, 4);
+		CreateInvItems(slf, ITFO_REVIVED_HERBPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MUSHROOMPIE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_MARMALADE, 10);
+		CreateInvItems(slf, ITFO_REVIVED_FRUITSALAD, 10);
+		CreateInvItems(slf, ITFO_REVIVED_OLDSTEW, 10);
+
 		Gordon_ItemsGiven_Chapter_5 = TRUE;
 	};
 };
-
-
-
-
-
-
-
-
-
-
-
-

@@ -177,7 +177,8 @@ INSTANCE DIA_Isgaroth_Trade   (C_INFO)
 };
 FUNC INT DIA_Isgaroth_Trade_Condition()
 {	
-	if Npc_KnowsInfo (other,DIA_Isgaroth_Job)
+	if (Npc_KnowsInfo (other,DIA_Isgaroth_Job))
+	|| (other.guild == GIL_KDF)
 	{
 		return TRUE;
 	};

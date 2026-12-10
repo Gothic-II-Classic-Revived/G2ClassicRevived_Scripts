@@ -431,8 +431,8 @@ func void DIA_Pyrokar_OATH_Info ()
 	AI_Output (self, other, "DIA_Pyrokar_OATH_11_06"); //By speaking the words of the oath, you have entered the pact with the fire.
 	AI_Output (self, other, "DIA_Pyrokar_OATH_11_07"); //Wear this robe as a token of the eternal bond.
 	
-	CreateInvItems 		(hero,ITAR_KDF_L,1);
-	AI_EquipArmor		(hero,ITAR_KDF_L);		
+	CreateInvItems 		(hero,ITAR_REVIVED_KDF_L,1);
+	AI_EquipArmor		(hero,ITAR_REVIVED_KDF_L);
 	
 	other.guild = GIL_KDF;
 	Npc_ExchangeRoutine (Lothar, "START");
@@ -444,8 +444,6 @@ func void DIA_Pyrokar_OATH_Info ()
 	Snd_Play ("LEVELUP"); 
 	
 	KDF_Aufnahme = LOG_SUCCESS;
-	SLD_Aufnahme = LOG_OBSOLETE;
-	MIL_Aufnahme = LOG_OBSOLETE;
 	B_GivePlayerXP (XP_BecomeMage);
 	
 	

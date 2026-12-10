@@ -139,7 +139,11 @@ func void DIA_Rumbold_HALLO_geld ()
 func void DIA_Rumbold_HALLO_geld_ok ()
 {
 	AI_Output (other, self, "DIA_Rumbold_HALLO_geld_ok_15_00"); //Here's your money, and now scram.
-	B_GiveInvItems (other, self, ItMi_Gold, 65);
+	if (!B_GiveInvItems (other, self, ItMi_Gold, 65))
+	{
+		AI_StopProcessInfos (self);
+		return;
+	};
 	AI_Output (self, other, "DIA_Rumbold_HALLO_geld_ok_10_01"); //I don't care who pays for Bengar. Have a nice day. Moron!
 	
 	AI_StopProcessInfos (self);
@@ -178,16 +182,22 @@ func void DIA_Rumbold_HALLO_schwanzeinziehen ()
 	AI_StopProcessInfos (self);
 };
 
-func void DIA_Rumbold_HALLO_ENDAttack ()
+func void B_StartRumboldFight ()
 {
 	AI_StopProcessInfos (self);
-	B_Attack (self, other, AR_KILL, 1);	
-
+	B_Attack (self, hero, AR_KILL, 1);
 	if (Hlp_IsValidNpc (Rick))
-	&& (!C_NpcIsDown (Rick))	
-	{	
-		B_Attack (Rick, other, AR_KILL, 1);	
+	{
+		if (!C_NpcIsDown (Rick))
+		{
+			B_Attack (Rick, hero, AR_KILL, 1);
+		};
 	};
+};
+
+func void DIA_Rumbold_HALLO_ENDAttack ()
+{
+	B_StartRumboldFight ();
 };
 
 // ************************************************************
@@ -223,14 +233,7 @@ func void DIA_Rumbold_FightNow_Info ()
 
 func void DIA_Rumbold_FightNow_ENDAttack ()
 {
-	AI_StopProcessInfos (self);
-	B_Attack (self, other, AR_KILL, 1);	
-
-	if (Hlp_IsValidNpc (Rick))
-	&& (!C_NpcIsDown (Rick))	
-	{	
-		B_Attack (Rick, other, AR_KILL, 1);	
-	};
+	B_StartRumboldFight ();
 };
 
 // ************************************************************
@@ -266,14 +269,7 @@ func void DIA_Rumbold_StillThere_Info ()
 
 func void DIA_Rumbold_StillThere_ENDAttack ()
 {
-	AI_StopProcessInfos (self);
-	B_Attack (self, other, AR_KILL, 1);	
-
-	if (Hlp_IsValidNpc (Rick))
-	&& (!C_NpcIsDown (Rick))	
-	{	
-		B_Attack (Rick, other, AR_KILL, 1);	
-	};
+	B_StartRumboldFight ();
 };
 
 

@@ -37,7 +37,7 @@ PROTOTYPE REVIVED_RING_T1 (C_Item)
 	flags 				=	ITEM_RING;	
 	material 			=	MAT_METAL;
 
-	value 				=	50;
+	value 				=	100;
 
 	visual 				=	"REV_ITRI_NORMAL_01.3DS";
 	wear				= 	WEAR_EFFECT;
@@ -56,7 +56,7 @@ PROTOTYPE REVIVED_RING_T2 (C_Item)
 	flags 				=	ITEM_RING;	
 	material 			=	MAT_METAL;
 
-	value 				=	100;
+	value 				=	200;
 
 	visual 				=	"REV_ITRI_NORMAL_02.3DS";
 	wear				= 	WEAR_EFFECT;
@@ -73,7 +73,7 @@ PROTOTYPE REVIVED_RING_T3 (C_Item)
 	flags 				=	ITEM_RING;	
 	material 			=	MAT_METAL;
 
-	value 				=	150;
+	value 				=	300;
 
 	visual 				=	"REV_ITRI_NORMAL_03.3DS";
 	wear				= 	WEAR_EFFECT;
@@ -90,7 +90,7 @@ PROTOTYPE REVIVED_RING_T4 (C_Item)
 	flags 				=	ITEM_RING;	
 	material 			=	MAT_METAL;
 
-	value 				=	200;
+	value 				=	400;
 
 	visual 				=	"REV_ITRI_NORMAL_04.3DS";
 	wear				= 	WEAR_EFFECT;
@@ -107,7 +107,7 @@ PROTOTYPE REVIVED_RING_T5 (C_Item)
 	flags 				=	ITEM_RING;	
 	material 			=	MAT_METAL;
 
-	value 				=	300;
+	value 				=	500;
 
 	visual 				=	"REV_ITRI_NORMAL_05.3DS";
 	wear				= 	WEAR_EFFECT;

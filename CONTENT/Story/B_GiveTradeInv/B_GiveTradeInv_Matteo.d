@@ -15,13 +15,19 @@ FUNC VOID B_GiveTradeInv_Matteo (var C_NPC slf)
 		CreateInvItems (slf, ItKE_Lockpick, 6);
 		CreateInvItems (slf, ItLsTorch, 6);
 
-		CreateInvItems (slf, ItFo_Bread, 4);
-		CreateInvItems (slf, ItFo_Water, 4);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 4);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 4);
 
 		CreateInvItems (slf, ItMiSwordraw, 1); 
 		CreateInvItems (slf, ItMi_Lute, 1);
 		CreateInvItems (slf, ItMi_Scoop, 1);
 		CreateInvItems (slf, ITMW_REVIVED_2H_PICKAXE, 1);
+
+		CreateInvItems (slf, ITPO_REVIVED_HEALTH_01, 1);
+		CreateInvItems (slf, ITFO_REVIVED_CHEESE_01, 5);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 4);
+		CreateInvItems (slf, ITBE_REVIVED_LEATHER, 1);
+		CreateInvItems (slf, ITMI_REVIVED_LEATHER, 3);
 
 		Matteo_ItemsGiven_Chapter_1 = TRUE;
 	};
@@ -34,8 +40,15 @@ FUNC VOID B_GiveTradeInv_Matteo (var C_NPC slf)
 		CreateInvItems (slf, ItKE_Lockpick, 8);
 		CreateInvItems (slf, ItLsTorch, 6);
 
-		CreateInvItems (slf, ItFo_Bread, 4);
-		CreateInvItems (slf, ItFo_Beer, 4);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 4);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 4);
+
+		CreateInvItems (slf, ItMi_Broom, 2);
+		CreateInvItems (slf, ItPl_Forestberry, 3);
+		CreateInvItems (slf, ITFO_REVIVED_OLDSTEW, 5);
+		CreateInvItems (slf, ITFO_REVIVED_WATER, 4);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 4);
+		CreateInvItems (slf, ITMI_REVIVED_LEATHER, 4);
 
 		Matteo_ItemsGiven_Chapter_2 = TRUE;
 	};
@@ -50,6 +63,12 @@ FUNC VOID B_GiveTradeInv_Matteo (var C_NPC slf)
 
 		CreateInvItems (slf, ItFo_Sausage, 4);
 
+		CreateInvItems (slf, ItPl_Forestberry, 3);
+		CreateInvItems (slf, ITFO_REVIVED_BREAD_01, 2);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 2);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 4);
+		CreateInvItems (slf, ITMI_REVIVED_LEATHER, 5);
+
 		Matteo_ItemsGiven_Chapter_3 = TRUE;
 	};
 	if ((Kapitel >= 4)
@@ -63,6 +82,13 @@ FUNC VOID B_GiveTradeInv_Matteo (var C_NPC slf)
 
 		CreateInvItems (slf, ItFo_Bacon, 4);
 
+		CreateInvItems (slf, ItPl_Mana_Herb_02, 2);
+		CreateInvItems (slf, ItPl_Health_Herb_02, 3);
+		CreateInvItems (slf, ItMi_Lute, 1);
+		CreateInvItems (slf, ItFo_Sausage, 3);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 2);
+		CreateInvItems (slf, ITFO_REVIVED_BEER, 4);
+
 		Matteo_ItemsGiven_Chapter_4 = TRUE;
 	};
 	if ((Kapitel >= 5)
@@ -74,7 +100,12 @@ FUNC VOID B_GiveTradeInv_Matteo (var C_NPC slf)
 		CreateInvItems (slf, ItKE_Lockpick, 15);
 		CreateInvItems (slf, ItLsTorch, 10);
 
-		CreateInvItems (slf, ItFo_Wine, 3);
+		CreateInvItems (slf, ITFO_REVIVED_WINE, 3);
+
+		CreateInvItems (slf, ItPl_Health_Herb_02, 2);
+		CreateInvItems (slf, ItMi_Lute, 1);
+		CreateInvItems (slf, ItFo_Bacon, 1);
+		CreateInvItems (slf, ITFO_REVIVED_FISHSOUP, 1);
 
 		Matteo_ItemsGiven_Chapter_5 = TRUE;
 	};

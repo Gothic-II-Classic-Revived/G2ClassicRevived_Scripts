@@ -762,13 +762,13 @@ INSTANCE ItSe_Golemchest_Mis	(C_Item)
 	TEXT[5]				= 	NAME_Value;	COUNT[5]	= value;
 };
 
-FUNC VOID Use_GolemChest ()
+func void Use_GolemChest ()
 {
-		CreateInvItems (hero, ItMi_Gold ,50);
-		Print (PRINT_FoundGold50);
-		Print (PRINT_FoundRing);
-		CreateInvItems (hero, ItRi_Prot_Total_02,1);
-		Snd_Play ("Geldbeutel");
+	CreateInvItems (hero, ItMi_Gold, 50);
+	Print (PRINT_FoundGold50);
+	Print (PRINT_FoundRing);
+	CreateInvItems (hero, ITRI_REVIVED_PROT_TOTAL_02, 1);
+	Snd_Play ("Geldbeutel");
 };
 
 //////////////////////////////////////////////////////////////////////////////

@@ -1062,16 +1062,8 @@ func void DIA_Andre_DGRunning_Info ()
 	{
 		AI_Output (self, other, "DIA_Andre_DGRunning_08_01"); //You can forget the business. I have sent a few men down into the sewers.
 		AI_Output (self, other, "DIA_Andre_DGRunning_08_02"); //The thieves' guild is now merely a sad chapter in the history of this city.
-		MIS_Andre_GuildOfThieves = LOG_OBSOLETE;
-		
-		if (MIS_CassiaKelche == LOG_RUNNING)
-		{
-			MIS_CassiaKelche = LOG_OBSOLETE;
-		};
-		if (MIS_RamirezSextant == LOG_RUNNING)
-		{
-			MIS_RamirezSextant = LOG_OBSOLETE;
-		};
+		MIS_Andre_GuildOfThieves = LOG_FAILED;
+		B_UpdateThievesGuildLog();
 		return;
 	};
 	
@@ -1127,11 +1119,6 @@ func void DIA_Andre_DGRunning_Success()
 	DG_gefunden = TRUE;
 	MIS_Andre_GuildOfThieves = LOG_SUCCESS;
 	B_GivePlayerXP (XP_GuildOfThievesPlatt);
-	
-	if (MIS_CassiaKelche == LOG_RUNNING)
-	{
-		MIS_CassiaKelche = LOG_OBSOLETE;
-	};
 	
 	if (other.guild == GIL_NONE)
 	{
@@ -1243,8 +1230,6 @@ func void DIA_Andre_JOIN_Yes()
 	B_GiveInvItems (self,other, ITAR_REVIVED_MIL_L,1);
 	AI_Output (self, other, "DIA_Andre_JOIN_Yes_08_03"); //Wear it with pride and dignity.
 	
-	SLD_Aufnahme = LOG_OBSOLETE;
-	KDF_Aufnahme = LOG_OBSOLETE;
 	MIL_Aufnahme = LOG_SUCCESS;
 	B_GivePlayerXP (XP_BecomeMiliz);
 	

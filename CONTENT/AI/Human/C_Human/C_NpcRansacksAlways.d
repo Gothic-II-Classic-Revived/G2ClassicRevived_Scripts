@@ -8,7 +8,7 @@
 func int C_NpcRansacksAlways (var C_Npc slf)
 {
 	if (Hlp_GetInstanceID(slf) == Hlp_GetInstanceID(Garwig))
-	&& (Npc_HasItems(other, ITMW_REVIVED_2H_HAMMER_HOLY) > 0)
+	&& (C_GetSacredHammer(other) > 0)
 	{
 		return TRUE;
 	};
