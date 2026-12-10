@@ -40,6 +40,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 	var C_NPC Trd_Ignaz;		Trd_Ignaz		= Hlp_GetNpc (VLK_498_Ignaz);
 	var C_NPC Trd_Milten_OW;	Trd_Milten_OW	= Hlp_GetNpc (PC_Mage_OW);
 	var C_NPC Trd_Milten_DI;	Trd_Milten_DI	= Hlp_GetNpc (PC_Mage_DI);
+	var C_NPC Trd_Vatras;		Trd_Vatras		= Hlp_GetNpc (KDW_439_Vatras);
 	var C_NPC Trd_Vatras_DI;	Trd_Vatras_DI	= Hlp_GetNpc (KDW_439_Vatras_DI);
 	var C_NPC Trd_Diego_DI;		Trd_Diego_DI	= Hlp_GetNpc (PC_Thief_DI);
 	var C_NPC Trd_Tandor;		Trd_Tandor		= Hlp_GetNpc (PAL_260_Tandor);
@@ -98,6 +99,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Ignaz)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Ignaz		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Milten_OW)	{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Milten_OW	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Milten_DI)	{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Milten_DI	(slf);};
+		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Vatras)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Vatras		(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Vatras_DI)	{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Vatras_DI	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Diego_DI)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Diego_DI	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Tandor)		{B_ClearJunkTradeInv (slf); B_GiveTradeInv_Tandor		(slf);};
@@ -157,6 +159,7 @@ func void B_GiveTradeInv (var C_NPC slf)
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Ignaz)		{B_ClearDeadTrader	(slf);};
 		if (Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Milten_OW))	{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Milten_DI)	{B_ClearDeadTrader	(slf);};
+		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Vatras)		{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Vatras_DI)	{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Diego_DI)		{B_ClearDeadTrader	(slf);};
 		if  Hlp_GetInstanceID (slf) == Hlp_GetInstanceID (Trd_Tandor)		{B_ClearDeadTrader	(slf);};

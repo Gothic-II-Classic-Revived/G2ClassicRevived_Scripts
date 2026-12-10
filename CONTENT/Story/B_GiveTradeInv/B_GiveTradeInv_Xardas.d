@@ -17,6 +17,9 @@ FUNC VOID B_GiveTradeInv_Xardas (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Aquamarine, 2);
 		CreateInvItems (slf, ItAt_SkeletonBone, 2);
 
+		CreateInvItems (slf, ITWR_REVIVED_CIRCLE_KDF_01, 1);
+		CreateInvItems (slf, ITWR_REVIVED_BESTIARY_GOLEM, 1);
+
 		Xardas_ItemsGiven_Chapter_1 = TRUE;
 	};
 
@@ -38,6 +41,9 @@ FUNC VOID B_GiveTradeInv_Xardas (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Pitch, 6);
 		CreateInvItems (slf, ItMi_Coal, 6);
 
+		CreateInvItems (slf, ITWR_REVIVED_CIRCLE_PSI_01, 1);
+		CreateInvItems (slf, ITWR_REVIVED_ALCHEMY_03, 1);
+
 		Xardas_ItemsGiven_Chapter_2 = TRUE;
 	};
 
@@ -52,6 +58,9 @@ FUNC VOID B_GiveTradeInv_Xardas (var C_NPC slf)
 		CreateInvItems (slf, ItMi_Quartz, 13);
 		CreateInvItems (slf, ItMi_Rockcrystal, 10);
 		CreateInvItems (slf, ItMi_DarkPearl, 5);
+
+		CreateInvItems (slf, ITWR_REVIVED_TRUEPOWER, 1);
+		CreateInvItems (slf, ITWR_REVIVED_CIRCLE_KDW_03, 1);
 
 		Xardas_ItemsGiven_Chapter_3 = TRUE;
 	};

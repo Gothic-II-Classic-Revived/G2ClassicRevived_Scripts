@@ -31,9 +31,8 @@ instance OUT_890_SAGITTA (Npc_Default)
 
 FUNC VOID Rtn_Start_980 ()
 {	
-	TA_Sit_Throne	(08,00,23,00,"NW_SAGITTA_CAVE_IN_02");	 
-    TA_Potion_Alchemy	(23,00,08,00,"NW_SAGITTA_CAVE_IN_03");
+	TA_Sit_Throne		(08,00,12,00,"NW_SAGITTA_CAVE_IN_02");
+    TA_Read_Bookstand	(12,00,18,00,"NW_SAGITTA_CAVE_IN_01B");
+    TA_Potion_Alchemy	(18,00,22,00,"NW_SAGITTA_CAVE_IN_03");
+	TA_Sit_Throne		(22,00,08,00,"NW_SAGITTA_CAVE_IN_02");
 };
-
-
-

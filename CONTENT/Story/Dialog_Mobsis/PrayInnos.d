@@ -346,6 +346,89 @@ func VOID PC_PrayInnos_Pray_BigPay ()
 };
 
 //*******************************************************
+//	Paladin sword offering
+//*******************************************************
+const int Gold_PaladinSwordOffering = 500;
+const int XP_PaladinSwordOffering = 1000;
+
+FUNC INT PC_PrayInnos_PaladinSwordReserve ()
+{
+	if (hero.guild == GIL_PAL)
+	&& (Npc_HasItems (hero,ITMW_REVIVED_1H_SWORD_PALADIN_03) == 0)
+	&& (Npc_HasItems (hero,ITMW_REVIVED_2H_SWORD_PALADIN_03) == 0)
+	{
+		return 1;
+	};
+
+	return 0;
+};
+
+FUNC INT PC_PrayInnos_RemoveOfferedSwords (var int sword, var int reserve)
+{
+	var int amount;
+	amount = Npc_HasItems (hero,sword);
+	if (amount <= reserve)
+	{
+		return 0;
+	};
+
+	Npc_RemoveInvItems (hero,sword,amount - reserve);
+	return (amount - Npc_HasItems (hero,sword));
+};
+
+INSTANCE PC_PrayInnos_OfferPaladinSwords (C_Info)
+{
+	npc				= PC_Hero;
+	nr				= 4;
+	condition		= PC_PrayInnos_OfferPaladinSwords_Condition;
+	information		= PC_PrayInnos_OfferPaladinSwords_Info;
+	permanent		= TRUE;
+	description		= "Offer all eligible paladin swords.";
+};
+
+FUNC INT PC_PrayInnos_OfferPaladinSwords_Condition ()
+{
+	if (PLAYER_MOBSI_PRODUCTION == MOBSI_PRAYSHRINE)
+	&& (ShrineIsObsessed == FALSE)
+	{
+		var int reserve;
+		reserve = PC_PrayInnos_PaladinSwordReserve ();
+
+		if (Npc_HasItems (hero,ITMW_REVIVED_1H_SWORD_PALADIN_01) > reserve)
+		|| (Npc_HasItems (hero,ITMW_REVIVED_2H_SWORD_PALADIN_01) > reserve)
+		|| (Npc_HasItems (hero,ITMW_REVIVED_1H_SWORD_PALADIN_02) > reserve)
+		|| (Npc_HasItems (hero,ITMW_REVIVED_2H_SWORD_PALADIN_02) > reserve)
+		{
+			return TRUE;
+		};
+	};
+
+	return FALSE;
+};
+
+FUNC VOID PC_PrayInnos_OfferPaladinSwords_Info ()
+{
+	var int reserve;
+	reserve = PC_PrayInnos_PaladinSwordReserve ();
+
+	var int regularSwords;
+	regularSwords = PC_PrayInnos_RemoveOfferedSwords (ITMW_REVIVED_1H_SWORD_PALADIN_01,reserve)
+				  + PC_PrayInnos_RemoveOfferedSwords (ITMW_REVIVED_2H_SWORD_PALADIN_01,reserve);
+
+	var int blessedSwords;
+	blessedSwords = PC_PrayInnos_RemoveOfferedSwords (ITMW_REVIVED_1H_SWORD_PALADIN_02,reserve)
+				  + PC_PrayInnos_RemoveOfferedSwords (ITMW_REVIVED_2H_SWORD_PALADIN_02,reserve);
+
+	var int rewardUnits;
+	rewardUnits = regularSwords + 2 * blessedSwords;
+	if (rewardUnits > 0)
+	{
+		B_PlayerFindItem (ItMi_Gold,rewardUnits * Gold_PaladinSwordOffering);
+		B_GivePlayerXP (rewardUnits * XP_PaladinSwordOffering);
+	};
+};
+
+//*******************************************************
 //	SchwertWeihe
 //*******************************************************
 INSTANCE PC_PrayInnos_BlessSword (C_Info)

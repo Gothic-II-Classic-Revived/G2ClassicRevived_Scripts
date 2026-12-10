@@ -398,6 +398,8 @@ FUNC VOID B_ENTER_NEWWORLD_Kapitel_4 ()
 		Wld_InsertNpc	(OrcWarrior_Roam, "NW_TROLLAREA_PLANE_06");
  		Wld_InsertNpc 	(DragonSnapper, 	"NW_GREATPEASANT_TO_PASS");
 		Wld_InsertNpc 	(Troll, 		"NW_TROLLAREA_RUINS_41");
+
+		Wld_InsertNpc 	(Troll_Black, 		"NW_CASTLEMINE_TROLL_08");
 	
 		//***********GILDENABHÄNGIG*****************************************
 		//AntiPaladine für den Paladin 

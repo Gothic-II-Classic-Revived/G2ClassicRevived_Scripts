@@ -1000,7 +1000,7 @@ instance DIA_Xardas_Trade (C_INFO)
 	information	= DIA_Xardas_Trade_Info;
 	permanent	= TRUE;
 	trade		= TRUE;
-	description	= "Show me your wares.";
+	description	= "I'm seeking ancient knowledge.";
 };
 
 func int DIA_Xardas_Trade_Condition()
@@ -1010,7 +1010,7 @@ func int DIA_Xardas_Trade_Condition()
 
 func void DIA_Xardas_Trade_Info()
 {
-	AI_Output (other, self, "DIA_Zuris_WAREZ_15_00"); //Show me your wares.
+	AI_Output (other, self, "DIA_XARDAS_TRADE_15_01"); //I'm seeking ancient knowledge.
 	B_GiveTradeInv (self);
 };
 

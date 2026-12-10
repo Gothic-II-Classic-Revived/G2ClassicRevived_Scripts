@@ -333,6 +333,7 @@ FUNC VOID DIA_Pedro_AUFNAHME_YES()
 	
 	CreateInvItems 		(self,ItKe_Innos_MIS,1);
 	B_GiveInvItems 		(self, hero, ItKe_Innos_MIS,1); 
+	B_PlaceSacredHammer ();
 	
 	CreateInvItems 		(other,ITAR_NOV_L,1);
 	AI_EquipArmor		(other,ITAR_NOV_L);		   

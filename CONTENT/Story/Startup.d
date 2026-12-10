@@ -3502,6 +3502,9 @@ FUNC VOID STARTUP_NewWorld_Part_GreatPeasant_01 ()
 	Wld_InsertNpc 	(Giant_Bug, 			"NW_TAVERNE_TROLLAREA_MONSTER_03_01M1");
 	Wld_InsertNpc 	(Giant_Bug, 			"NW_TAVERNE_TROLLAREA_MONSTER_03_01M1");
 
+	Wld_InsertNpc 	(Giant_Bug, 			"NW_TAVERNE_TROLLAREA_MONSTER_02_02");
+	Wld_InsertNpc 	(Giant_Bug, 			"NW_TAVERNE_TROLLAREA_MONSTER_02_02");
+
 	Wld_InsertNpc 	(Wolf, 			"NW_SAGITTA_MOREMONSTER_01");
 	Wld_InsertNpc 	(Wolf, 			"NW_SAGITTA_MOREMONSTER_01");
 	Wld_InsertNpc 	(Wolf, 			"NW_SAGITTA_MOREMONSTER_01");
@@ -4483,26 +4486,9 @@ FUNC VOID STARTUP_NewWorld()
 	//-----Addon Talent Goldhacken---------
 	Hero_HackChance = 10;
 };
-var int NewWorld_BooksPlaced;
 
 FUNC VOID INIT_NewWorld()
 {
-	// Place the books once, including in saves that have already visited this world.
-	if (NewWorld_BooksPlaced == FALSE)
-	{
-		Wld_InsertItem	(ITWR_REVIVED_ALCHEMY_03,				"NW_SAGITTA_CAVE_IN_01");
-		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_KDW_01,			"NW_CITY_MERCHANT_TEMPLE_IN");
-		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_KDW_02,			"NW_TROLLAREA_RUINS_CAVE_14");
-		Wld_InsertItem	(ITWR_REVIVED_CIRCLE_BELIAR_02,			"FP_ITEM_XARDAS_09");
-		Wld_InsertItem	(ITWR_REVIVED_POWERFULART,				"NW_XARDAS_TOWER_SECRET_CAVE_04");
-		Wld_InsertItem	(ITWR_REVIVED_BLOODFLIES,				"NW_SAGITTA_MOREMONSTER_03");
-		Wld_InsertItem	(ITWR_REVIVED_BESTIARY_BLACKTROLL,		"FP_ITEM_TROLLAREA_STPLATE_13");
-		Wld_InsertItem	(ITWR_REVIVED_BESTIARY_MANTIS,			"NW_TROLLAREA_RUINS_30");
-		Wld_InsertItem	(ITWR_REVIVED_WORDSOFGODS_02,			"NW_BIGFARM_CHAPEL_003");
-		Wld_InsertItem	(ITWR_REVIVED_CRYPT,					"EVT_CRYPT_ROOM_02_SPAWN_04");
-		NewWorld_BooksPlaced = TRUE;
-	};
-
 	B_InitMonsterAttitudes ();
 	B_InitGuildAttitudes();
 	B_InitNpcGlobals ();

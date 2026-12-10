@@ -201,6 +201,16 @@ FUNC VOID UseItWrFokusbuch()
 				};	  
 };
 
+FUNC VOID Use_BookstandRevived_SPECIAL1_S1()
+{
+	var C_NPC her; 	her = Hlp_GetNpc(PC_Hero);
+
+	if  (Hlp_GetInstanceID(self) == Hlp_GetInstanceID(her))
+	{
+		UseItWrFokusbuch ();
+	};
+};
+
 FUNC VOID UseItWrCryptbuch()
 {  
 	var int			nDocID;	

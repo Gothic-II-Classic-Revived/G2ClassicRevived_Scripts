@@ -77,6 +77,7 @@ FUNC VOID B_GiveTradeInv_Bosper (var C_NPC slf)
 		CreateInvItems (slf, ITMI_REVIVED_LEATHER, 6);
 		CreateInvItems (slf, ItMiSwordraw, 8);
 		CreateInvItems (slf, ItAt_LurkerClaw, 2);
+		CreateInvItems (slf, ITWR_REVIVED_BESTIARY_FIRELIZARD, 1);
 
 		Bosper_ItemsGiven_Chapter_3 = TRUE;
 	};

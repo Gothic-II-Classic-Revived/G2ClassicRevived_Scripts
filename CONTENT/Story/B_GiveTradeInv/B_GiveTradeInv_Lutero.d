@@ -68,6 +68,7 @@ FUNC VOID B_GiveTradeInv_Lutero (var C_NPC slf)
 		CreateInvItems (slf, ItLsTorch, 10);
 		CreateInvItems (slf, ItSc_Charm, 3);
 		CreateInvItems (slf, ItAt_CrawlerMandibles, 1);
+		CreateInvItems (slf, ITWR_REVIVED_MYRTANAPOETRY, 1);
 
 		Lutero_ItemsGiven_Chapter_3 = TRUE;
 	};

@@ -224,6 +224,7 @@ FUNC VOID DIA_MiltenNW_KAP3_Entry_Info()
 		
 		CreateInvItems (self,ItKe_Innos_Mis,1);
 		B_GiveInvItems (self,other,ItKe_Innos_Mis,1); 
+		B_PlaceSacredHammer ();
 	
 		MiltenNW_GivesMonasteryKey = TRUE;
 	}
@@ -268,6 +269,7 @@ FUNC VOID DIA_MiltenNW_KAP3_Entry_Permit ()
 	
 	CreateInvItems (self,ItKe_Innos_Mis,1);
 	B_GiveInvItems (self,other,ItKe_Innos_Mis,1); 
+	B_PlaceSacredHammer ();
 	B_GiveInvItems (self,other,ItWr_PermissionToWearInnosEye_MIS,1);
 	
 	MiltenNW_GivesMonasteryKey = TRUE;

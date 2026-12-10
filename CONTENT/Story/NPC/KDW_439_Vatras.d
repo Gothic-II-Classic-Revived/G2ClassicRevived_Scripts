@@ -23,13 +23,6 @@ instance KDW_439_Vatras (Npc_Default)
 	// ------ Equippte Waffen ------
 	EquipItem	(self, ITMW_REVIVED_2H_MAGESTAFF_GOOD_02);
 	
-	// ------ Inventory ------
-	CreateInvItems 		(self, ItSc_LightHeal,2);
-	CreateInvItems 		(self, ItSc_Zap,2);
-	CreateInvItems 		(self, ItSc_Icebolt,2);
-	CreateInvItems 		(self, ItSc_Light,2);
-	CreateInvItems 		(self, ItSc_TrfScavenger,1);	
-		
 	// ------ visuals ------																			
 	B_SetNpcFullVisual (self, MALE, "Hum_Head_Psionic", Face_B_Vatras, Body_B_Hum_Naked, Body_Black, Teeth_Rotten, ITAR_REVIVED_KDW_M);	
 	Mdl_SetModelFatness	(self,0);

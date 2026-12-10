@@ -1829,4 +1829,33 @@ func void DIA_Addon_Vatras_PISSOFFFOREVVER_Info ()
 	AI_StopProcessInfos (self);
 };
 
+// ************************************************************
+// 			  				TRADE
+// ************************************************************
+instance DIA_Vatras_TRADE (C_INFO)
+{
+	npc			= KDW_439_Vatras;
+	nr			= 888;
+	condition	= DIA_Vatras_TRADE_Condition;
+	information	= DIA_Vatras_TRADE_Info;
+	permanent	= TRUE;
+	trade		= TRUE;
+	description	= "I'm seeking ancient knowledge.";
+};
 
+func int DIA_Vatras_TRADE_Condition ()
+{
+	if (CurrentLevel == NEWWORLD_ZEN)
+	&& (Npc_KnowsInfo (other, DIA_Vatras_GREET))
+	&& (VatrasPissedOffForever == FALSE)
+	&& (Vatras_IsOnBoard != LOG_SUCCESS)
+	{
+		return TRUE;
+	};
+};
+
+func void DIA_Vatras_TRADE_Info ()
+{
+	AI_Output (other, self, "DIA_XARDAS_TRADE_15_01"); //I'm seeking ancient knowledge.
+	B_GiveTradeInv (self);
+};
