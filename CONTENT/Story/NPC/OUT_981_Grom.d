@@ -9,7 +9,7 @@ INSTANCE OUT_981_GROM (Npc_Default)
 	npctype		= NPCTYPE_MAIN;
 	
 	// ------ Attribute ------
-	B_SetAttributesForLevel(self, 10);	
+	B_SetAttributesForLevel(self, 20);	
 		
 	// ------ Kampf-Taktik ------
 	fight_tactic		= FAI_HUMAN_NORMAL;

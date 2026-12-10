@@ -21,7 +21,7 @@ PROTOTYPE Mst_Default_Psionic(C_Npc)
 	damagetype 						=	DAM_EDGE;
 
 	//----- Kampf-Taktik ----
-	fight_tactic	=	FAI_HUMAN_STRONG;
+	fight_tactic	=	FAI_ZOMBIE;
 
 	//----- Senses & Ranges ----
 	senses			= 	SENSE_HEAR | SENSE_SEE | SENSE_SMELL;
@@ -76,6 +76,7 @@ INSTANCE Skeleton_Templar	(Mst_Default_Psionic)
 	name						=	"Undead Templar";
 
 	B_SetMonsterAttributesForLevel(self, 30);
+	fight_tactic	=	FAI_HUMAN_STRONG;
 
 	Mdl_SetVisual		(self,	"HumanS.mds");
 	//Mdl_ApplyOverlayMds 	(self,	"humans_skeleton.mds"); //FIXME s.Skeleton.

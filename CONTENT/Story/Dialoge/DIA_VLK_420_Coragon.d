@@ -169,6 +169,7 @@ func void DIA_Coragon_Bestohlen_Info ()
 	AI_Output (self ,other,"DIA_ADDON_NEW_Coragon_Add_09_11"); //I went to see the militia about it - but they couldn't find a thing, of course. They prefer to get plastered on free beer.
 	
 	MIS_Coragon_Silber = LOG_RUNNING;
+	B_UpdateCoragonSilverLog();
 };
 
 
@@ -221,16 +222,16 @@ func void DIA_Coragon_BringSilber_Info ()
 {
 	AI_Output (other, self,"DIA_Coragon_Add_15_12"); //I've got your silver.
 	
-	if B_GiveInvItems (other, self, ItMi_CoragonsSilber, 8)
+	if (!B_GiveInvItems(other, self, ItMi_CoragonsSilber, 8))
 	{
-		Npc_RemoveInvItems (self, ItMi_CoragonsSilber,8);
+		return;
 	};
-	
-	AI_Output (self ,other,"DIA_ADDON_NEW_Coragon_Add_09_13"); //Really!
-	B_GivePlayerXP (XP_CoragonsSilber);
-	B_Coragon_Bier();
-	
+	Npc_RemoveInvItems(self, ItMi_CoragonsSilber, 8);
 	MIS_Coragon_Silber = LOG_SUCCESS;
+
+	AI_Output (self ,other,"DIA_ADDON_NEW_Coragon_Add_09_13"); //Really!
+	B_GivePlayerXP(XP_CoragonsSilber);
+	B_Coragon_Bier();
 };
 
 // *********************************************************

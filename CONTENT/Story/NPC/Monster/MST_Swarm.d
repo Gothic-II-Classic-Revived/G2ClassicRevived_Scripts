@@ -34,6 +34,7 @@ PROTOTYPE Mst_Default_Swarm(C_Npc)
 	aivar[AIV_MM_FollowTime]	= FOLLOWTIME_SHORT;
 	aivar[AIV_MM_FollowInWater] = TRUE;
 	aivar[AIV_MaxDistToWp]			= 700;
+	aivar[AIV_OriginalFightTactic]	= FAI_BLOODFLY;
 	aivar[AIV_MM_Packhunter]	= FALSE;
 	
 	//----- Daily Routine ----	

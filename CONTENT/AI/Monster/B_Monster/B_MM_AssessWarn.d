@@ -6,100 +6,114 @@
 // b) Rudeltiere (FRIENDLY zueinander) reagieren auf warn
 // ******************************************************
 
-func void B_MM_AssessWarn ()
+func void B_MM_ConsiderPreyWarning(var C_NPC prey)
 {
-	// ----
-	// ORCS
-	// ----
-	
-	// ------ Orcs reagieren NUR hier auf warns (unten nur Monster) ------
+	// Predators already defending themselves keep their opponent.
 	if (self.guild > GIL_SEPERATOR_ORC)
-	{
-		if (Npc_IsInState(self, ZS_MM_Attack))
-		{
-			return;
-		};
-		
-		if (Wld_GetGuildAttitude(self.guild, other.guild) == ATT_FRIENDLY)
-		{
-			Npc_ClearAIQueue	(self);
-			Npc_SetTarget		(self, victim);
-			B_ClearPerceptions	(self);
-			AI_StartState		(self, ZS_MM_Attack, 0, "");
-			return;
-		};
-		
-		return;
-	};
-	
-	// ---------------
-	// ab hier MONSTER
-	// ---------------
-		
-	// EXIT IF...
-	
-	// ------ warns von Humans ignorieren ------
-	if (other.guild < GIL_SEPERATOR_HUM)
+	|| (prey.guild < GIL_SEPERATOR_HUM)
+	|| (self.aivar[AIV_MM_PRIORITY] != PRIO_EAT)
+	|| (!C_MM_CanEngage(self, prey))
 	{
 		return;
 	};
-	
-	// ------- Monster sollen sich zu Tode stürzen, etc. ------
-	if (Npc_GetHeightToNpc(self, other) > PERC_DIST_HEIGHT)
+	if (!C_PredatorFoundPrey(self, prey))
+	|| (Npc_GetDistToNpc(self, prey) > self.senses_range)
+	|| (!Npc_CanSeeNpcFreeLOS(self, prey))
 	{
 		return;
 	};
-		
-	
-	// FUNC
-	
-	// ------ Im ZS_MM_Attack interessieren mich nur die warns von Fress-Opfern ------
-	if (Npc_IsInState(self, ZS_MM_Attack))
+
+	// Repeated warnings from the same prey must not interrupt its pursuer.
+	var int hasTarget;
+	hasTarget = Npc_GetTarget(self);
+	if (hasTarget && C_MM_CanReachTarget(self, other))
 	{
 		if (C_PredatorFoundPrey(self, other))
-		&& (self.aivar[AIV_MM_PRIORITY] == PRIO_EAT)
+		&& (Npc_GetDistToNpc(self, prey) >= Npc_GetDistToNpc(self, other))
 		{
-			Npc_ClearAIQueue (self);
-			Npc_SetTarget (self, other); //Beute ist neues target
-		}
-		else //target bleibt gleich
-		{
-			other = Hlp_GetNpc(self.aivar[AIV_LASTTARGET]);	//other wird wieder auf alten Wert gesetzt
+			return;
 		};
-				
+	};
+
+	Npc_ClearAIQueue(self);
+	Npc_SetTarget(self, prey);
+	Npc_GetTarget(self);
+	self.aivar[AIV_LASTTARGET] = Hlp_GetInstanceID(prey);
+	self.aivar[AIV_HitByOtherNpc] = 0;
+	B_MM_ResetPursuit(self);
+};
+
+func void B_MM_AssessWarn ()
+{
+	if (!Hlp_IsValidNpc(other))
+	{
 		return;
 	};
-	
-	// ------ Rudelkollege hat warn gesendet ------
-	if (self.guild == other.guild)
-	&& (self.aivar[AIV_MM_Packhunter] == TRUE)
+	var int height;
+	height = Npc_GetHeightToNpc(self, other);
+	if (C_NpcIsDown(other) || (height > PERC_DIST_HEIGHT) || (height < -PERC_DIST_HEIGHT))
 	{
-		// ------ Sonderfall: Wolf ------
-		if (self.guild == GIL_WOLF)
-		&& (victim.guild == GIL_WOLF)
-		&& (Npc_IsPlayer(victim))
+		return;
+	};
+
+	if (Npc_IsInState(self, ZS_MM_Attack))
+	{
+		B_MM_ConsiderPreyWarning(other);
+		return;
+	};
+
+	if (!C_MM_CanEngage(self, victim))
+	{
+		return;
+	};
+
+	if (Wld_GetGuildAttitude(self.guild, victim.guild) == ATT_FRIENDLY)
+	{
+		return;
+	};
+
+	if (self.guild > GIL_SEPERATOR_ORC)
+	{
+		if (Wld_GetGuildAttitude(self.guild, other.guild) != ATT_FRIENDLY)
+		|| (C_MM_OrcToleratesUluMulu(self, victim))
 		{
 			return;
 		};
-		
-		// ------ warn aus Attack gesendet ------
-		if (Npc_IsInState(other, ZS_MM_Attack))
+	}
+	else
+	{
+		if (self.guild != other.guild)
+		|| (self.aivar[AIV_MM_Packhunter] != TRUE)
+		|| (!C_MM_CanAssistAlly(self, other))
 		{
-			Npc_ClearAIQueue	(self);
-			Npc_SetTarget		(self, victim);
-			B_ClearPerceptions	(self);
-			AI_StartState		(self, ZS_MM_Attack, 0, "");
 			return;
 		};
-		
-		// ------ warn aus ThreatenEnemy gesendet ------
+
 		if (Npc_IsInState(other, ZS_MM_ThreatenEnemy))
 		{
-			AI_SetWalkmode	(self, NPC_RUN);
-			AI_GotoNpc 		(self, victim);		//gehe zum Opfer. PERC_ASSESSENEMY schaltet dann automatisch in Droh-Range auf warn!
+			// Rally on the packmate before ordinary enemy perception takes over.
+			if (Npc_CanSeeNpcFreeLOS(self, other))
+			{
+				AI_SetWalkmode(self, NPC_RUN);
+				AI_GotoNpc(self, other);
+			};
+			return;
+		};
+
+		if (!Npc_IsInState(other, ZS_MM_Attack))
+		{
 			return;
 		};
 	};
-	
-	return;
+
+	if (Npc_GetDistToNpc(self, victim) > self.senses_range)
+	|| (!Npc_CanSeeNpcFreeLOS(self, victim))
+	{
+		return;
+	};
+
+	Npc_ClearAIQueue(self);
+	Npc_SetTarget(self, victim);
+	B_ClearPerceptions(self);
+	AI_StartState(self, ZS_MM_Attack, 0, "");
 };

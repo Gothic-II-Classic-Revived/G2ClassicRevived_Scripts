@@ -32,6 +32,8 @@ INSTANCE FA_ENEMY_PREHIT_23 (C_FightAI)
 INSTANCE FA_ENEMY_STORMPREHIT_23 (C_FightAI)
 {
 	move[0] = MOVE_WAIT;
+	move[1] = MOVE_WAIT;
+	move[2] = MOVE_JUMPBACK;
 };
 
 
@@ -60,8 +62,12 @@ INSTANCE FA_MY_W_STRAFE_23 (C_FightAI)
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_23 (C_FightAI)
 {
+	// Longer openings give the zombie a slower rhythm.
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_WAIT;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_WAIT;
+	move[3] = MOVE_WAIT;
+	move[4] = MOVE_WAIT_LONGER;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------

@@ -1,6 +1,6 @@
 
 const int	REV_Damage_2H_Hammer_Holy				=	100;
-const int	REV_Condition_2H_Hammer_Holy			=	50;
+const int	REV_Condition_2H_Hammer_Holy			=	30;
 const int	REV_Range_2H_Hammer_Holy				=	120;
 const int	REV_Value_2H_Hammer_Holy				=	3000;
 //******************************************************************//

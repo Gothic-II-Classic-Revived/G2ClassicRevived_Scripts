@@ -10,8 +10,9 @@
 // ------ Gegner attackiert mich ------
 INSTANCE FA_ENEMY_PREHIT_44 (C_FightAI)
 {
- 	move[0] = MOVE_JUMPBACK;
- 	move[1] = MOVE_STRAFE;
+	move[0] = MOVE_JUMPBACK;
+	move[1] = MOVE_STRAFE;
+	move[2] = MOVE_STRAFE;
 };
 
 // ------ Gegner macht Sturmattacke ------
@@ -40,8 +41,10 @@ INSTANCE FA_MY_W_STRAFE_44 (C_FightAI)
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_44 (C_FightAI)
 {
- 	move[0] = MOVE_ATTACK;
- 	move[1] = MOVE_WAIT;
+	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_ATTACK;
+	move[3] = MOVE_STRAFE;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -70,7 +73,9 @@ INSTANCE FA_MY_G_STRAFE_44 (C_FightAI)
 // ------- Ich habe Gegner im Fokus -------
 INSTANCE FA_MY_G_FOCUS_44 (C_FightAI)
 {
- 	move[0] = MOVE_RUN; // --- STANDARDEINTRAG ---
+	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
+	move[2] = MOVE_STRAFE;
 };
 
 

@@ -596,7 +596,7 @@ INSTANCE DIA_Buster_Acrobatics (C_INFO)
 FUNC INT DIA_Buster_Acrobatics_Condition()
 {	
 	if((B_GetNextAcrobaticsLevel(other) > 0)
-	&& (Npc_KnowsInfo(other, DIA_Buster_LeeLeader)))
+	&& (Npc_KnowsInfo(other, DIA_Buster_Teach)))
 	{
 		return TRUE;
 	};

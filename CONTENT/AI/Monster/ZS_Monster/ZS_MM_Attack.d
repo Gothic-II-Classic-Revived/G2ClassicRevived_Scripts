@@ -4,11 +4,39 @@
 // für Monster und Orks
 // ********************
 
-func void B_MM_AssessSurprise()
+// A small distance change can come from animation or integer rounding.
+const int MM_PURSUIT_MIN_PROGRESS = 50; // centimeters per sample
+
+const int MM_PURSUIT_ATTACK = 0;
+const int MM_PURSUIT_WAIT = 1;
+const int MM_PURSUIT_END = 2;
+
+func int C_MM_UsesCombatEquipment(var C_NPC slf)
 {
-	Npc_SetTarget (self, other); //Ziel wechseln
+	return (C_NpcIsMonsterMage(slf)
+		|| (slf.guild == GIL_SKELETON)
+		|| (slf.guild == GIL_SUMMONED_SKELETON)
+		|| (slf.guild > GIL_SEPERATOR_ORC)
+		|| ((slf.guild == GIL_FANATIC) && (Hlp_GetInstanceID(slf) == Hlp_GetInstanceID(Skeleton_Templar))));
 };
 
+func void B_MM_AssessSurprise()
+{
+	// Recheck hostility when the player changes shape during combat.
+	if (!C_MM_CanEngage(self, other))
+	{
+		return;
+	};
+
+	if (Npc_IsPlayer(other))
+	&& (Wld_GetGuildAttitude(self.guild, other.guild) == ATT_HOSTILE)
+	{
+		Npc_ClearAIQueue(self);
+		Npc_SetTarget(self, other);
+		self.aivar[AIV_LASTTARGET] = Hlp_GetInstanceID(other);
+		B_MM_ResetPursuit(self);
+	};
+};
 
 func void ZS_MM_Attack ()
 {												
@@ -23,7 +51,31 @@ func void ZS_MM_Attack ()
 	// ------ lokale Wahrnehmung für verwandelten SC ------
 	Npc_PercEnable (self, PERC_ASSESSSURPRISE , B_MM_AssessSurprise);
 
-	B_ValidateOther();
+	var int hasTarget;
+	hasTarget = B_MM_ValidateTarget();
+
+	B_MM_ResetPursuit(self);
+	self.aivar[AIV_SummonStateTime] = 1;
+	self.aivar[AIV_HitByOtherNpc] = 0;
+	self.aivar[AIV_SelectSpell] = 0;
+	self.aivar[AIV_TAPOSITION] = 0;
+
+	if (C_DragonFight_IsValleyDragon(self))
+	{
+		self.aivar[AIV_DragonSpecialLastSecond] = 0;
+	};
+
+	if ((!hasTarget) || (!Hlp_IsValidNpc(other)))
+	{
+		return;
+	};
+
+	if (C_NpcIsDown(other))
+	{
+		return;
+	};
+
+	self.aivar[AIV_LASTTARGET] = Hlp_GetInstanceID(other);
 
 	// EXIT IF...
 	
@@ -45,22 +97,131 @@ func void ZS_MM_Attack ()
 	// ------ Hilfe anfordern ------
 	Npc_SendPassivePerc	(self, PERC_ASSESSWARN,	other, self); //Opfer,Täter	
 	
-	// ------ init aivars -------
-	self.aivar[AIV_PursuitEnd] = FALSE;
-	self.aivar[AIV_StateTime] = 0;
-	self.aivar[AIV_HitByOtherNpc] = 0;
-	self.aivar[AIV_SelectSpell] = 0; //Für Magier
-	self.aivar[AIV_TAPOSITION] = 0; //für Regeneration
+};
 
-	if (C_DragonFight_IsValleyDragon(self))
+func int C_MM_RejectsPlayerForm()
+{
+	if (self.aivar[AIV_MM_PRIORITY] != PRIO_EAT)
+	|| (Npc_WasInState(self, ZS_Berzerk))
+	|| (!Npc_IsPlayer(other))
+	|| (other.guild <= GIL_SEPERATOR_HUM)
 	{
-		self.aivar[AIV_DragonSpecialLastSecond] = 0;
+		return FALSE;
 	};
+	return (Wld_GetGuildAttitude(self.guild, other.guild) != ATT_HOSTILE);
+};
+
+func int C_MM_AcquireFightTarget()
+{
+	// Keep the actual engine target, including when several NPCs use the same template.
+	var int hasTarget;
+	hasTarget = Npc_GetTarget(self);
+	if (hasTarget && Hlp_IsValidNpc(other))
+	{
+		if ((!C_NpcIsDown(other)) && (!C_MM_RejectsPlayerForm())
+			&& ((!C_MM_IsPartyAlly(self, other)) || Npc_WasInState(self, ZS_Berzerk)))
+		{
+			return TRUE;
+		};
+
+		if (self.aivar[AIV_MM_PRIORITY] == PRIO_EAT)
+		&& (C_WantToEat(self, other))
+		{
+			return FALSE; // The end handler can feed on this corpse.
+		};
+	};
+
+	Npc_ClearAIQueue(self);
+	Npc_PerceiveAll(self);
+	if (!Npc_GetNextTarget(self))
+	{
+		return FALSE;
+	};
+	if (!C_MM_CanEngage(self, other))
+	{
+		return FALSE;
+	};
+	if ((Npc_GetDistToNpc(self, other) >= PERC_DIST_INTERMEDIAT) && (!Npc_IsPlayer(other)))
+	|| (!Npc_CanSeeNpcFreeLOS(self, other))
+	|| (C_MM_OrcToleratesUluMulu(self, other))
+	{
+		return FALSE;
+	};
+
+	B_MM_ResetPursuit(self);
+	return TRUE;
+};
+
+func int B_MM_UpdatePursuit(var int distance)
+{
+	var int stateTime;
+	stateTime = Npc_GetStateTime(self);
+	if (stateTime < self.aivar[AIV_StateTime])
+	{
+		B_MM_ResetPursuit(self);
+	};
+
+	// G2A's warning hold gives a fleeing target time to leave.
+	if (stateTime <= self.aivar[AIV_StateTime])
+	{
+		if (self.aivar[AIV_PursuitEnd] == TRUE)
+		{
+			return MM_PURSUIT_WAIT;
+		};
+		return MM_PURSUIT_ATTACK;
+	};
+
+	var int closing;
+	closing = (distance + MM_PURSUIT_MIN_PROGRESS <= self.aivar[AIV_Dist]);
+	self.aivar[AIV_StateTime] = stateTime;
+	self.aivar[AIV_Dist] = distance;
+
+	var int visible;
+	visible = Npc_CanSeeNpcFreeLOS(self, other);
+	var int targetRunning;
+	targetRunning = (C_BodyStateContains(other, BS_RUN) || C_BodyStateContains(other, BS_JUMP)
+		|| C_BodyStateContains(other, BS_SWIM) || C_BodyStateContains(other, BS_DIVE));
+
+	// Give a path around cover time to work. A target stalled behind a wall does not reset the clock.
+	if (closing || (visible && ((distance <= FIGHT_DIST_MONSTER_ATTACKRANGE) || (!targetRunning))))
+	{
+		self.aivar[AIV_PursuitEnd] = FALSE;
+		self.aivar[AIV_MM_PursuitSince] = stateTime;
+		return MM_PURSUIT_ATTACK;
+	};
+
+	if (self.aivar[AIV_PursuitEnd] == TRUE)
+	{
+		if (!visible)
+		{
+			return MM_PURSUIT_END;
+		};
+
+		AI_TurnToNpc(self, other);
+		return MM_PURSUIT_WAIT;
+	};
+
+	if ((stateTime - self.aivar[AIV_MM_PursuitSince]) > self.aivar[AIV_MM_FollowTime])
+	{
+		Npc_ClearAIQueue(self);
+		AI_StandUp(self);
+		AI_PlayAni(self, "T_WARN");
+		self.aivar[AIV_PursuitEnd] = TRUE;
+		return MM_PURSUIT_WAIT;
+	};
+
+	return MM_PURSUIT_ATTACK;
 };
 
 func int ZS_MM_Attack_Loop ()
 {
-	Npc_GetTarget (self); // other = target
+	if (self.level == 0)
+	{
+		if (B_MM_UpdateSummonTime(self))
+		{
+			return LOOP_END;
+		};
+	};
 
 	if (C_BerzerkAttackExpired(self))
 	{
@@ -90,82 +251,79 @@ func int ZS_MM_Attack_Loop ()
 	// EXIT LOOP IF...
 	
 	// ------ HACK: Orks nicht in die Burg ------
-	if (CurrentLevel == OLDWORLD_ZEN) //Joly: verbessert Performance in anderen Leveln
-	{
-		if (Npc_GetDistToWP (hero, "OC_ORCTARAN_FREE") <= 500) 
-		{
-			Npc_ClearAIQueue(self);
-			AI_StandUp		(self);
-			AI_PlayAni		(self, "T_WARN"); 	//nochmal zum Abschied Drohen
-			self.aivar[AIV_PursuitEnd] = TRUE;
-			return LOOP_END;
-		};
-	};		
-	// ------ Kampfabbruch, wenn zu weit weg ------
-	if (Npc_GetDistToNpc (self, other) > FIGHT_DIST_CANCEL)
+	if (C_MM_OrcAtCastleEntrance(self))
 	{
 		Npc_ClearAIQueue(self);
 		AI_StandUp		(self);
+		AI_PlayAni		(self, "T_WARN");
 		self.aivar[AIV_PursuitEnd] = TRUE;
 		return LOOP_END;
 	};
-	
-	// ------ Gegner wird schon zu lange verfolgt ------
-	if (!C_DragonFight_IsValleyDragon(self))
-	&& (Npc_GetStateTime (self) > self.aivar[AIV_MM_FollowTime])
-	&& (self.aivar[AIV_PursuitEnd] == FALSE)
+	if (self.guild == GIL_SHEEP)
+	{
+		return LOOP_END;
+	};
+
+	if (!C_MM_AcquireFightTarget())
 	{
 		Npc_ClearAIQueue(self);
-		AI_StandUp		(self);
-		self.aivar[AIV_PursuitEnd] = TRUE;
-		self.aivar[AIV_Dist] = Npc_GetDistToNpc(self, other);
-		self.aivar[AIV_StateTime] = Npc_GetStateTime (self);
-			
-		AI_PlayAni		(self, "T_WARN"); 	//nochmal zum Abschied Drohen
+		AI_StandUp(self);
+		return LOOP_END;
 	};
-	
-	// ------ Warten, ob Feind auch wirklich flieht ------
-	if (self.aivar[AIV_PursuitEnd] == TRUE)
+
+	if (Hlp_GetInstanceID(other) != self.aivar[AIV_LASTTARGET])
 	{
-		// ------ weit genug weg ------
-		if (Npc_GetDistToNpc (self, other) > self.senses_range)
-		{
-			return LOOP_END;
-		};
-				
-		// ------ einmal pro Sekunde ------	
-		if (Npc_GetStateTime (self) > self.aivar[AIV_StateTime])
-		{
-			// ------ Feind kommt zurück ODER bleibt stehen ------
-			if (Npc_GetDistToNpc(self, other) < self.aivar[AIV_Dist])
-			|| ( (!C_BodyStateContains(other,BS_RUN)) && (!C_BodyStateContains(other, BS_JUMP)) )
-			{
-				self.aivar[AIV_PursuitEnd] = FALSE;
-				Npc_SetStateTime (self, 0);
-				self.aivar[AIV_StateTime] = 0;
-				// --> und weiter im Text!	
-			}
-			else
-			{
-				AI_TurnToNpc (self, other);
-				self.aivar[AIV_Dist] = Npc_GetDistToNpc(self, other);
-				self.aivar[AIV_StateTime] = Npc_GetStateTime (self);
-			};
-		};
-		
+		Npc_ClearAIQueue(self);
+		B_MM_ResetPursuit(self);
+	};
+	self.aivar[AIV_LASTTARGET] = Hlp_GetInstanceID(other);
+
+	var int distance;
+	distance = Npc_GetDistToNpc(self, other);
+	if (distance > FIGHT_DIST_CANCEL)
+	{
+		Npc_ClearAIQueue(self);
+		AI_StandUp(self);
+		self.aivar[AIV_PursuitEnd] = TRUE;
+		return LOOP_END;
+	};
+
+	// A dialogue can end while the original combat target is still present.
+	if (other.aivar[AIV_INVINCIBLE] == TRUE)
+	{
+		Npc_ClearAIQueue(self);
+		B_MM_ResetPursuit(self);
 		return LOOP_CONTINUE;
 	};
-	
-	// ------ Gegner geht ins Wasser und ich will nicht schwimmen ------
-	if (C_BodyStateContains(other,BS_SWIM) || C_BodyStateContains(other,BS_DIVE))
-	&& (self.aivar[AIV_MM_FollowInWater] == FALSE)
+
+	if (!C_MM_CanReachTarget(self, other))
 	{
 		Npc_ClearAIQueue(self);
-		AI_StandUp		(self);
+		AI_StandUp(self);
 		return LOOP_END;
 	};
-	
-	
+
+	if (!C_DragonFight_IsValleyDragon(self))
+	{
+		if (self.aivar[AIV_PursuitEnd] == TRUE) && (distance > self.senses_range)
+		{
+			return LOOP_END;
+		};
+
+		var int pursuit;
+		pursuit = B_MM_UpdatePursuit(distance);
+		if (pursuit == MM_PURSUIT_END)
+		{
+			Npc_ClearAIQueue(self);
+			AI_StandUp(self);
+			return LOOP_END;
+		};
+		if (pursuit == MM_PURSUIT_WAIT)
+		{
+			return LOOP_CONTINUE;
+		};
+	};
+
 	// LOOP FUNC
 	
 	// ------ Vor Attacke kurz warten (bei Angriff aus Dialog) ------
@@ -181,34 +339,17 @@ func int ZS_MM_Attack_Loop ()
 		return LOOP_CONTINUE;
 	};
 	
-	// ------ Summon Time ------
-	if (self.level == 0)
-	{
-		if (Npc_GetStateTime (self) > self.aivar[AIV_StateTime])
-		{
-			self.aivar[AIV_SummonTime] = (self.aivar[AIV_SummonTime] + 1);
-		
-			self.aivar[AIV_StateTime] = Npc_GetStateTime (self);
-		};
-		
-		if (self.aivar[AIV_SummonTime] >= MONSTER_SUMMON_TIME)
-		{
-			Npc_ChangeAttribute (self, ATR_HITPOINTS, -self.attribute[ATR_HITPOINTS_MAX]);
-		};
-	};
-
-	// ------ Verfolgungstimer resetten ------
-	if ( (!C_BodyStateContains(other,BS_RUN)) && (!C_BodyStateContains(other,BS_JUMP)) )
-	&& (Npc_GetStateTime (self) > 0)
-	&& (!C_DragonFight_IsValleyDragon(self))
-	{
-		Npc_SetStateTime (self, 0);
-		self.aivar[AIV_StateTime] = 0;
-	};
-	
 	// ------ Wenn Max-Entfernung zum WP angegeben ------
 	if (self.aivar[AIV_MaxDistToWp] > 0)
 	{
+		// Pre-existing swarms can have an unset original tactic in saved games.
+		if (self.aivar[AIV_OriginalFightTactic] == 0)
+		&& ((Hlp_GetInstanceID(self) == Hlp_GetInstanceID(Swarm))
+		|| (Hlp_GetInstanceID(self) == Hlp_GetInstanceID(Swarm_Detector)))
+		{
+			self.aivar[AIV_OriginalFightTactic] = FAI_BLOODFLY;
+		};
+
 		if (Npc_GetDistToWP(self, self.wp) > self.aivar[AIV_MaxDistToWp])
 		&& (Npc_GetDistToWP(other, self.wp) > self.aivar[AIV_MaxDistToWp])
 		{
@@ -221,93 +362,66 @@ func int ZS_MM_Attack_Loop ()
 	};
 	
 	// ------ MonsterMage zieht Spruch / Orc zieht Waffe ------
-	if (C_NpcIsMonsterMage(self))
-	|| (self.guild == GIL_SKELETON)
-	|| (self.guild == GIL_SUMMONED_SKELETON)
-	|| (self.guild > GIL_SEPERATOR_ORC)
+	if (C_MM_UsesCombatEquipment(self))
 	{
 		B_CreateAmmo	(self);	//ggf. Muni generieren
 		Npc_ChangeAttribute	(self, ATR_MANA, ATR_MANA_MAX); //immer volles MANA
 		B_SelectWeapon 	(self, other);
 	};
 	
-	// ------ ATTACK ------	
-	if (Hlp_IsValidNpc(other)) 				// wenn target da ist, ist hier auch other valid
-	&& (!C_NpcIsDown(other)) 				// sonst "attackiert" der NPC ein z.B. totes Opfer weiter
+	// Existing Draconians can still carry the shared Orc tactic from a save.
+	if (self.guild == GIL_DRACONIAN)
+	&& (self.fight_tactic == FAI_ORC)
 	{
-		if (other.aivar[AIV_INVINCIBLE] == FALSE) 	// Nur NSCs angreifen, die NICHT im Talk sind
-		{
-			AI_Attack (self); 	//In der Funktion, in der AI_Attack aufgerufen wird DARF KEIN AI_ Befehl VOR AI_Attack kommen, da sonst AI_Attack ignoriert wird
-								//(AI-Attack funktioniert NUR, wenn die AIqueue leer ist!)
-		}
-		else
-		{
-			Npc_ClearAIQueue(self); //killt den letzten AI_Attack-Befehl, verhindert z.B. stumpfes weiterrennen.
-		};
-		
-		self.aivar[AIV_LASTTARGET] = Hlp_GetInstanceID (other);
-		
-		return LOOP_CONTINUE;
-	}
-	else 										// NPC_GetTarget(self) == FALSE, also tot - other hier automatisch gelöscht
-	{
-		// ------ Monster auf der Jagd --> Beute fressen kommt VOR NextTarget ------
-		if (self.aivar[AIV_MM_PRIORITY] == PRIO_EAT)
-		&& (C_WantToEat (self, other))
-		{
-			Npc_ClearAIQueue(self);
-			AI_StandUp		(self);
-			return LOOP_END;
-		};
-		
-		// ------ Monster NICHT auf der Jagd - weitere Feinde Attacken ------
-		Npc_PerceiveAll	(self);					// nötig, da Npc_GetNextTarget() auf der Liste der zuletzt Wahrgenommenen VOBs beruht, und das kann hier schon ne Weile her sein, denn ZS_Attack hat keine aktiven Wahrnehmungen
-		Npc_GetNextTarget (self); 				// wenn True, wird hier target neu ermittelt (NUR die zu denen ich Hostile bin!)
-		
-		// ----- ist neues Ziel gefunden, in Reichweite, nicht down, nicht im Dialog? Dann neues Ziel, sonst End ------
-		if (Hlp_IsValidNpc(other))
-		&& (!C_NpcIsDown(other))
-		&& ( (Npc_GetDistToNpc(self, other) < PERC_DIST_INTERMEDIAT) || (Npc_IsPlayer(other)) ) //Bei Nicht-Player Enemies nur auf 1000m reagieren (sonst ACTIVE_MAX)
-		&& (other.aivar[AIV_INVINCIBLE] == FALSE)
-		{
-			self.aivar[AIV_LASTTARGET] = Hlp_GetInstanceID (other);
-			return LOOP_CONTINUE;
-		}
-		else 									// wenn false, wird other gelöscht!
-		{
-			Npc_ClearAIQueue(self);
-			AI_StandUp		(self);
-			return LOOP_END;
-		};
+		self.fight_tactic = FAI_DRACONIAN;
 	};
+
+	// Old saves may still assign the unarmed novices the armed templar's tactic.
+	if (self.guild == GIL_FANATIC)
+	&& (self.fight_tactic == FAI_HUMAN_STRONG)
+	&& ((Hlp_GetInstanceID(self) == Hlp_GetInstanceID(Zombie_Novice01))
+	|| (Hlp_GetInstanceID(self) == Hlp_GetInstanceID(Zombie_Novice02))
+	|| (Hlp_GetInstanceID(self) == Hlp_GetInstanceID(Zombie_Novice03)))
+	{
+		self.fight_tactic = FAI_ZOMBIE;
+	};
+
+	AI_Attack(self);
+	return LOOP_CONTINUE;
 };
 
 func void ZS_MM_Attack_End ()
 {
+	if (Npc_IsDead(self))
+	{
+		return;
+	};
+
 	if (Npc_WasInState(self, ZS_Berzerk))
 	{
-		other = Hlp_GetNpc(self.aivar[AIV_LASTTARGET]);
+		if (!Npc_GetTarget(self))
+		{
+			other = Hlp_GetNpc(self.aivar[AIV_LASTTARGET]);
+		};
 		B_BerzerkIgnoreIfDown(self, other);
 		self.aivar[AIV_BerzerkStateTime] += Npc_GetStateTime(self);
 		AI_StartState(self, ZS_Berzerk, 0, "");
 		return;
 	};
 
-	// ------ other wieder holen, ist hier auf jeden Fall gelöscht! ------
-	other = Hlp_GetNpc(self.aivar[AIV_LASTTARGET]);
-
 	// ------ MonsterMage steckt Spruch weg / Orc steckt Waffe weg ------
-	if (C_NpcIsMonsterMage(self))
-	|| (self.guild == GIL_SKELETON)
-	|| (self.guild == GIL_SUMMONED_SKELETON)
-	|| (self.guild > GIL_SEPERATOR_ORC)
+	if (C_MM_UsesCombatEquipment(self))
 	{
 		AI_RemoveWeapon (self);
 	};
 			
-	// ------ Beute fressen ------
-	if (Npc_IsDead(other))
-	&& (C_WantToEat (self, other))					
+	// Keep the precise corpse reference; a template ID can refer to any pack member.
+	if (!Npc_GetTarget(self))
+	{
+		return;
+	};
+	if (self.aivar[AIV_MM_PRIORITY] == PRIO_EAT)
+	&& (C_WantToEat(self, other))
 	{
 		Npc_ClearAIQueue(self);
 		AI_StartState 	(self, ZS_MM_EatBody, 0, "");

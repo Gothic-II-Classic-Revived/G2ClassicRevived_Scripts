@@ -87,7 +87,15 @@ INSTANCE Gaans_Snapper	(Mst_Default_DragonSnapper)
 	name	=	"Snorting Snapper";
 
 	//----- Attribute ----
-	B_SetMonsterAttributesForLevel(self, 25);
+	B_SetMonsterAttributesForLevel(self, 20);
+
+	//----- Protections ----
+	protection	[PROT_BLUNT]		=	75;
+	protection	[PROT_EDGE]			=	75;
+	protection	[PROT_POINT]		=	75;
+	protection	[PROT_FIRE]			=	50;
+	protection	[PROT_FLY]			=	50;
+	protection	[PROT_MAGIC]		=	00;
 	
 	B_SetVisuals_DragonSnapperWeak();
 	Npc_SetToFistMode(self);

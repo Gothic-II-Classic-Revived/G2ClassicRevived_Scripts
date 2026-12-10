@@ -90,6 +90,8 @@ func void DIA_Grimbald_HALLO_Was_ja ()
 	AI_Output			(other, self, "DIA_Grimbald_HALLO_Was_ja_15_00"); //OK. I'll help you. You go first.
 	AI_Output			(self, other, "DIA_Grimbald_HALLO_Was_ja_07_01"); //Sure thing. But don't get too close to the black troll back there. He'll rip you to pieces otherwise, got it?
 	AI_Output			(self, other, "DIA_Grimbald_HALLO_Was_ja_07_02"); //And woe betide you if you chicken out.
+	
+	self.aivar[AIV_PARTYMEMBER] = TRUE;
 	B_StartOtherRoutine	(self,"Jagd");
 	AI_StopProcessInfos (self);
 };
@@ -133,6 +135,7 @@ func void DIA_Grimbald_Jagd_Info ()
 	{
 		AI_Output			(self, other, "DIA_Grimbald_Jagd_07_01"); //Mmh. All right. You haven't been much help to me so far, but let's not be too harsh.
 		Grimbald_TeachAnimalTrophy = TRUE;
+		self.aivar[AIV_PARTYMEMBER] = FALSE;
 	}
 	else
 	{

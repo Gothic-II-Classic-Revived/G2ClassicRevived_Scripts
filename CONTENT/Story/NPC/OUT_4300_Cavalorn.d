@@ -11,7 +11,7 @@ instance OUT_4300_CAVALORN (Npc_Default)
 	aivar[AIV_NPCIsRanger] = TRUE;
 
 	// ------ Attribute ------
-	B_SetAttributesForLevel(self, 25);																	
+	B_SetAttributesForLevel(self, 30);																	
 		
 	// ------ Kampf-Taktik ------
 	fight_tactic		= FAI_HUMAN_STRONG;	

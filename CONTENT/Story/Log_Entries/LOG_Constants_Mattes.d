@@ -50,6 +50,7 @@ const string	TOPIC_OV					=   "Get into the Upper Quarter";
 const string	TOPIC_Matteo				=   "Matteo and Gritta.";
 const string	TOPIC_Thorben				=   "The Blessing of the Gods";
 const string	TOPIC_HaradOrk				=   "A Great Challenge";
+const string TOPIC_CoragonSilver = "Coragon's Silver";
 const string	TOPIC_BosperBogen			=   "Bosper's Bow";
 const string	TOPIC_BosperWolf			=   "Furs for Bosper";
 const string	TOPIC_ConstantinoPlants		=   "Herbs for Constantino";

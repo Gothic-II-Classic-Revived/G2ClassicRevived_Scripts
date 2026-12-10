@@ -25,12 +25,16 @@ MOVE_WAIT				200 ms
 INSTANCE FA_ENEMY_PREHIT_8 (C_FightAI)
 {
 	move[0] = MOVE_PARADE;
+	move[1] = MOVE_PARADE;
+	move[2] = MOVE_ATTACK;
 };
 
 // ------ Gegner macht Sturmattacke ------
 INSTANCE FA_ENEMY_STORMPREHIT_8 (C_FightAI)
 {
 	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_PARADE;
 };
 
 
@@ -61,7 +65,9 @@ INSTANCE FA_MY_W_STRAFE_8 (C_FightAI)
 INSTANCE FA_MY_W_FOCUS_8 (C_FightAI)
 {
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_WAIT;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_WAIT;
+	move[3] = MOVE_WAIT_LONGER;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -84,8 +90,10 @@ INSTANCE FA_MY_G_COMBO_8 (C_FightAI)
 // ------ Ich renne auf den Gegner zu (kann Sturmattacke machen) ------
 INSTANCE FA_MY_G_RUNTO_8 (C_FightAI)
 {
-	//move[0] = MOVE_ATTACK; //Sturmattacke
 	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
+	move[2] = MOVE_RUN;
+	move[3] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------

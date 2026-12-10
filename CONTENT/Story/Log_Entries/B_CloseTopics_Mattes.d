@@ -2,6 +2,79 @@
 //  	B_CloseTopics_Mattes ()	(verschiebt Topics in den zugehörigen Log-Ordner bei FAILED oder SUCCESS)	
 // ***************************************************
 	
+func void B_UpdateGuildRecruitmentLog()
+{
+	if (!Hlp_IsValidNpc(hero))
+	{
+		return;
+	};
+
+	// True guild stays the same when the hero transforms or wears a disguise.
+	var int guild;
+	guild = Npc_GetTrueGuild(hero);
+	if (guild != GIL_NONE)
+	{
+		if (guild != GIL_MIL) && (guild != GIL_PAL) && (MIL_Aufnahme != LOG_SUCCESS)
+		{
+			MIL_Aufnahme = LOG_FAILED;
+		};
+		if (guild != GIL_SLD) && (guild != GIL_DJG) && (SLD_Aufnahme != LOG_SUCCESS)
+		{
+			SLD_Aufnahme = LOG_FAILED;
+		};
+		if (guild != GIL_NOV) && (guild != GIL_KDF) && (KDF_Aufnahme != LOG_SUCCESS)
+		{
+			KDF_Aufnahme = LOG_FAILED;
+		};
+	};
+
+	B_CloseTopic(TOPIC_BecomeMIL, MIL_Aufnahme, 0, 2);
+	B_CloseTopic(TOPIC_BecomeSLD, SLD_Aufnahme, 0, 2);
+	B_CloseTopic(TOPIC_BecomeKdF, KDF_Aufnahme, 0, 2);
+
+	if ((KDF_Aufnahme == LOG_FAILED) && (NOV_Aufnahme != TRUE))
+	{
+		Log_SetTopicStatus(Topic_Kloster, LOG_FAILED);
+	}
+	else
+	{
+		B_CloseTopic(Topic_Kloster, 0, NOV_Aufnahme, 2);
+	};
+	if ((SLD_Aufnahme == LOG_FAILED) && (Torlof_GenugStimmen != TRUE))
+	{
+		Log_SetTopicStatus(TOPIC_SLDRespekt, LOG_FAILED);
+	}
+	else
+	{
+		B_CloseTopic(TOPIC_SLDRespekt, 0, Torlof_GenugStimmen, 2);
+	};
+};
+
+var int CoragonSilverJournalStatus;
+
+func void B_UpdateCoragonSilverLog()
+{
+	if (MIS_Coragon_Silber != LOG_RUNNING) && (MIS_Coragon_Silber != LOG_SUCCESS)
+	{
+		return;
+	};
+
+	if (CoragonSilverJournalStatus == 0)
+	{
+		Log_CreateTopic(TOPIC_CoragonSilver, LOG_MISSION);
+		Log_SetTopicStatus(TOPIC_CoragonSilver, LOG_RUNNING);
+		B_LogEntry(TOPIC_CoragonSilver, "Coragon's silver was stolen from his tavern. I should bring back all eight pieces if I find them.");
+		CoragonSilverJournalStatus = LOG_RUNNING;
+	};
+
+	if (MIS_Coragon_Silber == LOG_SUCCESS) && (CoragonSilverJournalStatus != LOG_SUCCESS)
+	{
+		B_LogEntry(TOPIC_CoragonSilver, "I returned all eight pieces of silver to Coragon. He rewarded me with a special beer.");
+		Log_SetTopicStatus(TOPIC_CoragonSilver, LOG_SUCCESS);
+		CoragonSilverJournalStatus = LOG_SUCCESS;
+	};
+};
+
 func void B_CloseTopics_Mattes ()	
 {	
 	//--------Addon----------------------
@@ -71,9 +144,8 @@ func void B_CloseTopics_Mattes ()
 	
 
 	//---------------Aufnahme erste Gilde -------------------------
-	B_CloseTopic	(TOPIC_BecomeMIL,MIL_Aufnahme , 0, 2);
-	B_CloseTopic	(TOPIC_BecomeSLD,SLD_Aufnahme , 0, 2);
-	B_CloseTopic	(TOPIC_BecomeKdF,KDF_Aufnahme , 0, 2);
+	B_UpdateGuildRecruitmentLog();
+	B_UpdateCoragonSilverLog();
 					
 	//--------------- Miliz Missionen  -------------------------				
 	B_CloseTopic	(TOPIC_Peck,MIS_Andre_Peck , 0, 6);
@@ -84,7 +156,6 @@ func void B_CloseTopics_Mattes ()
 	
 	//--------------- KLOSTER  -------------------------				
 	
-	B_CloseTopic	(Topic_Kloster,0 , NOV_Aufnahme, 2);
 	B_CloseTopic	(Topic_Gemeinschaft,MIS_KlosterArbeit , 0, 2);
 	 
 	B_CloseTopic	(Topic_Neorasrezept,MIS_Neorasrezept  , 0, 2);
@@ -110,8 +181,6 @@ func void B_CloseTopics_Mattes ()
  	B_CloseTopic	(Topic_OpolosStudy,MIS_HelpOpolos , 0, 2);
  		
  	//--------------- SÖLDNER  -------------------------				
- 	B_CloseTopic	(TOPIC_BecomeSLD,SLD_Aufnahme , 0, 2);
-	B_CloseTopic	(TOPIC_SLDRespekt,0 , Torlof_GenugStimmen, 2);
 	
 	B_CloseTopic	(TOPIC_TorlofPacht,MIS_Torlof_HolPachtVonSekob , 0, 3);
 	B_CloseTopic	(TOPIC_TorlofMiliz,MIS_Torlof_BengarMilizKlatschen , 0, 3);

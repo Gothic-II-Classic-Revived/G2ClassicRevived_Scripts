@@ -406,7 +406,8 @@ func void DIA_Rod_Wette_Yes()
 		if (other.attribute[ATR_STRENGTH] >= 30)
 		{
 			AI_UnequipWeapons 		(other);
-			AI_EquipBestMeleeWeapon	(other);
+			//AI_EquipBestMeleeWeapon	(other);
+			zDExt_Npc_EquipItem		(other, ITMW_REVIVED_2H_SWORD_ROD);
 			AI_ReadyMeleeWeapon		(other);
 							
 			AI_Output (other, self, "DIA_Rod_Wette_Yes_15_04");//About this strong?!

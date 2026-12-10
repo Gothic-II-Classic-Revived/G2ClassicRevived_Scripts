@@ -36,12 +36,18 @@ MOVE_WAIT				200 ms
 INSTANCE FA_ENEMY_PREHIT_4 (C_FightAI)
 {
 	move[0] = MOVE_PARADE;
+	move[1] = MOVE_PARADE;
+	move[2] = MOVE_PARADE;
+	move[3] = MOVE_STRAFE;
+	move[4] = MOVE_ATTACK;
 };
 
 // ------ Gegner macht Sturmattacke ------
 INSTANCE FA_ENEMY_STORMPREHIT_4 (C_FightAI)
 {
 	move[0] = MOVE_STRAFE;
+	move[1] = MOVE_STRAFE;
+	move[2] = MOVE_JUMPBACK;
 };
 
 
@@ -58,8 +64,9 @@ INSTANCE FA_MY_W_COMBO_4 (C_FightAI)
 // ------ Ich renne auf den Gegner zu ------
 INSTANCE FA_MY_W_RUNTO_4 (C_FightAI)
 {
-	//move[0] = MOVE_WAIT; 	// --- Wait sorgt für besseres Parade-Fenster ---
-	move[0] = MOVE_TURN; 	// --- STANDARDEINTRAG (Stehenbleiben) ---
+	move[0] = MOVE_TURN;
+	move[1] = MOVE_TURN;
+	move[2] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------
@@ -71,15 +78,12 @@ INSTANCE FA_MY_W_STRAFE_4 (C_FightAI)
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_4 (C_FightAI)
 {
-	/*
-	move[0] = MOVE_FRONTATTACK;
+	move[0] = MOVE_ATTACK;
 	move[1] = MOVE_ATTACK;
-	move[2] = MOVE_WAIT;		// --- Wait sorgt für besseres Parade-Fenster --- 
-	*/
-	move[0] = MOVE_MASTERATTACK;
-	move[1] = MOVE_ATTACK;
-    move[2] = MOVE_FRONTATTACK;
-	move[3] = MOVE_JUMPBACK;
+	move[2] = MOVE_FRONTATTACK;
+	move[3] = MOVE_TRIPLEATTACK;
+	move[4] = MOVE_MASTERATTACK;
+	move[5] = MOVE_WAIT;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -103,6 +107,8 @@ INSTANCE FA_MY_G_COMBO_4 (C_FightAI)
 INSTANCE FA_MY_G_RUNTO_4 (C_FightAI)
 {
 	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
+	move[2] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------

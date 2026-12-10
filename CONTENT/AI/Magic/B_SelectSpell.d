@@ -355,7 +355,12 @@ func int B_SelectSpell (var C_NPC slf, var C_NPC oth)
 		
 		if (Npc_GetDistToNpc(slf,oth) > FIGHT_DIST_DRAGON_MAGIC)
 		{
-			B_ReadySpell (slf, SPL_WINDFIST, REV_SPL_COST_DRAGONHEART);
+			// Use the cast animation available on the dragon model.
+			if (Npc_HasItems(slf, ItRu_InstantFireball) == 0)
+			{
+				CreateInvItems(slf, ItRu_InstantFireball, 1);
+			};
+			B_ReadySpell (slf, SPL_InstantFireball, SPL_Cost_InstantFireball);
 			return TRUE;
 		}
 		else
@@ -374,7 +379,12 @@ func int B_SelectSpell (var C_NPC slf, var C_NPC oth)
 		
 		if (Npc_GetDistToNpc(slf,oth) > FIGHT_DIST_DRAGON_MAGIC)
 		{
-			B_ReadySpell (slf, SPL_LargeFireStorm, REV_SPL_COST_DRAGONHEART);
+			// Use the cast animation available on the dragon model.
+			if (Npc_HasItems(slf, ItRu_InstantFireball) == 0)
+			{
+				CreateInvItems(slf, ItRu_InstantFireball, 1);
+			};
+			B_ReadySpell (slf, SPL_InstantFireball, SPL_Cost_InstantFireball);
 			return TRUE;
 		}
 		else

@@ -12,39 +12,34 @@ func void B_MM_AssessBody()
 		return;
 	};
 	
-	// ------- Monster sollen sich zu Tode stürzen, etc. ------
-	if (Npc_GetHeightToNpc(self, other) > PERC_DIST_HEIGHT)
+	if ((self.aivar[AIV_MM_PRIORITY] == PRIO_ATTACK) || !C_WantToEat(self, other))
 	{
 		return;
 	};
-	
-	// ------ Meine Priorität ist nicht fressen, sondern kämpfen ------
-	if (self.aivar[AIV_MM_PRIORITY] == PRIO_ATTACK)
+
+	var int height;
+	height = Npc_GetHeightToNpc(self, other);
+	if ((height < -PERC_DIST_HEIGHT) || (height > PERC_DIST_HEIGHT))
 	{
 		return;
 	};
-	
-	// ------ Der Body schmeckt mir nicht ------
-	if (!C_WantToEat(self,other))					
+
+	// Keep the perceived corpse in other while checking the last opponent.
+	if (Npc_IsInState(self, ZS_MM_Attack))
 	{
-		return;
-	};
-	
-	// ------ ich bin im ZS_Attack ------
-	if (Npc_IsInState (self, ZS_MM_Attack))
-	{
-		var C_NPC stoerenfried; stoerenfried = Hlp_GetNpc(self.aivar[AIV_LASTTARGET]);
-		
-		if (Npc_GetDistToNpc(stoerenfried,other) <= (FIGHT_DIST_MONSTER_ATTACKRANGE)) //other ist hier = BODY
+		var C_NPC opponent;
+		opponent = Hlp_GetNpc(self.aivar[AIV_LASTTARGET]);
+		if (Hlp_IsValidNpc(opponent))
 		{
-			return; 		//erst FUNC ausführen (zum Body gehen) wenn Gegner weit genug von Body weg
+			if (!C_NpcIsDown(opponent))
+			&& (Npc_GetDistToNpc(opponent, other) <= FIGHT_DIST_MONSTER_ATTACKRANGE)
+			{
+				return;
+			};
 		};
 	};
-	
-	// FUNC
-	
-	Npc_ClearAIQueue	(self);
-	B_ClearPerceptions	(self);
-	AI_StartState 		(self, ZS_MM_EatBody, 0, "");
-	return;
+
+	Npc_ClearAIQueue(self);
+	B_ClearPerceptions(self);
+	AI_StartState(self, ZS_MM_EatBody, 0, "");
 };

@@ -2,6 +2,27 @@
 // ZS_MM_Rtn_Summoned
 // ******************
 
+func int B_MM_UpdateSummonTime(var C_NPC slf)
+{
+	// Zero means the save has no previous sample.
+	var int stateTime;
+	stateTime = Npc_GetStateTime(slf) + 1;
+	if (slf.aivar[AIV_SummonStateTime] > 0)
+	&& (stateTime >= slf.aivar[AIV_SummonStateTime])
+	{
+		slf.aivar[AIV_SummonTime] += stateTime - slf.aivar[AIV_SummonStateTime];
+	};
+	slf.aivar[AIV_SummonStateTime] = stateTime;
+	if (slf.aivar[AIV_SummonTime] < MONSTER_SUMMON_TIME)
+	{
+		return FALSE;
+	};
+
+	Npc_ClearAIQueue(slf);
+	Npc_ChangeAttribute(slf, ATR_HITPOINTS, -slf.attribute[ATR_HITPOINTS_MAX]);
+	return TRUE;
+};
+
 func void B_SummonedAssessTalk()
 {
 	Npc_ChangeAttribute (self, ATR_HITPOINTS, -self.attribute[ATR_HITPOINTS_MAX]);
@@ -30,6 +51,7 @@ func void ZS_MM_Rtn_Summoned ()
 	
 	B_SetAttitude (self, ATT_FRIENDLY);
 	self.aivar[AIV_PARTYMEMBER] = TRUE;
+	self.aivar[AIV_SummonStateTime] = 1;
 
 	AI_StandUp (self);
 	AI_SetWalkmode	(self, NPC_RUN);
@@ -39,6 +61,11 @@ func int ZS_MM_Rtn_Summoned_Loop()
 {
 	// ------ beim Spieler bleiben ------
 	B_MM_WispDetect ();
+	if (B_MM_UpdateSummonTime(self))
+	{
+		return LOOP_END;
+	};
+
 	if (Npc_GetDistToNpc (self, hero) > 500)
 	{
 		AI_GotoNpc (self, hero);
@@ -53,15 +80,8 @@ func int ZS_MM_Rtn_Summoned_Loop()
 				AI_TurnToNpc (self, hero);
 			};
 			
-			// ------ Summon Time -------
-			self.aivar[AIV_SummonTime] = (self.aivar[AIV_SummonTime] + Npc_GetStateTime(self)); //weil AI_Goto länger dauern kann
-
-			if (self.aivar[AIV_SummonTime] >= MONSTER_SUMMON_TIME)
-			{
-				 Npc_ChangeAttribute (self, ATR_HITPOINTS, -self.attribute[ATR_HITPOINTS_MAX]);
-			};
-			
 			Npc_SetStateTime (self, 0);
+			self.aivar[AIV_SummonStateTime] = 1;
 		};
 	};
 	

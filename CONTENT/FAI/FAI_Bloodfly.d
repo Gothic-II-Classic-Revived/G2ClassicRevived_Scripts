@@ -61,7 +61,9 @@ INSTANCE FA_MY_W_STRAFE_24 (C_FightAI)
 INSTANCE FA_MY_W_FOCUS_24 (C_FightAI)
 {
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_WAIT;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_STRAFE;
+	move[3] = MOVE_WAIT;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -97,9 +99,11 @@ INSTANCE FA_MY_G_STRAFE_24 (C_FightAI)
 // ------- Ich habe Gegner im Fokus -------
 INSTANCE FA_MY_G_FOCUS_24 (C_FightAI)
 {
-	move[0] = MOVE_RUN; // --- STANDARDEINTRAG ---
-	move[1] = MOVE_STRAFE; 
+	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
 	move[2] = MOVE_STRAFE;
+	move[3] = MOVE_STRAFE;
+	move[4] = MOVE_STRAFE;
 };
 
 

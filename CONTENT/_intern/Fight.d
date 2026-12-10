@@ -21,6 +21,8 @@ CONST INT 	MOVE_WAIT			= 19;
 CONST INT	MOVE_WAIT_LONGER	= 23;		// Achtung: Muss 23 sein, da im Programm noch einige unbenutze Moves zwischen 19 und 22 gibt
 CONST INT	MOVE_WAIT_EXT		= 24;		// Achtung: Muss 24 sein, da im Programm noch einige unbenutze Moves zwischen 19 und 22 gibt
 
+// The engine chooses one move at random from the slots before the first zero.
+// Keep assignments contiguous from slot 0. Repeat moves to increase their weight.
 CONST INT	MAX_MOVE			= 6;	// FightMove-Variationen pro FAI-Funktion
 
 CONST INT 	MAX_FIGHTAI			= 50;	// Anzahl vorhandener Fight-AIs //Konstante NICHT redundant im Programmcode, kann hier beliebig verändert werden

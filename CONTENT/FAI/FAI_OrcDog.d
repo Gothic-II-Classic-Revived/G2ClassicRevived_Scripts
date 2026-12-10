@@ -10,13 +10,10 @@
 // ------ Gegner attackiert mich ------
 INSTANCE FA_ENEMY_PREHIT_13 (C_FightAI)
 {
-	// 0.94b: Orc Dogs always retreat instead of mixing retreat and strafe.
+	// An orc dog usually gives ground, but sometimes holds its position.
 	move[0] = MOVE_JUMPBACK;
 	move[1] = MOVE_JUMPBACK;
-	move[2] = MOVE_JUMPBACK;
-	move[3] = MOVE_JUMPBACK;
-	move[4] = MOVE_JUMPBACK;
-	move[5] = MOVE_JUMPBACK;
+	move[2] = MOVE_WAIT;
 };
 
 // ------ Gegner macht Sturmattacke ------
@@ -33,10 +30,8 @@ INSTANCE FA_ENEMY_STORMPREHIT_13 (C_FightAI)
 // ------ Ich renne auf den Gegner zu ------
 INSTANCE FA_MY_W_RUNTO_13 (C_FightAI)
 {
-	// 0.94b Orc Dog difference.
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_RUN;
-	move[2] = MOVE_RUN;
+	move[1] = MOVE_TURN;
 };
 
 // ------- Ich Strafe gerade ------
@@ -48,13 +43,12 @@ INSTANCE FA_MY_W_STRAFE_13 (C_FightAI)
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_13 (C_FightAI)
 {
-	// 0.94b Orc Dog difference: more waiting, fewer direct attacks than Wolf.
-	move[0] = MOVE_WAIT;
-	move[1] = MOVE_STRAFE;
+	// Give the dog a chance to withdraw and charge again.
+	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_ATTACK;
 	move[2] = MOVE_WAIT;
 	move[3] = MOVE_WAIT;
-	move[4] = MOVE_ATTACK;
-	move[5] = MOVE_ATTACK;
+	move[4] = MOVE_JUMPBACK;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -77,9 +71,9 @@ INSTANCE FA_MY_G_RUNTO_13 (C_FightAI)
 // ------- Ich Strafe gerade ------
 INSTANCE FA_MY_G_STRAFE_13 (C_FightAI)
 {
-	// 0.94b Orc Dog difference.
+	// Close the gap before biting.
 	move[0] = MOVE_TURN;
-	move[1] = MOVE_ATTACK;
+	move[1] = MOVE_RUN;
 };
 
 // ------- Ich habe Gegner im Fokus -------

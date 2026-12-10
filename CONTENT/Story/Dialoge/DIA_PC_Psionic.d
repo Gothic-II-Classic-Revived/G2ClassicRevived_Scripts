@@ -333,7 +333,7 @@ INSTANCE DIA_Lester_Sleep (C_INFO)
 FUNC INT DIA_Lester_Sleep_Condition()
 {
 	if  (Kapitel < 3)
-	&& (Npc_GetDistToWP (self, "NW_XARDAS_TOWER_IN1_31") <= 500)
+	&& (Npc_GetDistToWP (self, "NW_XARDAS_TOWER_IN1_02_000") <= 500)
 	{
 		return TRUE;
 	};

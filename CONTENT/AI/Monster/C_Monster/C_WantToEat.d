@@ -7,8 +7,13 @@
 
 func int C_WantToEat (var C_NPC slf, var C_NPC oth)
 {
-	// ------ ich bin ein Party-Monster ------
-	if (slf.aivar[AIV_PARTYMEMBER] == TRUE)
+	if (!Hlp_IsValidNpc(oth))
+	{
+		return FALSE;
+	};
+
+	if (!Npc_IsDead(oth))
+	|| (slf.aivar[AIV_PARTYMEMBER] == TRUE)
 	{
 		return FALSE;
 	};

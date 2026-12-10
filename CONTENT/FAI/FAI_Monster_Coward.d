@@ -27,7 +27,10 @@ MOVE_WAIT				200 ms
 // ------ Gegner attackiert mich ------
 INSTANCE FA_ENEMY_PREHIT_10 (C_FightAI)
 {
-	move[0] = MOVE_WAIT;
+	// Every user of this tactic can hop back, including young giant rats.
+	move[0] = MOVE_JUMPBACK;
+	move[1] = MOVE_JUMPBACK;
+	move[2] = MOVE_WAIT;
 };
 
 // ------ Gegner macht Sturmattacke ------
@@ -50,37 +53,30 @@ INSTANCE FA_MY_W_COMBO_10 (C_FightAI)
 // ------ Ich renne auf den Gegner zu ------
 INSTANCE FA_MY_W_RUNTO_10 (C_FightAI)
 {
-	move[0] = MOVE_WAIT;
+	move[0] = MOVE_TURN;
 };
 
 // ------- Ich Strafe gerade ------
 INSTANCE FA_MY_W_STRAFE_10 (C_FightAI)
 {
-	move[0] = MOVE_TURN;
-	move[1] = MOVE_WAIT;
-	move[2] = MOVE_WAIT;
 };
 
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_10 (C_FightAI)
 {
-	move[0] = MOVE_STRAFE;
-	move[1] = MOVE_STRAFE;
-	move[2] = MOVE_STRAFE;
+	// Hesitate in reach but still take openings.
+	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_WAIT;
 	move[3] = MOVE_WAIT;
 	move[4] = MOVE_WAIT;
-	move[5] = MOVE_ATTACK;
+	move[5] = MOVE_JUMPBACK;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
 INSTANCE FA_MY_W_NOFOCUS_10 (C_FightAI)
 {
-	move[0] = MOVE_STRAFE;
-	move[1] = MOVE_WAIT;
-	move[2] = MOVE_WAIT;
-	move[3] = MOVE_WAIT;
-	move[4] = MOVE_WAIT;
-	move[5] = MOVE_TURN;
+	move[0] = MOVE_TURN;
 };
 
 
@@ -104,16 +100,14 @@ INSTANCE FA_MY_G_RUNTO_10 (C_FightAI)
 // ------- Ich Strafe gerade ------
 INSTANCE FA_MY_G_STRAFE_10 (C_FightAI)
 {
-	move[0] = MOVE_TURN;
 };
 
 // ------- Ich habe Gegner im Fokus -------
 INSTANCE FA_MY_G_FOCUS_10 (C_FightAI)
 {
-	move[0] = MOVE_WAIT;
-	move[1] = MOVE_WAIT;
+	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
 	move[2] = MOVE_WAIT;
-	move[3] = MOVE_RUN;
 };
 
 

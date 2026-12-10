@@ -25,13 +25,16 @@ MOVE_WAIT				200 ms
 INSTANCE FA_ENEMY_PREHIT_21 (C_FightAI)
 {
 	move[0] = MOVE_JUMPBACK;
-	move[1] = MOVE_WAIT;
+	move[1] = MOVE_STRAFE;
+	move[2] = MOVE_WAIT;
 };
 
 // ------ Gegner macht Sturmattacke ------
 INSTANCE FA_ENEMY_STORMPREHIT_21 (C_FightAI)
 {
-	move[0] = MOVE_JUMPBACK;
+	move[0] = MOVE_STRAFE;
+	move[1] = MOVE_STRAFE;
+	move[2] = MOVE_JUMPBACK;
 };
 
 
@@ -61,7 +64,10 @@ INSTANCE FA_MY_W_STRAFE_21 (C_FightAI)
 INSTANCE FA_MY_W_FOCUS_21 (C_FightAI)
 {
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_JUMPBACK;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_ATTACK;
+	move[3] = MOVE_STRAFE;
+	move[4] = MOVE_WAIT;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -84,8 +90,8 @@ INSTANCE FA_MY_G_COMBO_21 (C_FightAI)
 // ------ Ich renne auf den Gegner zu (kann Sturmattacke machen) ------
 INSTANCE FA_MY_G_RUNTO_21 (C_FightAI)
 {
-	move[0] = MOVE_ATTACK; //Sturmattacke
-	//move[0] = MOVE_RUN;
+	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_RUN;
 };
 
 // ------- Ich Strafe gerade ------
@@ -97,12 +103,11 @@ INSTANCE FA_MY_G_STRAFE_21 (C_FightAI)
 // ------- Ich habe Gegner im Fokus -------
 INSTANCE FA_MY_G_FOCUS_21 (C_FightAI)
 {
-	move[0] = MOVE_RUN; // --- STANDARDEINTRAG ---
-	move[1] = MOVE_WAIT;
-	move[2] = MOVE_WAIT;
+	// Circle at the edge of reach or close in for a bite.
+	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
+	move[2] = MOVE_STRAFE;
 	move[3] = MOVE_WAIT;
-	move[4] = MOVE_WAIT;
-	move[5] = MOVE_WAIT;
 };
 
 

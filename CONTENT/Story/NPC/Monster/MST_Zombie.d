@@ -154,6 +154,7 @@ func void B_Pal_ZOMBIE_RISE ()
 		AI_PlayAni (self,"T_RISE");
 		
 		
+		Npc_SetTarget(self, hero);
 		AI_StartState 		(self, ZS_MM_Attack, 0, "");
 		self.bodyStateInterruptableOverride 	= FALSE;
 		self.start_aistate				= ZS_MM_AllScheduler;

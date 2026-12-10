@@ -9,7 +9,7 @@ INSTANCE OUT_982_GRIMBALD (Npc_Default)
 	npctype		= NPCTYPE_MAIN;
 	
 	// ------ Attribute ------
-	B_SetAttributesForLevel(self, 15);	
+	B_SetAttributesForLevel(self, 30);	
 		
 	// ------ Kampf-Taktik ------
 	fight_tactic		= FAI_HUMAN_STRONG;
@@ -37,8 +37,8 @@ FUNC VOID Rtn_Start_982 ()
 };
 FUNC VOID Rtn_Jagd_982 ()
 {	
-	TA_RunToWP 	(08,00,23,00,"NW_TROLLAREA_PATH_80"); 
-    TA_RunToWP	(23,00,08,00,"NW_TROLLAREA_PATH_80");
+	TA_RunToWP 	(08,00,23,00,"NW_TROLLAREA_PATH_81"); 
+    TA_RunToWP	(23,00,08,00,"NW_TROLLAREA_PATH_81");
 };
 FUNC VOID Rtn_JagdOver_982 ()
 {	

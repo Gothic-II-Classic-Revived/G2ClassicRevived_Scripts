@@ -11,7 +11,7 @@ instance OUT_961_GAAN (Npc_Default)
 	aivar[AIV_NPCIsRanger] = TRUE;
 
 	// ------ Attribute ------
-	B_SetAttributesForLevel(self, 20);																	//setzt Attribute und LEVEL entsprechend dem angegebenen Kapitel (1-6)
+	B_SetAttributesForLevel(self, 25);																	//setzt Attribute und LEVEL entsprechend dem angegebenen Kapitel (1-6)
 	
 	// ------ Kampf-Taktik ------
 	fight_tactic		= FAI_HUMAN_STRONG;	// MASTER / STRONG / COWARD

@@ -35,8 +35,9 @@ INSTANCE FA_ENEMY_PREHIT_47 (C_FightAI)
 // Gegner macht Sturmattacke
 INSTANCE FA_ENEMY_STORMPREHIT_47 (C_FightAI)
 {
-// FIXME: Auch wenn ich einfach so auf das Monster zurenne, macht es eine ParadeJumpB!
-	move[0] = MOVE_PARADE;
+	// The queen can brace or strike in place. Its model has no parry animation.
+	move[0] = MOVE_WAIT;
+	move[1] = MOVE_ATTACK;
 };
 
 
@@ -59,8 +60,11 @@ INSTANCE FA_MY_W_STRAFE_47 (C_FightAI)
 // was tun, wenn ich den Gegner im Focus habe?
 INSTANCE FA_MY_W_FOCUS_47 (C_FightAI)
 {
-	move[0] = MOVE_WAIT;
+	move[0] = MOVE_ATTACK;
 	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_ATTACK;
+	move[3] = MOVE_WAIT;
+	move[4] = MOVE_WAIT_LONGER;
 };
 
 // was tun, wenn ich den Gegner nicht im Focus habe?
@@ -81,20 +85,16 @@ INSTANCE FA_MY_G_RUNTO_47 (C_FightAI)
 };
 
 // was tun, wenn ich gerade Strafe?
-// FIXME: wenn hier ATTACK eingetragen ist, müsste dann nicht nach jedem Strafe eine Attack kommen??
 INSTANCE FA_MY_G_STRAFE_47 (C_FightAI)
 {
 	move[0] = MOVE_TURN;
-	move[1] = MOVE_ATTACK;
 };
 
 // was tun, wenn ich den Gegner im Focus habe?
 INSTANCE FA_MY_G_FOCUS_47 (C_FightAI)
 {
+	// Hold position until the opponent enters striking range.
 	move[0] = MOVE_WAIT;
-	move[1] = MOVE_WAIT;
-	move[2] = MOVE_WAIT;
-	move[3] = MOVE_ATTACK;
 };
 
 

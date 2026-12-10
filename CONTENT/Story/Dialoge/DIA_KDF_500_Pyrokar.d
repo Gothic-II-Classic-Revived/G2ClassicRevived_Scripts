@@ -544,6 +544,11 @@ FUNC VOID DIA_Pyrokar_Wunsch_Nothing ()
 	B_GivePlayerXP (-XP_Ambient);
 	
 	B_StartOtherRoutine (Dyrian,"NOFAVOUR");
+	Dyrian.guild = GIL_OUT;
+	Mdl_ApplyOverlayMds	(Dyrian, "HUMANS_DRUNKEN.MDS");
+	Npc_RemoveInvItem(Dyrian, ITAR_NOV_L);
+	CreateInvItems(Dyrian, ITAR_BAU_L, 1);
+	AI_EquipArmor(Dyrian, ITAR_BAU_L);
 	
 	if (MIS_HelpDyrian == LOG_RUNNING)
 	{

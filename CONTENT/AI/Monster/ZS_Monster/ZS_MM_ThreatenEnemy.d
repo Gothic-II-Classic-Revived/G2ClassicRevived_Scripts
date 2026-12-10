@@ -8,6 +8,13 @@
 
 func void ZS_MM_ThreatenEnemy ()
 {
+	var int hasTarget;
+	hasTarget = Npc_GetTarget(self);
+	if (!hasTarget || !C_MM_CanEngage(self, other))
+	{
+		return;
+	};
+
 	Npc_SetPercTime 	(self, 2);
 	Npc_PercEnable 		(self, PERC_ASSESSBODY, 		B_MM_AssessBody);
 		
@@ -24,34 +31,47 @@ func void ZS_MM_ThreatenEnemy ()
 
 func int ZS_MM_ThreatenEnemy_loop()
 {
-	// EXIT LOOP IF...
-	
-	// ----- enemy zu weit weg ------
-	if (Npc_GetDistToNpc(self, other) > PERC_DIST_MONSTER_ACTIVE_MAX)
+	// Refresh the pinned target because perceptions also write to other.
+	var int hasTarget;
+	hasTarget = Npc_GetTarget(self);
+	if (!hasTarget || !C_MM_CanEngage(self, other))
 	{
 		Npc_ClearAIQueue(self);
 		return LOOP_END;
 	};
-	
-	// ------ wenn Ememy zu nah dran --> Angreifen ------
-	if (Npc_GetDistToNpc(self, other) <= FIGHT_DIST_MONSTER_ATTACKRANGE)
+
+	var int distance;
+	distance = Npc_GetDistToNpc(self, other);
+	if (distance > PERC_DIST_MONSTER_ACTIVE_MAX)
+	|| (!Npc_CanSeeNpcFreeLOS(self, other))
 	{
 		Npc_ClearAIQueue(self);
-		Npc_SetTarget	(self, other);
-		AI_StartState	(self, ZS_MM_Attack, 0, "");
 		return LOOP_END;
 	};
-	
-	// ----- wenn schon zu lange gedroht --> Angreifen! ------
-	if (Npc_GetStateTime (self) >= MONSTER_THREATEN_TIME)
-	{	
+
+	// Give cautious prey more time to warn and pack predators less.
+	var int threatenTime;
+	threatenTime = MONSTER_THREATEN_TIME;
+	if (self.guild == GIL_SCAVENGER)
+	{
+		threatenTime = 5;
+	}
+	else if ((self.guild == GIL_WOLF) && (self.aivar[AIV_MM_REAL_ID] != ID_Keiler))
+	|| (self.guild == GIL_SNAPPER)
+	{
+		threatenTime = 3;
+	};
+
+	// Attack immediately in close range or when the warning expires.
+	if (distance <= FIGHT_DIST_MONSTER_ATTACKRANGE)
+	|| (Npc_GetStateTime(self) >= threatenTime)
+	{
 		Npc_ClearAIQueue(self);
-		Npc_SetTarget	(self, other);
-		AI_StartState	(self, ZS_MM_Attack, 0, "");
+		Npc_SetTarget(self, other);
+		AI_StartState(self, ZS_MM_Attack, 0, "");
 		return LOOP_END;
 	};
-	
-	
+
 	// LOOP FUNC
 	
 	AI_TurnToNpc 	(self,other);			

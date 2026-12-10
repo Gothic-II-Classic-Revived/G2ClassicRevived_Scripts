@@ -37,8 +37,8 @@ FUNC VOID Rtn_Start_4()
 };
 FUNC VOID Rtn_Xardas_4()
 {	
-	TA_Sleep	(08,00,23,00,"NW_XARDAS_TOWER_IN1_31");
-    TA_Sleep	(23,00,08,00,"NW_XARDAS_TOWER_IN1_31");
+	TA_Sleep	(08,00,23,00,"NW_XARDAS_TOWER_IN1_02_000");
+    TA_Sleep	(23,00,08,00,"NW_XARDAS_TOWER_IN1_02_000");
 };
 
 FUNC VOID Rtn_XardasLibrary_4()

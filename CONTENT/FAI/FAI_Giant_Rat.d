@@ -32,6 +32,8 @@ INSTANCE FA_ENEMY_PREHIT_11 (C_FightAI)
 INSTANCE FA_ENEMY_STORMPREHIT_11 (C_FightAI)
 {
 	move[0] = MOVE_WAIT;
+	move[1] = MOVE_WAIT;
+	move[2] = MOVE_JUMPBACK;
 };
 
 
@@ -48,7 +50,9 @@ INSTANCE FA_MY_W_COMBO_11 (C_FightAI)
 // ------ Ich renne auf den Gegner zu ------
 INSTANCE FA_MY_W_RUNTO_11 (C_FightAI)
 {
-	move[0] = MOVE_TURN; // --- STANDARDEINTRAG (Stehenbleiben) ---
+	move[0] = MOVE_TURN;
+	move[1] = MOVE_TURN;
+	move[2] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------
@@ -61,7 +65,7 @@ INSTANCE FA_MY_W_STRAFE_11 (C_FightAI)
 INSTANCE FA_MY_W_FOCUS_11 (C_FightAI)
 {
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_WAIT;
+	move[1] = MOVE_ATTACK;
 	move[2] = MOVE_WAIT;
 	move[3] = MOVE_JUMPBACK;
 };

@@ -35,14 +35,18 @@ MOVE_WAIT				200 ms
 // ------ Gegner attackiert mich ------
 INSTANCE FA_ENEMY_PREHIT_3 (C_FightAI)
 {
-	move[0] = MOVE_JUMPBACK;
-	move[1] = MOVE_PARADE;
+	move[0] = MOVE_PARADE;
+	move[1] = MOVE_JUMPBACK;
+	move[2] = MOVE_JUMPBACK;
+	move[3] = MOVE_STRAFE;
 };
 
 // ------ Gegner macht Sturmattacke ------
 INSTANCE FA_ENEMY_STORMPREHIT_3 (C_FightAI)
 {
 	move[0] = MOVE_STRAFE;
+	move[1] = MOVE_STRAFE;
+	move[2] = MOVE_PARADE;
 };
 
 
@@ -71,14 +75,12 @@ INSTANCE FA_MY_W_STRAFE_3 (C_FightAI)
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_3 (C_FightAI)
 {
-	/*
-	move[0] = MOVE_FRONTATTACK;
+	move[0] = MOVE_ATTACK;
 	move[1] = MOVE_ATTACK;
-	move[2] = MOVE_JUMPBACK; // --- Wait sorgt für besseres Parade-Fenster ---
-	*/
-	move[0] = MOVE_WHIRLATTACK;
-	move[1] = MOVE_ATTACK;
-	move[2] = MOVE_JUMPBACK;
+	move[2] = MOVE_FRONTATTACK;
+	move[3] = MOVE_SIDEATTACK;
+	move[4] = MOVE_WAIT;
+	move[5] = MOVE_JUMPBACK;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -101,8 +103,9 @@ INSTANCE FA_MY_G_COMBO_3 (C_FightAI)
 // ------ Ich renne auf den Gegner zu (kann Sturmattacke machen) ------
 INSTANCE FA_MY_G_RUNTO_3 (C_FightAI)
 {
-	//move[0] = MOVE_ATTACK; //Sturmattacke
 	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
+	move[2] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------

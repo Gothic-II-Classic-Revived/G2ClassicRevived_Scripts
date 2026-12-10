@@ -64,6 +64,7 @@ INSTANCE FA_MY_W_FOCUS_31 (C_FightAI)
 	move[0] = MOVE_ATTACK;
 	move[1] = MOVE_ATTACK;
 	move[2] = MOVE_WAIT;
+	move[3] = MOVE_WAIT_LONGER;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -86,7 +87,8 @@ INSTANCE FA_MY_G_COMBO_31 (C_FightAI)
 // ------ Ich renne auf den Gegner zu (kann Sturmattacke machen) ------
 INSTANCE FA_MY_G_RUNTO_31 (C_FightAI)
 {
-	move[0] = MOVE_ATTACK; //Sturmattacke
+	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_RUN;
 };
 
 // ------- Ich Strafe gerade ------

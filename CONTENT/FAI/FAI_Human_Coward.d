@@ -37,7 +37,7 @@ INSTANCE FA_ENEMY_PREHIT_2 (C_FightAI)
 {
 	move[0] = MOVE_PARADE;
 	move[1] = MOVE_JUMPBACK;
-	move[2] = MOVE_WAIT;
+	move[2] = MOVE_JUMPBACK;
 	move[3] = MOVE_WAIT;
 	move[4] = MOVE_WAIT;
 };
@@ -75,8 +75,10 @@ INSTANCE FA_MY_W_STRAFE_2 (C_FightAI)
 INSTANCE FA_MY_W_FOCUS_2 (C_FightAI)
 {
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_WAIT;
+	move[1] = MOVE_ATTACK;
 	move[2] = MOVE_WAIT;
+	move[3] = MOVE_WAIT;
+	move[4] = MOVE_STRAFE;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -99,7 +101,10 @@ INSTANCE FA_MY_G_COMBO_2 (C_FightAI)
 // ------ Ich renne auf den Gegner zu (kann Sturmattacke machen) ------
 INSTANCE FA_MY_G_RUNTO_2 (C_FightAI)
 {
-	move[0] = MOVE_ATTACK; //Sturmattacke
+	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
+	move[2] = MOVE_RUN;
+	move[3] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------

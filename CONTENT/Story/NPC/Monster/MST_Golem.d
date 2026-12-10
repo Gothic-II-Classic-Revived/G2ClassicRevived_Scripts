@@ -150,6 +150,7 @@ func void B_GolemRise ()
 		self.name			=	"Steingolem";
 		self.flags				   			= 	0;
 		
+		Npc_SetTarget(self, hero);
 		AI_StartState 		(self, ZS_MM_Attack, 0, "");
 		self.bodyStateInterruptableOverride 	= FALSE;
 		self.start_aistate				= ZS_MM_AllScheduler;

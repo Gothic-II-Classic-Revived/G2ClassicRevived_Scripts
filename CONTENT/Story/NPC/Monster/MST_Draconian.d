@@ -24,7 +24,7 @@ PROTOTYPE Mst_Default_Draconian(C_Npc)
 	damagetype 						=	DAM_EDGE;
 
 	//----- Kampf-Taktik ----
-	fight_tactic	=	FAI_ORC;
+	fight_tactic	=	FAI_DRACONIAN;
 	
 	//----- Senses & Ranges ----
 	senses			= 	SENSE_HEAR | SENSE_SEE | SENSE_SMELL;

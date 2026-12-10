@@ -26,6 +26,7 @@ INSTANCE FA_ENEMY_PREHIT_5 (C_FightAI)
 {
 	move[0] = MOVE_STRAFE;
 	move[1] = MOVE_JUMPBACK;
+	move[2] = MOVE_WAIT;
 };
 
 // ------ Gegner macht Sturmattacke ------
@@ -60,7 +61,12 @@ INSTANCE FA_MY_W_STRAFE_5 (C_FightAI)
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_5 (C_FightAI)
 {
+	// Break up repeated strikes with a sidestep or a short pause.
 	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_ATTACK;
+	move[3] = MOVE_STRAFE;
+	move[4] = MOVE_WAIT;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------

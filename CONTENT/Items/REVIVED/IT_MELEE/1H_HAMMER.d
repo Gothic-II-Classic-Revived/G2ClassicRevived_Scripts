@@ -53,7 +53,7 @@ const int	REV_Value_1H_Hammer_Ore_01			=	3800;
 //******************************************************************//
 //******************************************************************//
 const int	REV_Damage_1H_Hammer_Holy			=	100;
-const int	REV_Condition_1H_Hammer_Holy		=	50;
+const int	REV_Condition_1H_Hammer_Holy		=	30;
 const int	REV_Range_1H_Hammer_Holy			=	120;
 const int	REV_Value_1H_Hammer_Holy			=	3000;
 

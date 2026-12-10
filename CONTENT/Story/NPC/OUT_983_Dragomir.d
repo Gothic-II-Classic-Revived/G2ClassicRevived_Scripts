@@ -9,7 +9,7 @@ INSTANCE OUT_983_DRAGOMIR (Npc_Default)
 	npctype		= NPCTYPE_MAIN;
 	
 	// ------ Attribute ------
-	B_SetAttributesForLevel(self, 15);	
+	B_SetAttributesForLevel(self, 20);	
 		
 	// ------ Kampf-Taktik ------
 	fight_tactic		= FAI_HUMAN_STRONG;	

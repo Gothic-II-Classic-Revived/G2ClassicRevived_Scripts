@@ -6,6 +6,12 @@
 
 func void ZS_MM_EatBody()
 {
+	if (!C_WantToEat(self, other))
+	{
+		return;
+	};
+	Npc_SetTarget(self, other);
+
 	Npc_SetPercTime 	(self, 1);
 	
 	Npc_PercEnable		(self, PERC_ASSESSMAGIC,  		B_AssessMagic); 			//selbe Rkt wie Humans
@@ -24,17 +30,20 @@ func void ZS_MM_EatBody()
 
 func int ZS_MM_EatBody_loop()
 {
+	var int hasBody;
+	hasBody = Npc_GetTarget(self);
+	if (!hasBody || !C_WantToEat(self, other))
+	{
+		Npc_ClearAIQueue(self);
+		return LOOP_END;
+	};
+
 	if (self.aivar[AIV_TAPOSITION] == NOTINPOS)
 	{
 		Npc_PercEnable 		(self, PERC_ASSESSENEMY,		B_MM_AssessEnemy); //damit kein Ping-Pong entsteht, wenn Spieler 6-7m entfernt von Beute
 		self.aivar[AIV_TAPOSITION] = ISINPOS;
 	};
 	
-	if !Hlp_IsValidNpc(other)	//Body weg
-	{
-		Npc_ClearAIQueue(self);
-		return LOOP_END;
-	};
 	return LOOP_CONTINUE;
 };
 

@@ -60,14 +60,14 @@ INSTANCE PC_Circle_01 (C_Info)
 FUNC INT PC_Circle_01_Condition ()
 {
 	if (PLAYER_MOBSI_PRODUCTION == MOBSI_MAKERUNE)
-	&& (Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 1)
-	&& ((PLAYER_TALENT_RUNES[SPL_Firebolt] == TRUE)
+	&& ((Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 1)
+	|| ((PLAYER_TALENT_RUNES[SPL_Firebolt] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Icebolt] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Sleep] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Charm] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Light] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_LightHeal] == TRUE)
-	|| (PLAYER_TALENT_RUNES[SPL_SummonGoblinSkeleton] == TRUE))
+	|| (PLAYER_TALENT_RUNES[SPL_SummonGoblinSkeleton] == TRUE)))
 	{
 		return TRUE;
 	};
@@ -122,8 +122,8 @@ INSTANCE PC_Circle_02 (C_Info)
 FUNC INT PC_Circle_02_Condition ()
 {
 	if (PLAYER_MOBSI_PRODUCTION == MOBSI_MAKERUNE)
-	&& (Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 2)
-	&& ((PLAYER_TALENT_RUNES[SPL_InstantFireball] == TRUE)
+	&& ((Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 2)
+	|| ((PLAYER_TALENT_RUNES[SPL_InstantFireball] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Zap] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Telekinesis] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Shrink] == TRUE)
@@ -133,7 +133,7 @@ FUNC INT PC_Circle_02_Condition ()
 	|| (PLAYER_TALENT_RUNES[SPL_MediumHeal] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_ConcussionBolt] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_SummonWolf] == TRUE)
-	|| (PLAYER_TALENT_RUNES[SPL_SummonSkeleton] == TRUE))
+	|| (PLAYER_TALENT_RUNES[SPL_SummonSkeleton] == TRUE)))
 	{
 		return TRUE;
 	};
@@ -204,8 +204,8 @@ INSTANCE PC_Circle_03 (C_Info)
 FUNC INT PC_Circle_03_Condition ()
 {
 	if (PLAYER_MOBSI_PRODUCTION == MOBSI_MAKERUNE)
-	&& (Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 3)
-	&& ((PLAYER_TALENT_RUNES[SPL_Firestorm] == TRUE)
+	&& ((Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 3)
+	|| ((PLAYER_TALENT_RUNES[SPL_Firestorm] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_FireFist] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_IceLance] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_WaterFist] == TRUE)
@@ -215,7 +215,7 @@ FUNC INT PC_Circle_03_Condition ()
 	|| (PLAYER_TALENT_RUNES[SPL_ManaRecovery] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_DestroyUndead] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_SummonZombie] == TRUE)
-	|| (PLAYER_TALENT_RUNES[SPL_SummonSkeletons] == TRUE))
+	|| (PLAYER_TALENT_RUNES[SPL_SummonSkeletons] == TRUE)))
 	{
 		return TRUE;
 	};
@@ -286,8 +286,8 @@ INSTANCE PC_Circle_04 (C_Info)
 FUNC INT PC_Circle_04_Condition ()
 {
 	if (PLAYER_MOBSI_PRODUCTION == MOBSI_MAKERUNE)
-	&& (Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 4)
-	&& ((PLAYER_TALENT_RUNES[SPL_ChargeFireball] == TRUE)
+	&& ((Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 4)
+	|| ((PLAYER_TALENT_RUNES[SPL_ChargeFireball] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Pyrokinesis] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_LargeFireStorm] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Geyser] == TRUE)
@@ -299,7 +299,7 @@ FUNC INT PC_Circle_04_Condition ()
 	|| (PLAYER_TALENT_RUNES[SPL_Earthquake] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Explode] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_FullHeal] == TRUE)
-	|| (PLAYER_TALENT_RUNES[SPL_SummonGolem] == TRUE))
+	|| (PLAYER_TALENT_RUNES[SPL_SummonGolem] == TRUE)))
 	{
 		return TRUE;
 	};
@@ -378,12 +378,12 @@ INSTANCE PC_Circle_05 (C_Info)
 FUNC INT PC_Circle_05_Condition ()
 {
 	if (PLAYER_MOBSI_PRODUCTION == MOBSI_MAKERUNE)
-	&& (Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 5)
-	&& ((PLAYER_TALENT_RUNES[SPL_Extricate] == TRUE)
+	&& ((Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 5)
+	|| ((PLAYER_TALENT_RUNES[SPL_Extricate] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Inflate] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Energyball] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_SummonGuardian] == TRUE)
-	|| (PLAYER_TALENT_RUNES[SPL_SummonDemon] == TRUE))
+	|| (PLAYER_TALENT_RUNES[SPL_SummonDemon] == TRUE)))
 	{
 		return TRUE;
 	};
@@ -430,8 +430,8 @@ INSTANCE PC_Circle_06 (C_Info)
 FUNC INT PC_Circle_06_Condition ()
 {
 	if (PLAYER_MOBSI_PRODUCTION == MOBSI_MAKERUNE)
-	&& (Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 6)
-	&& ((PLAYER_TALENT_RUNES[SPL_FireWave] == TRUE)
+	&& ((Npc_GetTalentSkill (hero, NPC_TALENT_MAGE) >= 6)
+	|| ((PLAYER_TALENT_RUNES[SPL_FireWave] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Firerain] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_IceWave] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_Thunderstorm] == TRUE)
@@ -439,7 +439,7 @@ FUNC INT PC_Circle_06_Condition ()
 	|| (PLAYER_TALENT_RUNES[SPL_MasterOfDisaster] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_BreathOfDeath] == TRUE)
 	|| (PLAYER_TALENT_RUNES[SPL_MassDeath] == TRUE)
-	|| (PLAYER_TALENT_RUNES[SPL_ArmyOfDarkness] == TRUE))
+	|| (PLAYER_TALENT_RUNES[SPL_ArmyOfDarkness] == TRUE)))
 	{
 		return TRUE;
 	};

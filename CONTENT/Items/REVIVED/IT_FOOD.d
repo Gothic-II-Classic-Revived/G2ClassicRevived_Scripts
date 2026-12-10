@@ -576,8 +576,8 @@ INSTANCE ITFO_REVIVED_SOUTHWINE (C_Item)
 		Npc_ChangeAttribute	(self,	ATR_HITPOINTS,	REV_Bonus_SouthWine);
 		Npc_ChangeAttribute	(self,	ATR_MANA,	REV_Bonus_SouthWine);
 		Snd_Play	("LevelUp");
-		B_RaiseAttribute (self, ATR_HITPOINTS, REV_Bonus_SouthWine);
-		B_RaiseAttribute (self, ATR_MANA, REV_Bonus_SouthWine);
+		B_RaiseAttribute (self, ATR_HITPOINTS_MAX, REV_Bonus_SouthWine);
+		B_RaiseAttribute (self, ATR_MANA_MAX, REV_Bonus_SouthWine);
 	};
 
 /******************************************************************************************/

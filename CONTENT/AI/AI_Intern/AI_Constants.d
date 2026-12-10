@@ -328,6 +328,10 @@ const int AIV_SuckEnergyStartDist = 95;
 const int AIV_SuckEnergyActorId   = 96;
 const int AIV_SuckEnergyCasterId  = 97;
 
+// Monster state timers
+const int AIV_SummonStateTime = 98;
+const int AIV_MM_PursuitSince = 99;
+
 // ------ Party of Pirates ------
 const int AIV_FollowDist					= 80;	
 

@@ -22,6 +22,8 @@ func void INIT_GLOBAL()
 	Game_InitGerman();
 	AreaMusic_Init();
 	REV_RestoreCraftStatus();
+	B_UpdateGuildRecruitmentLog();
+	B_UpdateCoragonSilverLog();
 	B_UpdateAcrobaticsOverlay(hero);
 };
 
@@ -4325,12 +4327,18 @@ FUNC VOID STARTUP_NewWorld_Part_TrollArea_01 ()
 	
 	//andere
 	
-	Wld_InsertNpc 	(Hellhound, 		"NW_TROLLAREA_PATH_66_MONSTER");
-	Wld_InsertNpc 	(Hellhound, 		"NW_TROLLAREA_PATH_66_MONSTER");
+	Wld_InsertNpc 	(BlackWolf, 		"NW_TROLLAREA_PATH_66_MONSTER");
+	Wld_InsertNpc 	(BlackWolf, 		"NW_TROLLAREA_PATH_66_MONSTER");
 
 	Wld_InsertNpc 	(Scavenger, 		"NW_TROLLAREA_PLANE_07");
 	Wld_InsertNpc 	(Scavenger, 		"NW_TROLLAREA_PLANE_07");
 
+	Wld_InsertNpc 	(Giant_Rat, 		"NW_TROLLAREA_RATS_01");
+	Wld_InsertNpc 	(Giant_Rat, 		"NW_TROLLAREA_RATS_01");
+	Wld_InsertNpc 	(Giant_Rat, 		"NW_TROLLAREA_RATS_01");
+
+	Wld_InsertNpc	(BDT_1020_Wegelagerer, "NW_TROLLAREA_PATH_47");	//Joly: //ADDON stört dann nicht mehr
+	Wld_InsertNpc 	(Gobbo_Elite, 		"NW_TROLLAREA_GOBBO_01");
 
 	Wld_InsertNpc 	(Molerat, 		"NW_TROLLAREA_NOVCHASE_01");
 

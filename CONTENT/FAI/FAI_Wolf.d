@@ -28,7 +28,8 @@ INSTANCE FA_ENEMY_STORMPREHIT_22 (C_FightAI)
 // ------ Ich renne auf den Gegner zu ------
 INSTANCE FA_MY_W_RUNTO_22 (C_FightAI)
 {
-	move[0] = MOVE_TURN; // --- Stehenbleiben ---
+	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_TURN;
 };
 
 // ------- Ich Strafe gerade ------
@@ -40,8 +41,12 @@ INSTANCE FA_MY_W_STRAFE_22 (C_FightAI)
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_22 (C_FightAI)
 {
- 	move[0] = MOVE_ATTACK;
- 	move[1] = MOVE_WAIT;
+	// Alternate close bites with a chance to circle or pause.
+	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_ATTACK;
+	move[3] = MOVE_STRAFE;
+	move[4] = MOVE_WAIT;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------

@@ -293,7 +293,7 @@ instance DIA_Xardas_ABOUTLESTER		(C_INFO)
 func int DIA_Xardas_ABOUTLESTER_Condition ()
 {	
 	if (Npc_KnowsInfo (other, DIA_Lester_SEND_XARDAS)
-	&& (Npc_GetDistToWP  (Lester,"NW_XARDAS_TOWER_IN1_31") <= 500)) 
+	&& (Npc_GetDistToWP  (Lester,"NW_XARDAS_TOWER_IN1_02_000") <= 500)) 
 	&& (Kapitel < 3)
 	{
 		return TRUE;

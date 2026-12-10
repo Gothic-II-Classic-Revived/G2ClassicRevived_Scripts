@@ -24,7 +24,10 @@ MOVE_WAIT				200 ms
 // ------ Gegner attackiert mich ------
 INSTANCE FA_ENEMY_PREHIT_15 (C_FightAI)
 {
+	// Scavengers sometimes answer an ordinary swing with a peck.
 	move[0] = MOVE_JUMPBACK;
+	move[1] = MOVE_JUMPBACK;
+	move[2] = MOVE_ATTACK;
 };
 
 // ------ Gegner macht Sturmattacke ------
@@ -47,7 +50,9 @@ INSTANCE FA_MY_W_COMBO_15 (C_FightAI)
 // ------ Ich renne auf den Gegner zu ------
 INSTANCE FA_MY_W_RUNTO_15 (C_FightAI)
 {
-	move[0] = MOVE_TURN; // --- STANDARDEINTRAG (Stehenbleiben) ---
+	move[0] = MOVE_TURN;
+	move[1] = MOVE_TURN;
+	move[2] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------

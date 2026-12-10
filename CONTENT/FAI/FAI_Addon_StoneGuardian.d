@@ -35,16 +35,18 @@ MOVE_WAIT				200 ms
 // ------ Gegner attackiert mich ------
 INSTANCE FA_ENEMY_PREHIT_46 (C_FightAI)
 {
-	move[0] = MOVE_ATTACK;
+	move[0] = MOVE_PARADE;
 	move[1] = MOVE_PARADE;
-	move[2] = MOVE_WAIT;
+	move[2] = MOVE_ATTACK;
+	move[3] = MOVE_WAIT;
 };
 
 // ------ Gegner macht Sturmattacke ------
 INSTANCE FA_ENEMY_STORMPREHIT_46 (C_FightAI)
 {
-	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_WAIT;
+	move[0] = MOVE_PARADE;
+	move[1] = MOVE_JUMPBACK;
+	move[2] = MOVE_ATTACK;
 };
 
 
@@ -61,7 +63,9 @@ INSTANCE FA_MY_W_COMBO_46 (C_FightAI)
 // ------ Ich renne auf den Gegner zu ------
 INSTANCE FA_MY_W_RUNTO_46 (C_FightAI)
 {
-	move[0] = MOVE_TURN; // --- STANDARDEINTRAG (Stehenbleiben) ---
+	move[0] = MOVE_TURN;
+	move[1] = MOVE_TURN;
+	move[2] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------
@@ -73,9 +77,11 @@ INSTANCE FA_MY_W_STRAFE_46 (C_FightAI)
 // ------- Ich habe Gegner im Fokus (kann treffen) -------
 INSTANCE FA_MY_W_FOCUS_46 (C_FightAI)
 {
-	move[0] = MOVE_WAIT;
+	move[0] = MOVE_ATTACK;
 	move[1] = MOVE_ATTACK;
-	move[2] = MOVE_WAIT;
+	move[2] = MOVE_ATTACK;
+	move[3] = MOVE_WAIT;
+	move[4] = MOVE_WAIT_LONGER;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -111,8 +117,9 @@ INSTANCE FA_MY_G_STRAFE_46 (C_FightAI)
 // ------- Ich habe Gegner im Fokus -------
 INSTANCE FA_MY_G_FOCUS_46 (C_FightAI)
 {
-	move[0] = MOVE_RUN; // --- STANDARDEINTRAG ---
-	move[1] = MOVE_WAIT; //
+	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
+	move[2] = MOVE_WAIT;
 };
 
 

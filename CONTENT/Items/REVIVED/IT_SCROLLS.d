@@ -1,5 +1,5 @@
 
-const int	REV_Value_TELEPORT_SCROLL				=	100;
+const int	REV_Value_TELEPORT_SCROLL				=	50;
 
 //******************************************************************//
 const int	REV_Value_PSI_SCROLL					=	500;

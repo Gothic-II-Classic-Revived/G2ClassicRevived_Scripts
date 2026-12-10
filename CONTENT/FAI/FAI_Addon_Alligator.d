@@ -25,13 +25,15 @@ MOVE_WAIT				200 ms
 INSTANCE FA_ENEMY_PREHIT_43 (C_FightAI)
 {
 	move[0] = MOVE_JUMPBACK;
-	move[1] = MOVE_WAIT;
+	move[1] = MOVE_JUMPBACK;
+	move[2] = MOVE_WAIT;
 };
 
 // ------ Gegner macht Sturmattacke ------
 INSTANCE FA_ENEMY_STORMPREHIT_43 (C_FightAI)
 {
 	move[0] = MOVE_JUMPBACK;
+	move[1] = MOVE_STRAFE;
 };
 
 
@@ -61,7 +63,9 @@ INSTANCE FA_MY_W_STRAFE_43 (C_FightAI)
 INSTANCE FA_MY_W_FOCUS_43 (C_FightAI)
 {
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_JUMPBACK;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_JUMPBACK;
+	move[3] = MOVE_WAIT_LONGER;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -97,12 +101,12 @@ INSTANCE FA_MY_G_STRAFE_43 (C_FightAI)
 // ------- Ich habe Gegner im Fokus -------
 INSTANCE FA_MY_G_FOCUS_43 (C_FightAI)
 {
-	move[0] = MOVE_RUN; // --- STANDARDEINTRAG ---
-	move[1] = MOVE_WAIT;
-	move[2] = MOVE_WAIT;
+	// Briefly size up the target before committing to a lunge.
+	move[0] = MOVE_RUN;
+	move[1] = MOVE_RUN;
+	move[2] = MOVE_RUN;
 	move[3] = MOVE_WAIT;
 	move[4] = MOVE_WAIT;
-	move[5] = MOVE_WAIT;
 };
 
 

@@ -11,8 +11,8 @@ PROTOTYPE Mst_Default_MinecrawlerQueen(C_Npc)
 	
 	//----- Attribute ----
 	B_SetMonsterAttributesForLevel(self, 30);
-	slf.attribute[ATR_HITPOINTS_MAX] 	= 1000;
-	slf.attribute[ATR_HITPOINTS] 		= 1000;
+	attribute[ATR_HITPOINTS_MAX] 	= 1000;
+	attribute[ATR_HITPOINTS] 		= 1000;
 
 	//----- Protections ----
 	protection	[PROT_BLUNT]		=	100;

@@ -25,7 +25,7 @@ MOVE_WAIT				200 ms
 INSTANCE FA_ENEMY_PREHIT_18 (C_FightAI)
 {
 	move[0] = MOVE_JUMPBACK;
-	move[2] = MOVE_WAIT;
+	move[1] = MOVE_WAIT;
 };
 
 // ------ Gegner macht Sturmattacke ------
@@ -48,7 +48,8 @@ INSTANCE FA_MY_W_COMBO_18 (C_FightAI)
 // ------ Ich renne auf den Gegner zu ------
 INSTANCE FA_MY_W_RUNTO_18 (C_FightAI)
 {
-	move[0] = MOVE_TURN; // --- STANDARDEINTRAG (Stehenbleiben) ---
+	// Keep the bite when the target is already within striking range.
+	move[0] = MOVE_ATTACK;
 };
 
 // ------- Ich Strafe gerade ------
@@ -61,7 +62,8 @@ INSTANCE FA_MY_W_STRAFE_18 (C_FightAI)
 INSTANCE FA_MY_W_FOCUS_18 (C_FightAI)
 {
 	move[0] = MOVE_ATTACK;
-	move[1] = MOVE_WAIT;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_WAIT;
 };
 
 // ------- Ich habe Gegner NICHT im Fokus -------
@@ -84,8 +86,10 @@ INSTANCE FA_MY_G_COMBO_18 (C_FightAI)
 // ------ Ich renne auf den Gegner zu (kann Sturmattacke machen) ------
 INSTANCE FA_MY_G_RUNTO_18 (C_FightAI)
 {
-	move[0] = MOVE_ATTACK; //Sturmattacke
-	//move[1] = MOVE_RUN;
+	// Usually lunge from this range, otherwise run in for a close bite.
+	move[0] = MOVE_ATTACK;
+	move[1] = MOVE_ATTACK;
+	move[2] = MOVE_RUN;
 };
 
 // ------- Ich Strafe gerade ------
